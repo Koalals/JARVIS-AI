@@ -1,0 +1,25 @@
+{
+  "project_id": "A-001",
+  "units": "mm",
+  "footprint": {
+    "width": 10000,
+    "height": 8000,
+    "measurement": "external_faces"
+  },
+  "outer_wall_thickness": 300,
+  "inner_wall_thickness": 120,
+  "reference_plan_received": false,
+  "custom_template_received": false,
+  "approval": {
+    "layout": false,
+    "openings": false,
+    "dimensions": false,
+    "drawing_template": false
+  },
+  "provisional": {
+    "room_layout": "not drawn: awaiting reference",
+    "openings": "not drawn: awaiting reference",
+    "sheet": "not applied: awaiting custom DWG/DWT template"
+  },
+  "status": "PRELIMINARY"
+}

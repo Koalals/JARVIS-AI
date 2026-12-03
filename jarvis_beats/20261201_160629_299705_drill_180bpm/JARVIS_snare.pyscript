@@ -1,0 +1,18 @@
+# JARVIS original beat: snare
+# Add notes only to an empty Piano Roll. No filesystem/network access.
+import flpianoroll as flp
+NOTES = [(960, 38, 130, 98), (2880, 38, 130, 96), (4800, 38, 130, 104), (6720, 38, 130, 96), (8640, 38, 130, 106), (10560, 38, 130, 110), (12480, 38, 130, 97), (14400, 38, 130, 111)]
+
+def createDialog():
+    return flp.ScriptDialog("JARVIS snare", "Add original notes to an EMPTY Piano Roll. Set the project BPM first.")
+
+def apply(form):
+    if flp.score.noteCount != 0:
+        return
+    for at, pitch, duration, velocity in NOTES:
+        note = flp.Note()
+        note.number = pitch
+        note.time = round(at * flp.score.PPQ / 480)
+        note.length = max(1, round(duration * flp.score.PPQ / 480))
+        note.velocity = velocity / 127
+        flp.score.addNote(note)

@@ -1,0 +1,7 @@
+Pillow>=10,<13
+mss>=9,<11
+opencv-python-headless>=4.8,<5
+winrt-Windows.Media.Ocr
+winrt-Windows.Graphics.Imaging
+winrt-Windows.Globalization
+winrt-Windows.Storage.Streams

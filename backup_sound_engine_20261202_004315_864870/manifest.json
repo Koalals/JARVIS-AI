@@ -1,0 +1,446 @@
+{
+  "mark5_beats.py": {
+    "before": "3e1778c64f457048d3adc4f1ef72853a04485f1cb3afc8feff142d3961a4bdfb",
+    "after": "ab5f538a06e0789964a5873559535a33f7fbe685e54206e257b9d5b78f7c64e5"
+  },
+  "mark5_ui.py": {
+    "before": "1379843917cfa418548c2ea39cb2c60ab3a77ecee96bf4c2561d7665cc0a2c5a",
+    "after": "19d628714326924590916cf0d5691b3082dba2b277059a3d99d464786ffaee56"
+  },
+  "mark5_sound_engine.py": {
+    "before": null,
+    "after": "cb8194f13d85dabb1f3ef744c161289df8e40e48572cc4e489f8179d378c4f20"
+  },
+  "jarvis_sound_engine_bank/bass/buzz.wav": {
+    "before": null,
+    "after": "454895893a84bd05485278ec850002388ba908096d92a96617b8e31f44302794"
+  },
+  "jarvis_sound_engine_bank/bass/dirty_808.wav": {
+    "before": null,
+    "after": "6b5e6978583aed29dae622236856c587b0e5159f1f1542eaaf2931f568f08711"
+  },
+  "jarvis_sound_engine_bank/bass/fm_growl.wav": {
+    "before": null,
+    "after": "333426b7f669e325bc65e9b9eb02c2c2a28d8d31cdaa0d1fa7df1b0e8c0b198c"
+  },
+  "jarvis_sound_engine_bank/bass/hollow.wav": {
+    "before": null,
+    "after": "63eced50f50e0127feb149abb65ae87cd5badd2d6417146dae5788ba078547ae"
+  },
+  "jarvis_sound_engine_bank/bass/long_808.wav": {
+    "before": null,
+    "after": "ae920cc430f6d845c957cfe954544b11f1cce3f2ab42b138c465457e5919f65e"
+  },
+  "jarvis_sound_engine_bank/bass/overdrive.wav": {
+    "before": null,
+    "after": "78899b6e187b97c2560dade2f0f50f5d3ce571c3d31c3a228cd859af98968467"
+  },
+  "jarvis_sound_engine_bank/bass/pluck_sub.wav": {
+    "before": null,
+    "after": "9bf47e8a1ce519e8c73d36984712f667d247c0194622584dccb51fd87023b0e9"
+  },
+  "jarvis_sound_engine_bank/bass/reese.wav": {
+    "before": null,
+    "after": "0fe441ceffa81cc6bb89553a6f85390d675a3bd41aceb8f10592d9ec24c91ce1"
+  },
+  "jarvis_sound_engine_bank/bass/rubber.wav": {
+    "before": null,
+    "after": "db898637dfdac8120ce13733b069047c0f78f5d3d77da5cf2912a69307b952c7"
+  },
+  "jarvis_sound_engine_bank/bass/square.wav": {
+    "before": null,
+    "after": "8ff44a053767753695da357aaa910b81ece9ac8e219dba5cd185840802ae0ed1"
+  },
+  "jarvis_sound_engine_bank/bass/sub.wav": {
+    "before": null,
+    "after": "d9971d143ff4ef4daea0f2b33d175f2900de348cf245a9859eb98eb8a3c3f381"
+  },
+  "jarvis_sound_engine_bank/bass/warm_analog.wav": {
+    "before": null,
+    "after": "28b169c931a0099c91d5b0d5ec8f7869ea1cea88dd7c4253d8c3ad0b43a6c572"
+  },
+  "jarvis_sound_engine_bank/chords/brass_pad.wav": {
+    "before": null,
+    "after": "2bc8b2aea7c86ff3f045aceb415e93e85aad59488178147ea210588992d1d8c3"
+  },
+  "jarvis_sound_engine_bank/chords/choir_like.wav": {
+    "before": null,
+    "after": "00bd1bfacae96823c3a66435062beabbd927a26dfddda7beac0d0e0688fb870a"
+  },
+  "jarvis_sound_engine_bank/chords/dark_strings.wav": {
+    "before": null,
+    "after": "1cab967ccd0dcfaad3ac0b81d281d183d49b90077c6d6e68ce6136f79b8664e6"
+  },
+  "jarvis_sound_engine_bank/chords/dream_pad.wav": {
+    "before": null,
+    "after": "f3eb88ca6eb86353c1e9ea9d0906acd0d1bb782196cacfd915518214f1e1fa06"
+  },
+  "jarvis_sound_engine_bank/chords/dusty_keys.wav": {
+    "before": null,
+    "after": "00e13d9383051fe4ab751ff16489d2470afeca0e3b921d8f22945ae51705623e"
+  },
+  "jarvis_sound_engine_bank/chords/electric_piano.wav": {
+    "before": null,
+    "after": "7f1a088625ccea3d381c644dce2b807e716c9df74d146b29a7751c72bf3480f3"
+  },
+  "jarvis_sound_engine_bank/chords/glass_organ.wav": {
+    "before": null,
+    "after": "e3ae672391d42d532997a8c97414a68a0eff83a68e21eab9c16e67a27483cc34"
+  },
+  "jarvis_sound_engine_bank/chords/hollow_keys.wav": {
+    "before": null,
+    "after": "09bac4cf4169c1719e6f10f8f8c063f608cd1c5c6c424a516dfbf452e1eef4b8"
+  },
+  "jarvis_sound_engine_bank/chords/soft_keys.wav": {
+    "before": null,
+    "after": "93143a8c031dc3d0292aaa997ee22f036b199ede634b5d9c2f1807977a793c79"
+  },
+  "jarvis_sound_engine_bank/chords/warm_pad.wav": {
+    "before": null,
+    "after": "8f51e4efa8a67d4d0b6262fd6ce71e98c26a717560f09ab70caa0f813e7623df"
+  },
+  "jarvis_sound_engine_bank/chords/wide_saw.wav": {
+    "before": null,
+    "after": "6b0639e102c9d1a7d6cfcc8c0a61bba2b74cc97d8d843a336f580c81023c760c"
+  },
+  "jarvis_sound_engine_bank/chords/wood_pluck.wav": {
+    "before": null,
+    "after": "8551b472157d91477b7f744b10462d37c2dc308d747528b7721b9a5f5bbb1a75"
+  },
+  "jarvis_sound_engine_bank/hihat/closed_tight_01.wav": {
+    "before": null,
+    "after": "5ce26fdc21a11fbffa0786a8178310676a96e02d71891037c6294f741f1936bf"
+  },
+  "jarvis_sound_engine_bank/hihat/closed_tight_02.wav": {
+    "before": null,
+    "after": "9546508ea5a2107d9f7e05068caa55cc2475946aafdb4021d2991e8f0eff8189"
+  },
+  "jarvis_sound_engine_bank/hihat/closed_tight_03.wav": {
+    "before": null,
+    "after": "ed560219cf7b58faf8ed9c367a86fe359ab246fe38e6ec047e903d6abaa0dec1"
+  },
+  "jarvis_sound_engine_bank/hihat/closed_tight_04.wav": {
+    "before": null,
+    "after": "1b5c490bb7cc2c17dd591015e41c3b42fdc7b283c37f220d761b4938e8b81ebd"
+  },
+  "jarvis_sound_engine_bank/hihat/crispy_01.wav": {
+    "before": null,
+    "after": "a7d67c760cc4993af74a1e1f73830929391a0a725d18ed8b3bbf35661e220290"
+  },
+  "jarvis_sound_engine_bank/hihat/crispy_02.wav": {
+    "before": null,
+    "after": "a39f13eb11e3236fc75bd24b29ed2781a2dbb0b644c17c8e1c0e43051b17a134"
+  },
+  "jarvis_sound_engine_bank/hihat/crispy_03.wav": {
+    "before": null,
+    "after": "781f6144a32e089901df3f551971d58321823a7f95e48d9b327739fca0169578"
+  },
+  "jarvis_sound_engine_bank/hihat/crispy_04.wav": {
+    "before": null,
+    "after": "4278b0e9d863a81a7ff1dc50742fda5f79d6a0d0170119b2027d8fb3c4d79987"
+  },
+  "jarvis_sound_engine_bank/hihat/metallic_01.wav": {
+    "before": null,
+    "after": "82a6559311d498e4e43c6e69d2660e9d1a486c5e6580915adcf3c6a21f7c3a73"
+  },
+  "jarvis_sound_engine_bank/hihat/metallic_02.wav": {
+    "before": null,
+    "after": "b74e5f9dca97e4a75492f7d1426f6a8afd51d509d15f2491e3e8941acc7ba628"
+  },
+  "jarvis_sound_engine_bank/hihat/metallic_03.wav": {
+    "before": null,
+    "after": "e2426392664cdd2ad0156332d63735f05cbc9e477fe98805275b96af868bc3bc"
+  },
+  "jarvis_sound_engine_bank/hihat/metallic_04.wav": {
+    "before": null,
+    "after": "db305eb2c790950fab804e90117fd42f385955f6333c51e052607ea3ba97a998"
+  },
+  "jarvis_sound_engine_bank/hihat/open_air_01.wav": {
+    "before": null,
+    "after": "84babb152f0acd82ad1f83203bb3828177fd401e8023be859e86cfb8741c2e44"
+  },
+  "jarvis_sound_engine_bank/hihat/open_air_02.wav": {
+    "before": null,
+    "after": "ca824a8f86775eda6bf7f52996e2f0b988a4117485020b6ad8db9d6713064bfa"
+  },
+  "jarvis_sound_engine_bank/hihat/open_air_03.wav": {
+    "before": null,
+    "after": "5200177cf6aad4d70a1ac13c3141f8266c6172d120031b7878f4aae65cb865ef"
+  },
+  "jarvis_sound_engine_bank/hihat/open_air_04.wav": {
+    "before": null,
+    "after": "fc291eed2610dee05e05c13e2246d17b56f9c7599065894459928729a53710a5"
+  },
+  "jarvis_sound_engine_bank/hihat/ride_tick_01.wav": {
+    "before": null,
+    "after": "b4fd561b913e63f6b1ba9ceba4ab30e06d191778196f5e930a2790b699e11b35"
+  },
+  "jarvis_sound_engine_bank/hihat/ride_tick_02.wav": {
+    "before": null,
+    "after": "3a663ec581e60f04e9797c5edac4c2a6bd1bbcdbd4bcf296af720ee1de8a31b0"
+  },
+  "jarvis_sound_engine_bank/hihat/ride_tick_03.wav": {
+    "before": null,
+    "after": "09c32b220612240a84a35b1edb16d87d8e0313a8ef73748b77967d83d4ddc63e"
+  },
+  "jarvis_sound_engine_bank/hihat/ride_tick_04.wav": {
+    "before": null,
+    "after": "b674bfc1a7f5e5c05742aeef5a9f45fca508a3f52ea5af642988573d141ac335"
+  },
+  "jarvis_sound_engine_bank/hihat/shaker_01.wav": {
+    "before": null,
+    "after": "6f3b21d4cb8b12503d252813301aa8a719d0365aa47512cc56da99db5b3bd662"
+  },
+  "jarvis_sound_engine_bank/hihat/shaker_02.wav": {
+    "before": null,
+    "after": "3c6846b558c59745b1e57fe000478d0fcd068d635fbb68c46f16ebe1b7ca6a95"
+  },
+  "jarvis_sound_engine_bank/hihat/shaker_03.wav": {
+    "before": null,
+    "after": "47001275880cf294f7ad3b4d695be11f901f4092db2e3f536ec17edb0402e470"
+  },
+  "jarvis_sound_engine_bank/hihat/shaker_04.wav": {
+    "before": null,
+    "after": "b2d7e31d2531d4bc272cbe9a46cca957609d3dbcc47b2ca4cb110cf2c1e46f82"
+  },
+  "jarvis_sound_engine_bank/kick/acoustic_click_01.wav": {
+    "before": null,
+    "after": "7fdbcdd7837996fc09208466afa525482e37c5571b97f05a03530af339cf7ab9"
+  },
+  "jarvis_sound_engine_bank/kick/acoustic_click_02.wav": {
+    "before": null,
+    "after": "76b73c72bcdb472a521bf2e9542264401148d7acd8d9c8e7d14dfa3fbc2a9566"
+  },
+  "jarvis_sound_engine_bank/kick/acoustic_click_03.wav": {
+    "before": null,
+    "after": "7d95ccf479aa8a8dbcaa53276d62e2839d05e4176c00341b29baed4c862d8bd0"
+  },
+  "jarvis_sound_engine_bank/kick/acoustic_click_04.wav": {
+    "before": null,
+    "after": "622f2d658ed0f03b4d93f5e9c7484156ce06cba39ddbf3fa3aa60fea5a9bbe47"
+  },
+  "jarvis_sound_engine_bank/kick/deep_sub_01.wav": {
+    "before": null,
+    "after": "b1e18c54a7027c8f3c7590ecd57658a32aed16779679476b3e5f8463c3bc7cb2"
+  },
+  "jarvis_sound_engine_bank/kick/deep_sub_02.wav": {
+    "before": null,
+    "after": "59a371bfd08570200d1d9060a82f92bd1923f228a5a3238d3f184560130f3ace"
+  },
+  "jarvis_sound_engine_bank/kick/deep_sub_03.wav": {
+    "before": null,
+    "after": "eb4c0de9a3a9cc80745ea97d42679f664ca6f6017a99c8e2ff0f37a6e88cf4da"
+  },
+  "jarvis_sound_engine_bank/kick/deep_sub_04.wav": {
+    "before": null,
+    "after": "4207b86f0013f61e2d3155ecf1fecc7b7d464ed2fe21f80ffc1b4f6b6e91e0e5"
+  },
+  "jarvis_sound_engine_bank/kick/distorted_01.wav": {
+    "before": null,
+    "after": "f3db88336157e53f01e7c5b13d1d6cafdaf962bb8902fe778b2e7395ab179b78"
+  },
+  "jarvis_sound_engine_bank/kick/distorted_02.wav": {
+    "before": null,
+    "after": "2f44872420fc622dc04193ee2491fe0c465773a09c5bea9b5b5c939108e6d5ac"
+  },
+  "jarvis_sound_engine_bank/kick/distorted_03.wav": {
+    "before": null,
+    "after": "88073aba4604c1f9ad636f16ded49c87dfe15ffe694566ed3a4ec6f6b844415d"
+  },
+  "jarvis_sound_engine_bank/kick/distorted_04.wav": {
+    "before": null,
+    "after": "be387f061c9138a76cb1f7a2057b9ccfc467fb3bccc433ea90c06462d36e5cd9"
+  },
+  "jarvis_sound_engine_bank/kick/hard_clip_01.wav": {
+    "before": null,
+    "after": "616042b1e7bba4483785eac6c309db062345c3fca4718c90096af996cec143d6"
+  },
+  "jarvis_sound_engine_bank/kick/hard_clip_02.wav": {
+    "before": null,
+    "after": "fff8bbd47a2eb7f403debf9446e1e359cb800b2d20713fcfc14dd8e039e7b60c"
+  },
+  "jarvis_sound_engine_bank/kick/hard_clip_03.wav": {
+    "before": null,
+    "after": "82a4075a129b47bb868a3151f7c956affe3e743021aa9aad8686f120158bb9e2"
+  },
+  "jarvis_sound_engine_bank/kick/hard_clip_04.wav": {
+    "before": null,
+    "after": "2db373318a73cd502d3fe9f737dca024a8aae80c4cd6f81c5263dc081437daa3"
+  },
+  "jarvis_sound_engine_bank/kick/round_808_01.wav": {
+    "before": null,
+    "after": "09a569ac5cabf6b4235e091ebe2e674a593e0ede544a1ccfe3cc56a62281c9c5"
+  },
+  "jarvis_sound_engine_bank/kick/round_808_02.wav": {
+    "before": null,
+    "after": "d3fd89b98f2b5ee11f4be24019eb9d162711609d62b571abf0272649d849ae1d"
+  },
+  "jarvis_sound_engine_bank/kick/round_808_03.wav": {
+    "before": null,
+    "after": "f3aa5f074fd1bd6153f816c9516c350b5607b3e26773dd696db76ae01c572f5e"
+  },
+  "jarvis_sound_engine_bank/kick/round_808_04.wav": {
+    "before": null,
+    "after": "435f8fd38e0a54f4afa4dedfc9275643ee81f2390f84f2d3347d3fc07ca3bf93"
+  },
+  "jarvis_sound_engine_bank/kick/tight_punch_01.wav": {
+    "before": null,
+    "after": "601f2d096583084c3d7da25757d25cdb36177becda80eb183dcfd6c46290e032"
+  },
+  "jarvis_sound_engine_bank/kick/tight_punch_02.wav": {
+    "before": null,
+    "after": "a24c9a4a8434b603f1f1115fa8da5e0198955c5a7e22023bd3b6e8cf863e60bf"
+  },
+  "jarvis_sound_engine_bank/kick/tight_punch_03.wav": {
+    "before": null,
+    "after": "eb46ab27840ac9f9ecd5fbc8a951be833a59f8aa2eb311c104e05bba27f31a98"
+  },
+  "jarvis_sound_engine_bank/kick/tight_punch_04.wav": {
+    "before": null,
+    "after": "7b77f8265353dfc43448c146d3fd35991d06bdf2ecd8d99bc837234dd20bc76f"
+  },
+  "jarvis_sound_engine_bank/melody/bell.wav": {
+    "before": null,
+    "after": "8118d155d428222d7f6e5a7d5a7e623e6f8a7c8fd9f538d1ae62bd1b5e8e0e00"
+  },
+  "jarvis_sound_engine_bank/melody/dark_chime.wav": {
+    "before": null,
+    "after": "be9cc31282daabc9c03f4c7712a86b8c1d990a3176903c890e82c999fba56169"
+  },
+  "jarvis_sound_engine_bank/melody/ethereal.wav": {
+    "before": null,
+    "after": "1facd5e03a1ccbf7ef686d1c2aaf1be0cd009224d213a3adc8fcb9c1b8cf4838"
+  },
+  "jarvis_sound_engine_bank/melody/flute_like.wav": {
+    "before": null,
+    "after": "1a56824a4ad486b6885f3e2e4a70ba12ffe751c6da04479403e11e45623aa504"
+  },
+  "jarvis_sound_engine_bank/melody/fm_keys.wav": {
+    "before": null,
+    "after": "9c43094b47c56beb4895409b1ec757130016c566e7a7aa489a30ea8fb167bd7b"
+  },
+  "jarvis_sound_engine_bank/melody/glass_pluck.wav": {
+    "before": null,
+    "after": "74bc2fa5982ecb577c4f64ac94e50ba4a97ff9c5fa40206797fe1d3917c19996"
+  },
+  "jarvis_sound_engine_bank/melody/guitar_like.wav": {
+    "before": null,
+    "after": "df0afeaacd1156417777ea9eda3539cab1d780e8b52027b43921f3fad8343bb6"
+  },
+  "jarvis_sound_engine_bank/melody/mallet.wav": {
+    "before": null,
+    "after": "1e9a03f440ae3e7459d35eecb5af42455d26a4f4a7568a1a8255f3a8a42c882d"
+  },
+  "jarvis_sound_engine_bank/melody/music_box.wav": {
+    "before": null,
+    "after": "0192c838f0fd9f07a55e715311ef23dc97a2b81b16579aabbd430b13f943ba15"
+  },
+  "jarvis_sound_engine_bank/melody/saw_lead.wav": {
+    "before": null,
+    "after": "db778011c2a5c7c0a81df6d7d37a68e2eeb271a3ba265a7d476484afdf33507d"
+  },
+  "jarvis_sound_engine_bank/melody/soft_piano.wav": {
+    "before": null,
+    "after": "17e9f97a9f9e19760285175ac46731ddf20da835e86b9d89f5a5753c58b035fc"
+  },
+  "jarvis_sound_engine_bank/melody/square_lead.wav": {
+    "before": null,
+    "after": "4c6febb0c3a2daa676b85bc2a065ef0cf60af6445eebe9797cbabaeb3900daf4"
+  },
+  "jarvis_sound_engine_bank/snare/drill_snap_01.wav": {
+    "before": null,
+    "after": "6651dbcdf89a6533d4156e4b660df08ce3c28faf00a52ef15e89fe2a2fa7ecd3"
+  },
+  "jarvis_sound_engine_bank/snare/drill_snap_02.wav": {
+    "before": null,
+    "after": "1afce9a68e7d60c96da72154bb681e27e31ce411a53ac88f9f6d9aae9c80af15"
+  },
+  "jarvis_sound_engine_bank/snare/drill_snap_03.wav": {
+    "before": null,
+    "after": "a0218ca005847926fcca1757d8461909d552aedc46d3134da019f86da9e310ff"
+  },
+  "jarvis_sound_engine_bank/snare/drill_snap_04.wav": {
+    "before": null,
+    "after": "0cc44cb1cc3d0e1f351f2dc6c5f42bf5c1b763f84416040b642b9e772bcb1ce1"
+  },
+  "jarvis_sound_engine_bank/snare/dusty_snare_01.wav": {
+    "before": null,
+    "after": "4ccf91b2203c7e92c616bb74d7ae9d532b40572094ee60998d934a3313f96e05"
+  },
+  "jarvis_sound_engine_bank/snare/dusty_snare_02.wav": {
+    "before": null,
+    "after": "fe5b2c1d6438bf72bf4f01867686e027a89ee7835d073a9d5f2d1db2575ec9e6"
+  },
+  "jarvis_sound_engine_bank/snare/dusty_snare_03.wav": {
+    "before": null,
+    "after": "06b98df2610fb79c0272b9d152e2f5d339cfc47c8a91181ce8e491d0edf841c1"
+  },
+  "jarvis_sound_engine_bank/snare/dusty_snare_04.wav": {
+    "before": null,
+    "after": "729cf88c9542b528da0fb17995c6948e5c999bdd830a832abe5c8f7e0dd96331"
+  },
+  "jarvis_sound_engine_bank/snare/industrial_01.wav": {
+    "before": null,
+    "after": "1531aa575b933d5e5c59ea97b1b35d4463ac465a35f89dcaa799a1bb1b505cf9"
+  },
+  "jarvis_sound_engine_bank/snare/industrial_02.wav": {
+    "before": null,
+    "after": "5d750abad537dfd62d1fe5a5d57985da2c89bae58d25d44f3d7ffa6b91aed627"
+  },
+  "jarvis_sound_engine_bank/snare/industrial_03.wav": {
+    "before": null,
+    "after": "e30dabb105578b9c001eed1eed6ef77ce68e0fccfa29e7878a53906d09c2737f"
+  },
+  "jarvis_sound_engine_bank/snare/industrial_04.wav": {
+    "before": null,
+    "after": "41c9e839b533940f3e76fd2704c5cdfcf2cd916fe6b0dc6c3bc030cd5983c675"
+  },
+  "jarvis_sound_engine_bank/snare/layered_clap_01.wav": {
+    "before": null,
+    "after": "e8788ff6fd613d8532f2035b89ab49813ad29e2ed933b110f32aeb1e50b037d9"
+  },
+  "jarvis_sound_engine_bank/snare/layered_clap_02.wav": {
+    "before": null,
+    "after": "e2440221cb6511f85781d61323174458f8132aea3e2b7bcf1a0a43b21450921b"
+  },
+  "jarvis_sound_engine_bank/snare/layered_clap_03.wav": {
+    "before": null,
+    "after": "39b928984c6594cfea74d172c587025215e7c47e65e8560a6b3b849df2a5aeca"
+  },
+  "jarvis_sound_engine_bank/snare/layered_clap_04.wav": {
+    "before": null,
+    "after": "b680ed0c5476175cdd003ba0505c08a82c0b5d69f61bd114f9862cb3c6073cea"
+  },
+  "jarvis_sound_engine_bank/snare/rim_crack_01.wav": {
+    "before": null,
+    "after": "a74cd75d07fed8127d9c9d131105d070b3a0640d7bcfb07a95e9e79820b26699"
+  },
+  "jarvis_sound_engine_bank/snare/rim_crack_02.wav": {
+    "before": null,
+    "after": "d37d8a760c9f156c09cfdacf79a7ec1197337d03065c84ebbf4a4091147f33db"
+  },
+  "jarvis_sound_engine_bank/snare/rim_crack_03.wav": {
+    "before": null,
+    "after": "f06f8b1982b6ef978a3208c79786a0913cfea6bfa7d793f74d0f187355e72e87"
+  },
+  "jarvis_sound_engine_bank/snare/rim_crack_04.wav": {
+    "before": null,
+    "after": "56978cb2f356efe6e83110d2f68c3ce8376981104d7c8a42a2f1846916368767"
+  },
+  "jarvis_sound_engine_bank/snare/wide_clap_01.wav": {
+    "before": null,
+    "after": "343fe179ca6e274092ffe9d86dadce65eaba69d3c8b0cb3ed3d8ab7f385be8fc"
+  },
+  "jarvis_sound_engine_bank/snare/wide_clap_02.wav": {
+    "before": null,
+    "after": "eb7620bdeb0f4602733fa9e081c44cb8c4adfc6800ca18ce2a08723d3fa2119b"
+  },
+  "jarvis_sound_engine_bank/snare/wide_clap_03.wav": {
+    "before": null,
+    "after": "7173cc32839e8afb45427631f9c66df961337db3f8a37472e723b1455b110924"
+  },
+  "jarvis_sound_engine_bank/snare/wide_clap_04.wav": {
+    "before": null,
+    "after": "fe20b1a1b988edfbbc64c697cbc34d8a5c14ac80818fdd69705b78ed458e3f5d"
+  }
+}

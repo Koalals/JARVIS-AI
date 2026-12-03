@@ -1,0 +1,18 @@
+[
+  {
+    "path": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\jarvis.py",
+    "existed": true
+  },
+  {
+    "path": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\jarvis_dota_stacks.py",
+    "existed": false
+  },
+  {
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\dota 2 beta\\game\\dota\\cfg\\gamestate_integration\\gamestate_integration_jarvis_stacks.cfg",
+    "existed": false
+  },
+  {
+    "path": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\dota_stack_settings.json",
+    "existed": false
+  }
+]

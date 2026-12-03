@@ -1,0 +1,44 @@
+{
+  "kick": {
+    "name": "distorted_03",
+    "source": "builtin",
+    "file": "samples/kick.wav",
+    "sha256": "4fd985fa114842158c22e1ed449dcc3d3f61b41eb6fb549ef834193747ae4abc",
+    "root_midi": null
+  },
+  "snare": {
+    "name": "layered_clap_01",
+    "source": "builtin",
+    "file": "samples/snare.wav",
+    "sha256": "380e5f38bfa8ad53528a74bce11bc39252a798b236ee2ff38b10dd2b967ee604",
+    "root_midi": null
+  },
+  "hihat": {
+    "name": "metallic_01",
+    "source": "builtin",
+    "file": "samples/hihat.wav",
+    "sha256": "e1ef8fe0d5244a2d829fe611785f11ee10c765e15b63bacc3e81d49709c85f6c",
+    "root_midi": null
+  },
+  "bass": {
+    "name": "sub",
+    "source": "builtin",
+    "file": "samples/bass.wav",
+    "sha256": "42ce4e0c9af8d0603e9a0e9a596953578e2a784097106e76aa506c4a0fa523f2",
+    "root_midi": 36
+  },
+  "chords": {
+    "name": "dark_strings",
+    "source": "builtin",
+    "file": "samples/chords.wav",
+    "sha256": "bf4b8bebe580f4f4d520112cc70a5dcdc4b5671060494c9ddb555c01e9ad724f",
+    "root_midi": 60
+  },
+  "melody": {
+    "name": "bell",
+    "source": "builtin",
+    "file": "samples/melody.wav",
+    "sha256": "c9640fbf3b9afc156be7afd2a3ab752d2b162210c603bec9a8c0877fea797635",
+    "root_midi": 72
+  }
+}

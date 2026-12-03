@@ -1,0 +1,17 @@
+{
+  "windows": 1,
+  "com_mode": 0,
+  "uia_nodes": 8,
+  "control_types": {
+    "Pane": 8
+  },
+  "search_navigation": false,
+  "search_field": false,
+  "search_value_pattern": false,
+  "tracks_filter": false,
+  "tracks_selected": false,
+  "first_row": false,
+  "first_play": false,
+  "media_session": false,
+  "recognized_navigation_labels": []
+}

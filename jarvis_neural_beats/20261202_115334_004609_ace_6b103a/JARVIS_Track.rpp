@@ -1,0 +1,20 @@
+<REAPER_PROJECT 0.1 "7.0" 0
+  TEMPO 140 4 4
+  <TRACK {B63C959C-C1B5-4F4F-A5C9-AF15738EAAFA}
+    NAME "mix"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 30.000000000
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "mix"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_neural_beats/20261202_115334_004609_ace_6b103a/mix.wav"
+      >
+    >
+  >
+>

@@ -1,0 +1,105 @@
+<REAPER_PROJECT 0.1 "7.0" 0
+  TEMPO 140 4 4
+  <TRACK {F9FD1131-7571-48AB-9109-092937648627}
+    NAME "kick"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 13.714285714
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "kick"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_beats/20261201_161106_891659_trap_140bpm/kick.wav"
+      >
+    >
+  >
+  <TRACK {EB769DE6-7B4E-43AC-9421-71373BF89838}
+    NAME "snare"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 13.714285714
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "snare"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_beats/20261201_161106_891659_trap_140bpm/snare.wav"
+      >
+    >
+  >
+  <TRACK {868BAA7D-6028-4FC7-8F8C-1DFF0934AB4A}
+    NAME "hihat"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 13.714285714
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "hihat"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_beats/20261201_161106_891659_trap_140bpm/hihat.wav"
+      >
+    >
+  >
+  <TRACK {0745F0F4-F789-4DA9-A55A-9333AC694481}
+    NAME "bass"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 13.714285714
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "bass"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_beats/20261201_161106_891659_trap_140bpm/bass.wav"
+      >
+    >
+  >
+  <TRACK {3C19141B-86E6-4407-ABF2-276D2FCDE832}
+    NAME "chords"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 13.714285714
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "chords"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_beats/20261201_161106_891659_trap_140bpm/chords.wav"
+      >
+    >
+  >
+  <TRACK {B2E53F75-97C0-4FE1-9B2A-3A2CBDF12D38}
+    NAME "melody"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 13.714285714
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "melody"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_beats/20261201_161106_891659_trap_140bpm/melody.wav"
+      >
+    >
+  >
+>

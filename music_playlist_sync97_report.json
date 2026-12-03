@@ -1,0 +1,548 @@
+{
+  "expected": 3243,
+  "scanned": 3236,
+  "complete": false,
+  "reason": "Reached playlist end; track count is incomplete or unknown",
+  "recent_windows": [
+    {
+      "stage": "waiting",
+      "pos": 178880,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "accepted",
+      "pos": 178880,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "waiting",
+      "pos": 179310,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "waiting",
+      "pos": 179310,
+      "height": 181688,
+      "rows": 10,
+      "busy": true,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "accepted",
+      "pos": 179310,
+      "height": 181688,
+      "rows": 10,
+      "busy": true,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "waiting",
+      "pos": 179740,
+      "height": 181688,
+      "rows": 10,
+      "busy": true,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "waiting",
+      "pos": 179740,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3204
+    },
+    {
+      "stage": "accepted",
+      "pos": 179740,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3227
+    },
+    {
+      "stage": "waiting",
+      "pos": 180170,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3227
+    },
+    {
+      "stage": "accepted",
+      "pos": 180170,
+      "height": 181688,
+      "rows": 33,
+      "busy": false,
+      "bottom": false,
+      "scanned": 3227
+    },
+    {
+      "stage": "waiting",
+      "pos": 180600,
+      "height": 181688,
+      "rows": 10,
+      "busy": true,
+      "bottom": false,
+      "scanned": 3227
+    },
+    {
+      "stage": "accepted",
+      "pos": 180600,
+      "height": 181688,
+      "rows": 10,
+      "busy": true,
+      "bottom": false,
+      "scanned": 3227
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 3,
+      "busy": true,
+      "bottom": true,
+      "scanned": 3227
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 3,
+      "busy": true,
+      "bottom": true,
+      "scanned": 3227
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3227
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "waiting",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    },
+    {
+      "stage": "accepted",
+      "pos": 181026,
+      "height": 181688,
+      "rows": 12,
+      "busy": false,
+      "bottom": true,
+      "scanned": 3236
+    }
+  ]
+}

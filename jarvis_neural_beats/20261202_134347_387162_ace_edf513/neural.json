@@ -1,0 +1,24 @@
+{
+  "seed": 477704923,
+  "task_id": "79648b00-d6f4-4175-8afa-ac04b89a11ea",
+  "requested_bpm": 142,
+  "bpm": 142,
+  "prompt": "Джарвис, длина бита 16 тактов при 120 BPM, UK drill, dark, D# minor, 142 BPM, instrumental, distinctive arrangement, clean production",
+  "requested_seconds": 15,
+  "engine": "ACE-Step 1.5",
+  "model_metadata": {
+    "bpm": 142,
+    "duration": 15.0,
+    "genres": "N/A",
+    "keyscale": "N/A",
+    "timesignature": "4",
+    "prompt": "Джарвис, длина бита 16 тактов при 120 BPM, UK drill, dark, D# minor, 142 BPM, instrumental, distinctive arrangement, clean production, instrumental beat, no vocals, no singing, no spoken words",
+    "lyrics": "[inst]"
+  },
+  "dit_model": "acestep-v15-turbo",
+  "generation_info": "**🎵 Total generation time (1 song): 48.86s**\n- 48.86s per song\n- DiT phase (1 song): 48.86s",
+  "generation_seconds": 102.41,
+  "audio_processing_seconds": 0.23,
+  "seconds": 15.0,
+  "flp_seconds": 3.79
+}

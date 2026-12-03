@@ -1,0 +1,10 @@
+{
+  "before": {
+    "jarvis.py": "458d5439beef4876f8177b68e340279667101ed7c50e3c4a5fdeb333b98db230",
+    "speech_input.py": "bbc85ce33cf2e4f837f2f78ec25c15ebb32d25b1a1b54898ad3b536cf186556e"
+  },
+  "after": {
+    "jarvis.py": "2a8e26563d5cfad86d18df66d1861f8711d90559c8036cd03f8cd6906d4c98e0",
+    "speech_input.py": "5595e50bb28470c2ae45c7aeba078ec955d96c25e6cadab5dbc7eda62baf867a"
+  }
+}

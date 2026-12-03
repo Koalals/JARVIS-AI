@@ -1,0 +1,6 @@
+PASS: generation and basic DXF validation (ezdxf 1.4.4).
+PASS: installation script in a test folder using MARK II source from the original update.
+PASS: preservation and backup of existing settings, including unknown fields.
+PASS: ARCHITECT actual function generates and validates DXF after confirmation; declined confirmation creates no file.
+PASS: FINAL status rejected even with all approval flags true (footprint-only generator).
+NOT TESTED: Windows CMD execution, pip download on user's PC, GUI interaction, AutoCAD 2025 opening/saving, GOST/SPDS compliance.

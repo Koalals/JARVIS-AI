@@ -1,0 +1,9 @@
+{
+  "stream": true,
+  "piper": false,
+  "vad": false,
+  "aec": false,
+  "semantic": false,
+  "gaming": false,
+  "warm": false
+}

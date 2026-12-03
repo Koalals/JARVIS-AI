@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Jarvis VkusVill Opera GX",
+  "version": "1.1.0",
+  "description": "Fixed mini cheesecake checkout, with a locally configured maximum total.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAl7GUCsCL98oNh1G7Z5GdjgTeoHZ4usGgt6LlBg2ciwVQ3A5RmKFjeKYWQSRKcr2tYjb/BMLdl17BbHXsupRLHhJhczKOrKAp+IOBEnHd/QHWkTkrAIdyCOMWYlnZjoedSKNY/VuywUx4Lkwubtq+vbew89XlitllekWIIFekZv8xB3DHZcehN7oZtqHp5OkIa5pR7yked7TmQno+hEB462lNuRcEC8nj4/V+ZKVDGHxgyYqda3IVse6kWifxRwL3E86rigNTOX+P+vdCYqd9m9zVJ9LY2EiCbQAXP+et3Zfbyh7aaF9u9ts1pvv+i2N/oqMwCh3YlX9VVImO2DAdnQIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://vkusvill.ru/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Reconnect Jarvis VkusVill"
+  }
+}

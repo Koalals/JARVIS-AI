@@ -1,0 +1,2266 @@
+{
+ "app": "Jarvis desktop organizer v1",
+ "enabled": true,
+ "initialized": true,
+ "operation": "",
+ "items": {
+  ".live_voice_venv": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/.live_voice_venv.lnk",
+   "id": [
+    14327157759303881366,
+    17732923533067651
+   ],
+   "hide": true
+  },
+  ".snacks_ack.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.snacks_ack.json.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247741
+   ],
+   "hide": false
+  },
+  ".snacks_alive.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.snacks_alive.json.lnk",
+   "id": [
+    14327157759303881366,
+    143270763146101407
+   ],
+   "hide": false
+  },
+  ".snacks_claims": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/.snacks_claims.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247719
+   ],
+   "hide": true
+  },
+  ".snacks_lock": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.snacks_lock.lnk",
+   "id": [
+    14327157759303881366,
+    120471290032422165
+   ],
+   "hide": false
+  },
+  ".telegram_web_v2_ack.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.telegram_web_v2_ack.json.lnk",
+   "id": [
+    14327157759303881366,
+    179018085188038980
+   ],
+   "hide": false
+  },
+  ".telegram_web_v2_alive.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.telegram_web_v2_alive.json.lnk",
+   "id": [
+    14327157759303881366,
+    48132221017897523
+   ],
+   "hide": false
+  },
+  ".telegram_web_v2_claim": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/.telegram_web_v2_claim.lnk",
+   "id": [
+    14327157759303881366,
+    11258999068880478
+   ],
+   "hide": true
+  },
+  ".telegram_web_v2_last_attempt.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.telegram_web_v2_last_attempt.json.lnk",
+   "id": [
+    14327157759303881366,
+    88664617663918464
+   ],
+   "hide": false
+  },
+  ".telegram_web_v2_lock": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.telegram_web_v2_lock.lnk",
+   "id": [
+    14327157759303881366,
+    20547673300178213
+   ],
+   "hide": false
+  },
+  ".ultron2-update.lock": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/.ultron2-update.lock.lnk",
+   "id": [
+    14327157759303881366,
+    97953291895605467
+   ],
+   "hide": false
+  },
+  ".ultron_venv": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/.ultron_venv.lnk",
+   "id": [
+    14327157759303881366,
+    15762598696907838
+   ],
+   "hide": true
+  },
+  ".venv": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/.venv.lnk",
+   "id": [
+    14327157759303881366,
+    2533274792000726
+   ],
+   "hide": true
+  },
+  ".venv_old": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/.venv_old.lnk",
+   "id": [
+    14327157759303881366,
+    26177172835624572
+   ],
+   "hide": true
+  },
+  ".voice_venv": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/.voice_venv.lnk",
+   "id": [
+    14327157759303881366,
+    41939771530145583
+   ],
+   "hide": true
+  },
+  "__pycache__": {
+   "kind": "view",
+   "dest": "Программа/Модули/__pycache__.lnk",
+   "id": [
+    14327157759303881366,
+    5066549582345805
+   ],
+   "hide": true
+  },
+  "ace_audio.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ace_audio.py.lnk",
+   "id": [
+    14327157759303881366,
+    155374187144579489
+   ],
+   "hide": false
+  },
+  "ace_only.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ace_only.py.lnk",
+   "id": [
+    14327157759303881366,
+    281474978643148
+   ],
+   "hide": false
+  },
+  "ai_debug.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/ai_debug.json.lnk",
+   "id": [
+    14327157759303881366,
+    63331869760190397
+   ],
+   "hide": false
+  },
+  "AI_GUIDE.txt": {
+   "kind": "move",
+   "dest": "Инструкции/AI_GUIDE.txt",
+   "id": [
+    14327157759303881366,
+    179299560166241287
+   ],
+   "hide": false
+  },
+  "AutoCAD_Architect_AI": {
+   "kind": "view",
+   "dest": "Проекты и музыка/AutoCAD_Architect_AI.lnk",
+   "id": [
+    14327157759303881366,
+    10977524092601519
+   ],
+   "hide": true
+  },
+  "backup_ace_only_20261202_013008_688671": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ace_only_20261202_013008_688671.lnk",
+   "id": [
+    14327157759303881366,
+    5348024559434780
+   ],
+   "hide": true
+  },
+  "backup_ace_speed_20261202_114842_109963": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ace_speed_20261202_114842_109963.lnk",
+   "id": [
+    14327157759303881366,
+    281474978643142
+   ],
+   "hide": true
+  },
+  "backup_ai_20261129_172821_407476": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ai_20261129_172821_407476.lnk",
+   "id": [
+    14327157759303881366,
+    11821949023400968
+   ],
+   "hide": true
+  },
+  "backup_ai_local_20261129_175627_511162": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ai_local_20261129_175627_511162.lnk",
+   "id": [
+    14327157759303881366,
+    11821949023400972
+   ],
+   "hide": true
+  },
+  "backup_ai_local_20261129_180630_475189": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ai_local_20261129_180630_475189.lnk",
+   "id": [
+    14327157759303881366,
+    33776997206832152
+   ],
+   "hide": true
+  },
+  "backup_app_names_20261129_183739_300179": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_app_names_20261129_183739_300179.lnk",
+   "id": [
+    14327157759303881366,
+    10133099163189841
+   ],
+   "hide": true
+  },
+  "backup_artist_961_20261130_083643_239553": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_artist_961_20261130_083643_239553.lnk",
+   "id": [
+    14327157759303881366,
+    38843546786643413
+   ],
+   "hide": true
+  },
+  "backup_close_apps_20261129_184823_845424": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_close_apps_20261129_184823_845424.lnk",
+   "id": [
+    14327157759303881366,
+    4503599628977063
+   ],
+   "hide": true
+  },
+  "backup_dota_20261129_165930_530823": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_dota_20261129_165930_530823.lnk",
+   "id": [
+    14327157759303881366,
+    8444249302873158
+   ],
+   "hide": true
+  },
+  "backup_dota_20261129_170801_060106": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_dota_20261129_170801_060106.lnk",
+   "id": [
+    14327157759303881366,
+    5910974512477296
+   ],
+   "hide": true
+  },
+  "backup_dota_invite_20261129_215015_671020": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_dota_invite_20261129_215015_671020.lnk",
+   "id": [
+    14327157759303881366,
+    6755399441497293
+   ],
+   "hide": true
+  },
+  "backup_dota_stacks_20261130_085601_182599": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_dota_stacks_20261130_085601_182599.lnk",
+   "id": [
+    14327157759303881366,
+    45317471250989590
+   ],
+   "hide": true
+  },
+  "backup_first_track_20261129_185844_257198": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_first_track_20261129_185844_257198.lnk",
+   "id": [
+    14327157759303881366,
+    1688849860268615
+   ],
+   "hide": true
+  },
+  "backup_live_conversation_20261130_131006_609925": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_live_conversation_20261130_131006_609925.lnk",
+   "id": [
+    14327157759303881366,
+    222083756625016461
+   ],
+   "hide": true
+  },
+  "backup_live_voice_20261202_121851_066622": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_live_voice_20261202_121851_066622.lnk",
+   "id": [
+    14327157759303881366,
+    76842668642533418
+   ],
+   "hide": true
+  },
+  "backup_mark2_20261201_151048_644064": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_mark2_20261201_151048_644064.lnk",
+   "id": [
+    14327157759303881366,
+    7881299348783697
+   ],
+   "hide": true
+  },
+  "backup_mark3_20261201_154357_932646": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_mark3_20261201_154357_932646.lnk",
+   "id": [
+    14327157759303881366,
+    2251799815428364
+   ],
+   "hide": true
+  },
+  "backup_mark4_20261201_155320_046370": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_mark4_20261201_155320_046370.lnk",
+   "id": [
+    14327157759303881366,
+    27021597765326874
+   ],
+   "hide": true
+  },
+  "backup_mark5_20261201_160429_465888": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_mark5_20261201_160429_465888.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885297214
+   ],
+   "hide": true
+  },
+  "backup_music_20261129_185421_917137": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_20261129_185421_917137.lnk",
+   "id": [
+    14327157759303881366,
+    18014398509485548
+   ],
+   "hide": true
+  },
+  "backup_music_background_v6_20261129_192215_930962": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_background_v6_20261129_192215_930962.lnk",
+   "id": [
+    14327157759303881366,
+    1136314480980967484
+   ],
+   "hide": true
+  },
+  "backup_music_background_v7_20261129_192748_315436": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_background_v7_20261129_192748_315436.lnk",
+   "id": [
+    14327157759303881366,
+    11491497399189303468
+   ],
+   "hide": true
+  },
+  "backup_music_cdp_v82_20261129_195020_809505": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_cdp_v82_20261129_195020_809505.lnk",
+   "id": [
+    14327157759303881366,
+    135389463797939528
+   ],
+   "hide": true
+  },
+  "backup_music_cdp_v91_20261129_201554_741578": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_cdp_v91_20261129_201554_741578.lnk",
+   "id": [
+    14327157759303881366,
+    47569271064288798
+   ],
+   "hide": true
+  },
+  "backup_music_cdp_v92_20261129_201945_286157": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_cdp_v92_20261129_201945_286157.lnk",
+   "id": [
+    14327157759303881366,
+    60235645016259901
+   ],
+   "hide": true
+  },
+  "backup_music_cdp_v95_20261129_205329_762195": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_cdp_v95_20261129_205329_762195.lnk",
+   "id": [
+    14327157759303881366,
+    42221246506904962
+   ],
+   "hide": true
+  },
+  "backup_music_cdp_v96_20261129_210204_140445": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_cdp_v96_20261129_210204_140445.lnk",
+   "id": [
+    14327157759303881366,
+    41095346600064649
+   ],
+   "hide": true
+  },
+  "backup_music_cdp_v9_20261129_200202_705108": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_cdp_v9_20261129_200202_705108.lnk",
+   "id": [
+    14327157759303881366,
+    21392098230143773
+   ],
+   "hide": true
+  },
+  "backup_music_v3_20261129_190351_098266": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_v3_20261129_190351_098266.lnk",
+   "id": [
+    14327157759303881366,
+    22799473113590280
+   ],
+   "hide": true
+  },
+  "backup_music_v4_20261129_191154_442725": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_v4_20261129_191154_442725.lnk",
+   "id": [
+    14327157759303881366,
+    2814749767111188
+   ],
+   "hide": true
+  },
+  "backup_music_v5_20261129_191818_293732": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_music_v5_20261129_191818_293732.lnk",
+   "id": [
+    14327157759303881366,
+    50384020831253421
+   ],
+   "hide": true
+  },
+  "backup_neural_20261202_005229_496482": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_neural_20261202_005229_496482.lnk",
+   "id": [
+    14327157759303881366,
+    29554872555191920
+   ],
+   "hide": true
+  },
+  "backup_one_studio_20261202_012203_480036": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_one_studio_20261202_012203_480036.lnk",
+   "id": [
+    14327157759303881366,
+    5348024559434694
+   ],
+   "hide": true
+  },
+  "backup_opera_gx_20261129_184208_350509": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_opera_gx_20261129_184208_350509.lnk",
+   "id": [
+    14327157759303881366,
+    15481123719357344
+   ],
+   "hide": true
+  },
+  "backup_phonetic_963_20261130_084632_542457": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_phonetic_963_20261130_084632_542457.lnk",
+   "id": [
+    14327157759303881366,
+    379991218559408200
+   ],
+   "hide": true
+  },
+  "backup_protocol_speech_20261129_213125_328152": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_protocol_speech_20261129_213125_328152.lnk",
+   "id": [
+    14327157759303881366,
+    57983845202711609
+   ],
+   "hide": true
+  },
+  "backup_quail_20261130_124408_605961": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_quail_20261130_124408_605961.lnk",
+   "id": [
+    14327157759303881366,
+    15762598696909265
+   ],
+   "hide": true
+  },
+  "backup_red_protocol_20261129_212802_909783": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_red_protocol_20261129_212802_909783.lnk",
+   "id": [
+    14327157759303881366,
+    81346268269695193
+   ],
+   "hide": true
+  },
+  "backup_repair_cancel_20261129_204851_539553": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_repair_cancel_20261129_204851_539553.lnk",
+   "id": [
+    14327157759303881366,
+    58828270132825352
+   ],
+   "hide": true
+  },
+  "backup_snacks_20261130_192515_964663": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_snacks_20261130_192515_964663.lnk",
+   "id": [
+    14327157759303881366,
+    153403862307553012
+   ],
+   "hide": true
+  },
+  "backup_snacks_opera_20261130_193251_455548": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_snacks_opera_20261130_193251_455548.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247701
+   ],
+   "hide": true
+  },
+  "backup_sound_engine_20261202_004315_864870": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_sound_engine_20261202_004315_864870.lnk",
+   "id": [
+    14327157759303881366,
+    508062332962950490
+   ],
+   "hide": true
+  },
+  "backup_speech_fix_20261129_183121_731373": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_speech_fix_20261129_183121_731373.lnk",
+   "id": [
+    14327157759303881366,
+    4503599628976775
+   ],
+   "hide": true
+  },
+  "backup_stack_speech_20261130_090441_794621": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_stack_speech_20261130_090441_794621.lnk",
+   "id": [
+    14327157759303881366,
+    39406496740070703
+   ],
+   "hide": true
+  },
+  "backup_stack_speech_20261130_090900_687013": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_stack_speech_20261130_090900_687013.lnk",
+   "id": [
+    14327157759303881366,
+    16888498603218025
+   ],
+   "hide": true
+  },
+  "backup_telegram_20261129_171637_363764": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_20261129_171637_363764.lnk",
+   "id": [
+    14327157759303881366,
+    5066549582345377
+   ],
+   "hide": true
+  },
+  "backup_telegram_members_20261129_221244_807977": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_members_20261129_221244_807977.lnk",
+   "id": [
+    14327157759303881366,
+    10977524092208379
+   ],
+   "hide": true
+  },
+  "backup_telegram_send204_20261129_222439_453080": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send204_20261129_222439_453080.lnk",
+   "id": [
+    14327157759303881366,
+    21955048183600286
+   ],
+   "hide": true
+  },
+  "backup_telegram_send205_20261129_223722_175264": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send205_20261129_223722_175264.lnk",
+   "id": [
+    14327157759303881366,
+    56576470318855367
+   ],
+   "hide": true
+  },
+  "backup_telegram_send206_20261130_080707_063144": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send206_20261130_080707_063144.lnk",
+   "id": [
+    14327157759303881366,
+    274438102293216750
+   ],
+   "hide": true
+  },
+  "backup_telegram_send207_20261130_081455_371895": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send207_20261130_081455_371895.lnk",
+   "id": [
+    14327157759303881366,
+    53480245575586485
+   ],
+   "hide": true
+  },
+  "backup_telegram_send208_20261130_082017_741239": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send208_20261130_082017_741239.lnk",
+   "id": [
+    14327157759303881366,
+    27303072741498819
+   ],
+   "hide": true
+  },
+  "backup_telegram_send209_20261130_082647_621505": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send209_20261130_082647_621505.lnk",
+   "id": [
+    14327157759303881366,
+    60798594970067049
+   ],
+   "hide": true
+  },
+  "backup_telegram_send210_20261130_083144_291147": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_send210_20261130_083144_291147.lnk",
+   "id": [
+    14327157759303881366,
+    28147497671638327
+   ],
+   "hide": true
+  },
+  "backup_telegram_web_v201_20261129_220300_145975": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_web_v201_20261129_220300_145975.lnk",
+   "id": [
+    14327157759303881366,
+    16325548649662237
+   ],
+   "hide": true
+  },
+  "backup_telegram_web_v2_20261129_215828_797175": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_telegram_web_v2_20261129_215828_797175.lnk",
+   "id": [
+    14327157759303881366,
+    20829148277035597
+   ],
+   "hide": true
+  },
+  "backup_title_962_20261130_084247_072056": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_title_962_20261130_084247_072056.lnk",
+   "id": [
+    14327157759303881366,
+    66428094504287930
+   ],
+   "hide": true
+  },
+  "backup_ultron2_20261202_134235_106114": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ultron2_20261202_134235_106114.lnk",
+   "id": [
+    14327157759303881366,
+    179299560164985041
+   ],
+   "hide": true
+  },
+  "backup_ultron_20261201_145437_738661": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ultron_20261201_145437_738661.lnk",
+   "id": [
+    14327157759303881366,
+    39969446694015805
+   ],
+   "hide": true
+  },
+  "backup_ultron_next_20261202_123119_710996": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_ultron_next_20261202_123119_710996.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885257989
+   ],
+   "hide": true
+  },
+  "backup_voice_fix_20261129_182726_017267": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_voice_fix_20261129_182726_017267.lnk",
+   "id": [
+    14327157759303881366,
+    3096224745422173
+   ],
+   "hide": true
+  },
+  "backup_voice_intelligence_20261130_125803_265860": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/backup_voice_intelligence_20261130_125803_265860.lnk",
+   "id": [
+    14327157759303881366,
+    28428972648499686
+   ],
+   "hide": true
+  },
+  "Check_AI.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Check_AI.bat.lnk",
+   "id": [
+    14327157759303881366,
+    5066549582345380
+   ],
+   "hide": false
+  },
+  "command_router.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/command_router.py.lnk",
+   "id": [
+    14327157759303881366,
+    68961369294427299
+   ],
+   "hide": false
+  },
+  "design_backup_20261129_204345_394981": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/design_backup_20261129_204345_394981.lnk",
+   "id": [
+    14327157759303881366,
+    29273397578183952
+   ],
+   "hide": true
+  },
+  "dialogue.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/dialogue.py.lnk",
+   "id": [
+    14327157759303881366,
+    5066549582345382
+   ],
+   "hide": false
+  },
+  "Disable_Telegram.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Disable_Telegram.bat.lnk",
+   "id": [
+    14327157759303881366,
+    5066549582345383
+   ],
+   "hide": false
+  },
+  "dota": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/dota.lnk",
+   "id": [
+    14327157759303881366,
+    5348024559056044
+   ],
+   "hide": true
+  },
+  "dota_check.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/dota_check.py.lnk",
+   "id": [
+    14327157759303881366,
+    9851624186426571
+   ],
+   "hide": false
+  },
+  "dota_commands.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/dota_commands.py.lnk",
+   "id": [
+    14327157759303881366,
+    10133099163137228
+   ],
+   "hide": false
+  },
+  "dota_control.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/dota_control.py.lnk",
+   "id": [
+    14327157759303881366,
+    8162774326162637
+   ],
+   "hide": false
+  },
+  "dota_desktop.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/dota_desktop.py.lnk",
+   "id": [
+    14327157759303881366,
+    8444249302873309
+   ],
+   "hide": false
+  },
+  "DOTA_FIX_README.txt": {
+   "kind": "move",
+   "dest": "Инструкции/DOTA_FIX_README.txt",
+   "id": [
+    14327157759303881366,
+    67272519435400414
+   ],
+   "hide": false
+  },
+  "DOTA_GUIDE.txt": {
+   "kind": "move",
+   "dest": "Инструкции/DOTA_GUIDE.txt",
+   "id": [
+    14327157759303881366,
+    9007199256294623
+   ],
+   "hide": false
+  },
+  "dota_stack_settings.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/dota_stack_settings.json.lnk",
+   "id": [
+    14327157759303881366,
+    98516241849289268
+   ],
+   "hide": false
+  },
+  "dota_vision.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/dota_vision.py.lnk",
+   "id": [
+    14327157759303881366,
+    5910974512477415
+   ],
+   "hide": false
+  },
+  "DOTAview": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/DOTAview.lnk",
+   "id": [
+    14327157759303881366,
+    5066549582345396
+   ],
+   "hide": true
+  },
+  "jarvis.log": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/jarvis.log.lnk",
+   "id": [
+    14327157759303881366,
+    44191571345126638
+   ],
+   "hide": false
+  },
+  "jarvis.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis.py.lnk",
+   "id": [
+    14327157759303881366,
+    85849867896997671
+   ],
+   "hide": false
+  },
+  "jarvis_action_status.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_action_status.py.lnk",
+   "id": [
+    14327157759303881366,
+    99360666778888801
+   ],
+   "hide": false
+  },
+  "jarvis_ai.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_ai.py.lnk",
+   "id": [
+    14327157759303881366,
+    157625986958257595
+   ],
+   "hide": false
+  },
+  "jarvis_beats": {
+   "kind": "view",
+   "dest": "Проекты и музыка/jarvis_beats.lnk",
+   "id": [
+    14327157759303881366,
+    42502721483616972
+   ],
+   "hide": true
+  },
+  "jarvis_close_apps.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_close_apps.py.lnk",
+   "id": [
+    14327157759303881366,
+    4503599628976823
+   ],
+   "hide": false
+  },
+  "jarvis_dota_stacks.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_dota_stacks.py.lnk",
+   "id": [
+    14327157759303881366,
+    15481123719664764
+   ],
+   "hide": false
+  },
+  "jarvis_generation_cancel.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_generation_cancel.py.lnk",
+   "id": [
+    14327157759303881366,
+    83035118129941901
+   ],
+   "hide": false
+  },
+  "jarvis_midi_worker.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_midi_worker.py.lnk",
+   "id": [
+    14327157759303881366,
+    844424931978562
+   ],
+   "hide": false
+  },
+  "jarvis_music_artist_fix.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_music_artist_fix.py.lnk",
+   "id": [
+    14327157759303881366,
+    24206847997689611
+   ],
+   "hide": false
+  },
+  "jarvis_music_cdp.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_music_cdp.py.lnk",
+   "id": [
+    14327157759303881366,
+    90353467524254348
+   ],
+   "hide": false
+  },
+  "jarvis_music_v9.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_music_v9.py.lnk",
+   "id": [
+    14327157759303881366,
+    50384020831516411
+   ],
+   "hide": false
+  },
+  "jarvis_neural_beats": {
+   "kind": "view",
+   "dest": "Проекты и музыка/jarvis_neural_beats.lnk",
+   "id": [
+    14327157759303881366,
+    844424932005505
+   ],
+   "hide": true
+  },
+  "jarvis_neural_tools": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/jarvis_neural_tools.lnk",
+   "id": [
+    14327157759303881366,
+    1970324838821188
+   ],
+   "hide": true
+  },
+  "jarvis_quail.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_quail.py.lnk",
+   "id": [
+    14327157759303881366,
+    95982967058363791
+   ],
+   "hide": false
+  },
+  "jarvis_quail_config.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/jarvis_quail_config.json.lnk",
+   "id": [
+    14327157759303881366,
+    4503599628490737
+   ],
+   "hide": false
+  },
+  "jarvis_snacks.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_snacks.py.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247703
+   ],
+   "hide": false
+  },
+  "jarvis_sound_engine_bank": {
+   "kind": "view",
+   "dest": "Проекты и музыка/jarvis_sound_engine_bank.lnk",
+   "id": [
+    14327157759303881366,
+    844424931978432
+   ],
+   "hide": true
+  },
+  "jarvis_track_language.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_track_language.py.lnk",
+   "id": [
+    14327157759303881366,
+    18014398510054877
+   ],
+   "hide": false
+  },
+  "jarvis_voice_intelligence.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_voice_intelligence.py.lnk",
+   "id": [
+    14327157759303881366,
+    27021597764557189
+   ],
+   "hide": false
+  },
+  "jarvis_voice_worker.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_voice_worker.py.lnk",
+   "id": [
+    14327157759303881366,
+    232498330763006988
+   ],
+   "hide": false
+  },
+  "jarvis_yandex_music.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/jarvis_yandex_music.py.lnk",
+   "id": [
+    14327157759303881366,
+    27584547718217417
+   ],
+   "hide": false
+  },
+  "launch_support.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/launch_support.py.lnk",
+   "id": [
+    14327157759303881366,
+    1125899906847249
+   ],
+   "hide": false
+  },
+  "live_voice_models": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/live_voice_models.lnk",
+   "id": [
+    14327157759303881366,
+    10133099162077417
+   ],
+   "hide": true
+  },
+  "live_voice_worker.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/live_voice_worker.py.lnk",
+   "id": [
+    14327157759303881366,
+    39969446693448429
+   ],
+   "hide": false
+  },
+  "mark2_backups": {
+   "kind": "view",
+   "dest": "Архив/Резервные копии/mark2_backups.lnk",
+   "id": [
+    14327157759303881366,
+    58546795156459683
+   ],
+   "hide": true
+  },
+  "mark2_core.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark2_core.py.lnk",
+   "id": [
+    14327157759303881366,
+    17169973579648799
+   ],
+   "hide": false
+  },
+  "mark2_drawings": {
+   "kind": "view",
+   "dest": "Проекты и музыка/mark2_drawings.lnk",
+   "id": [
+    14327157759303881366,
+    11821949022733370
+   ],
+   "hide": true
+  },
+  "mark2_services.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark2_services.py.lnk",
+   "id": [
+    14327157759303881366,
+    95982967058631082
+   ],
+   "hide": false
+  },
+  "mark2_settings.before_architect_20261201_153128_330677.json": {
+   "kind": "move",
+   "dest": "Архив/Снимки настроек/mark2_settings.before_architect_20261201_153128_330677.json",
+   "id": [
+    14327157759303881366,
+    130041439240371240
+   ],
+   "hide": false
+  },
+  "mark2_settings.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/mark2_settings.json.lnk",
+   "id": [
+    14327157759303881366,
+    75153818782047594
+   ],
+   "hide": false
+  },
+  "mark2_start.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark2_start.py.lnk",
+   "id": [
+    14327157759303881366,
+    23925373020937779
+   ],
+   "hide": false
+  },
+  "mark2_ui.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark2_ui.py.lnk",
+   "id": [
+    14327157759303881366,
+    5066549581677278
+   ],
+   "hide": false
+  },
+  "mark3_data.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark3_data.py.lnk",
+   "id": [
+    14327157759303881366,
+    76279718688885249
+   ],
+   "hide": false
+  },
+  "mark3_data.sqlite3": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/mark3_data.sqlite3.lnk",
+   "id": [
+    14327157759303881366,
+    237001930391056470
+   ],
+   "hide": false
+  },
+  "mark3_ui.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark3_ui.py.lnk",
+   "id": [
+    14327157759303881366,
+    6192449488519898
+   ],
+   "hide": false
+  },
+  "mark4_data.sqlite3": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/mark4_data.sqlite3.lnk",
+   "id": [
+    14327157759303881366,
+    45880421204148222
+   ],
+   "hide": false
+  },
+  "mark4_services.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark4_services.py.lnk",
+   "id": [
+    14327157759303881366,
+    99923616732580432
+   ],
+   "hide": false
+  },
+  "mark4_ui.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark4_ui.py.lnk",
+   "id": [
+    14327157759303881366,
+    1688849862007073
+   ],
+   "hide": false
+  },
+  "mark5_beats.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark5_beats.py.lnk",
+   "id": [
+    14327157759303881366,
+    1970324838718553
+   ],
+   "hide": false
+  },
+  "mark5_neural.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark5_neural.py.lnk",
+   "id": [
+    14327157759303881366,
+    16325548649515670
+   ],
+   "hide": false
+  },
+  "mark5_services.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark5_services.py.lnk",
+   "id": [
+    14327157759303881366,
+    60517119993088713
+   ],
+   "hide": false
+  },
+  "mark5_sound_engine.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark5_sound_engine.py.lnk",
+   "id": [
+    14327157759303881366,
+    1970324838717990
+   ],
+   "hide": false
+  },
+  "mark5_ui.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/mark5_ui.py.lnk",
+   "id": [
+    14327157759303881366,
+    67835469387565816
+   ],
+   "hide": false
+  },
+  "models": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/models.lnk",
+   "id": [
+    14327157759303881366,
+    21673573208274233
+   ],
+   "hide": true
+  },
+  "music_accessible_exe.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/music_accessible_exe.json.lnk",
+   "id": [
+    14327157759303881366,
+    80501843339296029
+   ],
+   "hide": false
+  },
+  "music_artist_repair_report.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_artist_repair_report.json.lnk",
+   "id": [
+    14327157759303881366,
+    90353467524484525
+   ],
+   "hide": false
+  },
+  "music_background_diagnostic.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_background_diagnostic.json.lnk",
+   "id": [
+    14327157759303881366,
+    110619665847336176
+   ],
+   "hide": false
+  },
+  "music_cdp_v81_diagnostic.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_cdp_v81_diagnostic.json.lnk",
+   "id": [
+    14327157759303881366,
+    484981384872552278
+   ],
+   "hide": false
+  },
+  "music_cdp_v82_verified.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_cdp_v82_verified.json.lnk",
+   "id": [
+    14327157759303881366,
+    154529762214258728
+   ],
+   "hide": false
+  },
+  "music_cdp_v91_likes_diagnostic.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_cdp_v91_likes_diagnostic.json.lnk",
+   "id": [
+    14327157759303881366,
+    141018963332057821
+   ],
+   "hide": false
+  },
+  "music_cdp_v92_likes_diagnostic.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_cdp_v92_likes_diagnostic.json.lnk",
+   "id": [
+    14327157759303881366,
+    736620014051867876
+   ],
+   "hide": false
+  },
+  "music_cdp_v92_search_diagnostic.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/music_cdp_v92_search_diagnostic.json",
+   "id": [
+    14327157759303881366,
+    57983845202424868
+   ],
+   "hide": false
+  },
+  "music_cdp_v95_search_diagnostic.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/music_cdp_v95_search_diagnostic.json",
+   "id": [
+    14327157759303881366,
+    12666373952277217
+   ],
+   "hide": false
+  },
+  "music_cdp_v96_search_diagnostic.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_cdp_v96_search_diagnostic.json.lnk",
+   "id": [
+    14327157759303881366,
+    499899558638184845
+   ],
+   "hide": false
+  },
+  "music_cdp_v9_verified.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_cdp_v9_verified.json.lnk",
+   "id": [
+    14327157759303881366,
+    14073748835711848
+   ],
+   "hide": false
+  },
+  "music_playlist_index.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/music_playlist_index.json.lnk",
+   "id": [
+    14327157759303881366,
+    29554872554929866
+   ],
+   "hide": false
+  },
+  "music_playlist_index_backup_20261129_211311_265708.json": {
+   "kind": "move",
+   "dest": "Архив/Снимки настроек/music_playlist_index_backup_20261129_211311_265708.json",
+   "id": [
+    14327157759303881366,
+    13792273859034699
+   ],
+   "hide": false
+  },
+  "music_playlist_sync97_report.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_playlist_sync97_report.json.lnk",
+   "id": [
+    14327157759303881366,
+    260082878480787261
+   ],
+   "hide": false
+  },
+  "music_unified.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/music_unified.py.lnk",
+   "id": [
+    14327157759303881366,
+    67553994410855175
+   ],
+   "hide": false
+  },
+  "music_unified_ui.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/music_unified_ui.py.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885399875
+   ],
+   "hide": false
+  },
+  "music_v96_health.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_v96_health.json.lnk",
+   "id": [
+    14327157759303881366,
+    810084982973447246
+   ],
+   "hide": false
+  },
+  "music_v96_last_result.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/music_v96_last_result.json.lnk",
+   "id": [
+    14327157759303881366,
+    43910096367161207
+   ],
+   "hide": false
+  },
+  "README.txt": {
+   "kind": "move",
+   "dest": "Инструкции/README.txt",
+   "id": [
+    14327157759303881366,
+    14636698790508048
+   ],
+   "hide": false
+  },
+  "Remove_AI_Key.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Remove_AI_Key.bat.lnk",
+   "id": [
+    14327157759303881366,
+    15762598697350681
+   ],
+   "hide": false
+  },
+  "requirements-dota.txt": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/requirements-dota.txt.lnk",
+   "id": [
+    14327157759303881366,
+    12666373953533468
+   ],
+   "hide": false
+  },
+  "requirements.txt": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/requirements.txt.lnk",
+   "id": [
+    14327157759303881366,
+    30680772463015454
+   ],
+   "hide": false
+  },
+  "settings.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/settings.json.lnk",
+   "id": [
+    14327157759303881366,
+    134263563891518642
+   ],
+   "hide": false
+  },
+  "Setup.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Setup.bat.lnk",
+   "id": [
+    14327157759303881366,
+    9007199256294947
+   ],
+   "hide": false
+  },
+  "Setup_AI.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Setup_AI.bat.lnk",
+   "id": [
+    14327157759303881366,
+    13510798883665451
+   ],
+   "hide": false
+  },
+  "Setup_AI_Local.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Setup_AI_Local.bat.lnk",
+   "id": [
+    14327157759303881366,
+    12666373953533484
+   ],
+   "hide": false
+  },
+  "Setup_Dota.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Setup_Dota.bat.lnk",
+   "id": [
+    14327157759303881366,
+    7599824372741677
+   ],
+   "hide": false
+  },
+  "setup_model.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/setup_model.py.lnk",
+   "id": [
+    14327157759303881366,
+    9288674233005618
+   ],
+   "hide": false
+  },
+  "setup_neural_models.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/setup_neural_models.py.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885399743
+   ],
+   "hide": false
+  },
+  "Setup_Telegram.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Setup_Telegram.bat.lnk",
+   "id": [
+    14327157759303881366,
+    12947848930244148
+   ],
+   "hide": false
+  },
+  "snacks_extension_id.txt": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/snacks_extension_id.txt.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247705
+   ],
+   "hide": false
+  },
+  "snacks_native.cmd": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/snacks_native.cmd.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247704
+   ],
+   "hide": false
+  },
+  "snacks_native.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/snacks_native.py.lnk",
+   "id": [
+    14327157759303881366,
+    28991922601444512
+   ],
+   "hide": false
+  },
+  "snacks_native_manifest.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/snacks_native_manifest.json.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247706
+   ],
+   "hide": false
+  },
+  "snacks_opera_extension": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/snacks_opera_extension.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885247707
+   ],
+   "hide": true
+  },
+  "snacks_report.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/snacks_report.json.lnk",
+   "id": [
+    14327157759303881366,
+    1970324838669030
+   ],
+   "hide": false
+  },
+  "snacks_settings.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/snacks_settings.json.lnk",
+   "id": [
+    14327157759303881366,
+    98516241848964884
+   ],
+   "hide": false
+  },
+  "speech_input.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/speech_input.py.lnk",
+   "id": [
+    14327157759303881366,
+    21110623253834433
+   ],
+   "hide": false
+  },
+  "Start.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Start.bat.lnk",
+   "id": [
+    14327157759303881366,
+    38280596834203193
+   ],
+   "hide": false
+  },
+  "Start_AI.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Start_AI.bat.lnk",
+   "id": [
+    14327157759303881366,
+    14636698790508090
+   ],
+   "hide": false
+  },
+  "Start_AI_Local.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Start_AI_Local.bat.lnk",
+   "id": [
+    14327157759303881366,
+    5066549581677261
+   ],
+   "hide": false
+  },
+  "Start_Dota_R4.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Start_Dota_R4.bat.lnk",
+   "id": [
+    14327157759303881366,
+    28147497672619582
+   ],
+   "hide": false
+  },
+  "Start_Dota_R5.bat": {
+   "kind": "view",
+   "dest": "Обслуживание/Команды/Start_Dota_R5.bat.lnk",
+   "id": [
+    14327157759303881366,
+    5910974512477759
+   ],
+   "hide": false
+  },
+  "sync_jarvis_playlist.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/sync_jarvis_playlist.py.lnk",
+   "id": [
+    14327157759303881366,
+    35465847065724607
+   ],
+   "hide": false
+  },
+  "telegram_callup.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/telegram_callup.py.lnk",
+   "id": [
+    14327157759303881366,
+    14636698790508096
+   ],
+   "hide": false
+  },
+  "telegram_callup_members.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/telegram_callup_members.json.lnk",
+   "id": [
+    14327157759303881366,
+    13510798882608563
+   ],
+   "hide": false
+  },
+  "telegram_check205_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_check205_report.json",
+   "id": [
+    14327157759303881366,
+    130041439240457801
+   ],
+   "hide": false
+  },
+  "telegram_check206_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_check206_report.json",
+   "id": [
+    14327157759303881366,
+    81346268269706452
+   ],
+   "hide": false
+  },
+  "telegram_check208_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_check208_report.json",
+   "id": [
+    14327157759303881366,
+    491455309337236734
+   ],
+   "hide": false
+  },
+  "telegram_check209_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_check209_report.json",
+   "id": [
+    14327157759303881366,
+    40532396646901125
+   ],
+   "hide": false
+  },
+  "telegram_check210_report.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/telegram_check210_report.json.lnk",
+   "id": [
+    14327157759303881366,
+    69524319248099277
+   ],
+   "hide": false
+  },
+  "telegram_dota_invite.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/telegram_dota_invite.py.lnk",
+   "id": [
+    14327157759303881366,
+    16607023626493910
+   ],
+   "hide": false
+  },
+  "TELEGRAM_GUIDE.txt": {
+   "kind": "move",
+   "dest": "Инструкции/TELEGRAM_GUIDE.txt",
+   "id": [
+    14327157759303881366,
+    14636698790508098
+   ],
+   "hide": false
+  },
+  "telegram_mentions_members.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/telegram_mentions_members.json.lnk",
+   "id": [
+    14327157759303881366,
+    82190693199593919
+   ],
+   "hide": false
+  },
+  "telegram_send205_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_send205_report.json",
+   "id": [
+    14327157759303881366,
+    83598068083199807
+   ],
+   "hide": false
+  },
+  "telegram_send206_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_send206_report.json",
+   "id": [
+    14327157759303881366,
+    16888498603018756
+   ],
+   "hide": false
+  },
+  "telegram_send208_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_send208_report.json",
+   "id": [
+    14327157759303881366,
+    55732045389274794
+   ],
+   "hide": false
+  },
+  "telegram_send209_report.json": {
+   "kind": "move",
+   "dest": "Архив/Старые отчёты/telegram_send209_report.json",
+   "id": [
+    14327157759303881366,
+    195906583790918375
+   ],
+   "hide": false
+  },
+  "telegram_send210_report.json": {
+   "kind": "view",
+   "dest": "Диагностика/Отчёты/telegram_send210_report.json.lnk",
+   "id": [
+    14327157759303881366,
+    681169443639869423
+   ],
+   "hide": false
+  },
+  "telegram_web_extension": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/telegram_web_extension.lnk",
+   "id": [
+    14327157759303881366,
+    7318349394918628
+   ],
+   "hide": true
+  },
+  "telegram_web_host.cmd": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/telegram_web_host.cmd.lnk",
+   "id": [
+    14327157759303881366,
+    6755399441497315
+   ],
+   "hide": false
+  },
+  "telegram_web_host.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/telegram_web_host.py.lnk",
+   "id": [
+    14327157759303881366,
+    6473924464786641
+   ],
+   "hide": false
+  },
+  "telegram_web_host_v2.cmd": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/telegram_web_host_v2.cmd.lnk",
+   "id": [
+    14327157759303881366,
+    19140298416772481
+   ],
+   "hide": false
+  },
+  "telegram_web_host_v2.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/telegram_web_host_v2.py.lnk",
+   "id": [
+    14327157759303881366,
+    54606145482429267
+   ],
+   "hide": false
+  },
+  "telegram_web_native.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/telegram_web_native.json.lnk",
+   "id": [
+    14327157759303881366,
+    27021597764664561
+   ],
+   "hide": false
+  },
+  "tests": {
+   "kind": "view",
+   "dest": "Программа/Модули/tests.lnk",
+   "id": [
+    14327157759303881366,
+    7036874419320390
+   ],
+   "hide": true
+  },
+  "ui_theme.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ui_theme.py.lnk",
+   "id": [
+    14327157759303881366,
+    249105354389220226
+   ],
+   "hide": false
+  },
+  "ultron_audio.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_audio.py.lnk",
+   "id": [
+    14327157759303881366,
+    12947848929797478
+   ],
+   "hide": false
+  },
+  "ultron_core.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_core.py.lnk",
+   "id": [
+    14327157759303881366,
+    17451448557165544
+   ],
+   "hide": false
+  },
+  "ultron_hub.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_hub.py.lnk",
+   "id": [
+    14327157759303881366,
+    46724846134266658
+   ],
+   "hide": false
+  },
+  "ultron_hub.sqlite3": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/ultron_hub.sqlite3.lnk",
+   "id": [
+    14327157759303881366,
+    7881299349431861
+   ],
+   "hide": false
+  },
+  "ultron_memory.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_memory.py.lnk",
+   "id": [
+    14327157759303881366,
+    18858823440724916
+   ],
+   "hide": false
+  },
+  "ultron_models": {
+   "kind": "view",
+   "dest": "Программа/Модели и окружения/ultron_models.lnk",
+   "id": [
+    14327157759303881366,
+    218706056904396123
+   ],
+   "hide": true
+  },
+  "ultron_settings.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/ultron_settings.json.lnk",
+   "id": [
+    14327157759303881366,
+    22517998137316835
+   ],
+   "hide": false
+  },
+  "ultron_setup.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_setup.py.lnk",
+   "id": [
+    14327157759303881366,
+    20266198324278320
+   ],
+   "hide": false
+  },
+  "ultron_start.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_start.py.lnk",
+   "id": [
+    14327157759303881366,
+    9570149209267076
+   ],
+   "hide": false
+  },
+  "ultron_tools": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_tools.lnk",
+   "id": [
+    14327157759303881366,
+    58828270132824959
+   ],
+   "hide": true
+  },
+  "ultron_ui.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_ui.py.lnk",
+   "id": [
+    14327157759303881366,
+    100205091709292269
+   ],
+   "hide": false
+  },
+  "ultron_voice_setup.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/ultron_voice_setup.py.lnk",
+   "id": [
+    14327157759303881366,
+    1407374885257995
+   ],
+   "hide": false
+  },
+  "UPDATE_README.txt": {
+   "kind": "move",
+   "dest": "Инструкции/UPDATE_README.txt",
+   "id": [
+    14327157759303881366,
+    5910974512477772
+   ],
+   "hide": false
+  },
+  "vkusvill_browser_profile": {
+   "kind": "view",
+   "dest": "Программа/Интеграции/vkusvill_browser_profile.lnk",
+   "id": [
+    14327157759303881366,
+    27021597764472756
+   ],
+   "hide": true
+  },
+  "voice_intelligence.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/voice_intelligence.json.lnk",
+   "id": [
+    14327157759303881366,
+    2251799815375877
+   ],
+   "hide": false
+  },
+  "voice_live.py": {
+   "kind": "view",
+   "dest": "Программа/Модули/voice_live.py.lnk",
+   "id": [
+    14327157759303881366,
+    57983845202693876
+   ],
+   "hide": false
+  },
+  "voice_owner_profile.json": {
+   "kind": "view",
+   "dest": "Программа/Настройки и данные/voice_owner_profile.json.lnk",
+   "id": [
+    14327157759303881366,
+    328199822844649356
+   ],
+   "hide": false
+  }
+ },
+ "links": {
+  "Джарвис.lnk": "e3a7172d649be04684d63fc1d37725441286637671b5fb28f625c8030e3ace46",
+  "Обслуживание/Разобрать новые файлы.lnk": "afb454549300135d5b47af27b4513bdab09e91728f9223754fe613951a67e6d6",
+  "Обслуживание/Вернуть исходный вид.lnk": "d604f849321a6e88d3fc83c1ca490fab59e78bd809429237a6c6eb3700ca59ea",
+  "Обслуживание/Восстановить ярлыки.lnk": "15860d19879bc4f5e11a1ceb7eaf4437545b3ada609223cd4766061da9882f46",
+  "Программа/Модели и окружения/.live_voice_venv.lnk": "86e66e0278532dab9821a41804e326d3be478f99f56ef099a068b94154c77dc9",
+  "Программа/Настройки и данные/.snacks_ack.json.lnk": "90ebe19c083963be679db3acbc25d24e768a5d767a1fdc1057a42b8d2f50c0d7",
+  "Программа/Настройки и данные/.snacks_alive.json.lnk": "7b242746acc816c4051bde662d300c7b59b34408e0d1c85376e3de26e9a69ec2",
+  "Программа/Интеграции/.snacks_claims.lnk": "9e4bb88af5f7b458a2f0a70d31738e433674a422012863b611c749c1b757c200",
+  "Программа/Настройки и данные/.snacks_lock.lnk": "ef4b5a0ff1ae6018087d94c35a1290e9686031c67f47816e071a5bd632b66e23",
+  "Программа/Настройки и данные/.telegram_web_v2_ack.json.lnk": "eda9b29e60afe5e24567d816b9f90c7b77e6eee3d12183a41c9a67f431626ed2",
+  "Программа/Настройки и данные/.telegram_web_v2_alive.json.lnk": "59cf0cfeb2b87e5da1b6f14ff2fb132f34d4a02a23ef9121b9aad15dbb15bafe",
+  "Программа/Интеграции/.telegram_web_v2_claim.lnk": "88381286f2cc278f8f420e48fe0342137471a782e9b62bd4a0230b989c9f171a",
+  "Программа/Настройки и данные/.telegram_web_v2_last_attempt.json.lnk": "1e1e8dffabbdbec68e8769d22a71ab6f779aa08cd1999afa77d0e8aa351d43c5",
+  "Программа/Настройки и данные/.telegram_web_v2_lock.lnk": "a79382a9e9b228c8fb4cc2b431520564c490d29146eb08e9af7bf807a62b8a44",
+  "Программа/Настройки и данные/.ultron2-update.lock.lnk": "fa49b42b11fc728373c2c7c20b59eb687d19a344be636a0af9afce39d2ed8591",
+  "Программа/Модели и окружения/.ultron_venv.lnk": "b79fb097b50df5721f816f9fdf22deeacdf514cb00a04dd763b66665d5922379",
+  "Программа/Модели и окружения/.venv.lnk": "ca6e63c2e6269937708c92c7ef20c62eb5d7e3cc002299dab2329bd33e819365",
+  "Программа/Модели и окружения/.venv_old.lnk": "5ddde3c9bc3ac79536baf3f4b23c3b22f8eebc7c158949ba1925161dc8db32df",
+  "Программа/Модели и окружения/.voice_venv.lnk": "41219927f6811913e8c46f184392b0c06b790986d46e0d4854c87300c08582d7",
+  "Программа/Модули/__pycache__.lnk": "b406f6460fc3a0c5a05089875b95718e26986a6a30c78609c7417fc609762ef4",
+  "Программа/Модули/ace_audio.py.lnk": "6b5a96ac3b56350ee5bcdf54616e68300ee8e1ea5eafaa256e91b734d53c4caf",
+  "Программа/Модули/ace_only.py.lnk": "2b808a67193006cb71d1014e14887472ee59ed04e315ecf538cbb0f4101f7dfe",
+  "Диагностика/Отчёты/ai_debug.json.lnk": "9670e50f049f688ed7329da59f254af55a2251dfa8149177fe0862248dcbce6c",
+  "Проекты и музыка/AutoCAD_Architect_AI.lnk": "83583d24756915b1f95b194e52617f8c17c6cbafda1504b5e2b54b1099c3d414",
+  "Архив/Резервные копии/backup_ace_only_20261202_013008_688671.lnk": "34ca1b02f3f6aed27e209feb9b1a5d9cf7d5b112bf44bc727dbf40984647ccf0",
+  "Архив/Резервные копии/backup_ace_speed_20261202_114842_109963.lnk": "4730649088426f8ca71d70bbb30833353ad9ff5e70ae36de21a57139ab676123",
+  "Архив/Резервные копии/backup_ai_20261129_172821_407476.lnk": "34e05fa3f13831c2d7d9f04f7a5d5d65944cce27ce3dc40c32231c32ef06714c",
+  "Архив/Резервные копии/backup_ai_local_20261129_175627_511162.lnk": "c887e95d5bb6aae48dac0f3757474fd173497fa8ea46f32601f6afb6b2603ff2",
+  "Архив/Резервные копии/backup_ai_local_20261129_180630_475189.lnk": "32767ec0699ca0cfa365d5715d05339a86102bb3af6d524c835fe1e29952d5d0",
+  "Архив/Резервные копии/backup_app_names_20261129_183739_300179.lnk": "9f64bde3f8483a182fc614862b0068fdad5d9b886072b24c86f8569830e3a107",
+  "Архив/Резервные копии/backup_artist_961_20261130_083643_239553.lnk": "0bcf8084b40cd21d77d9e99046dd46eeb20f92170be25351713a6ffcabfab7fe",
+  "Архив/Резервные копии/backup_close_apps_20261129_184823_845424.lnk": "3d274ef26d55f7ec20ede67dbf90c8a13be5fa445079fc43b27f02ef8277cfe4",
+  "Архив/Резервные копии/backup_dota_20261129_165930_530823.lnk": "a05241406b425ac2f4fd3d4f8ff6dcd95f48e1a82fa4edcae60141cee7d5fcf8",
+  "Архив/Резервные копии/backup_dota_20261129_170801_060106.lnk": "72a7bb9ab269b1c4011e15d905ed312b68adc2438f21b0c0e4e95b181c441cfc",
+  "Архив/Резервные копии/backup_dota_invite_20261129_215015_671020.lnk": "08d6abb1f02a21059188d76082cbcbae5f78d28cb46f0dd872a94d0ee6c362a6",
+  "Архив/Резервные копии/backup_dota_stacks_20261130_085601_182599.lnk": "eaaa1eb11a3c9c52a60c77b57e6827f5a0bccbbb1bd7e9a3929532cb86c6577f",
+  "Архив/Резервные копии/backup_first_track_20261129_185844_257198.lnk": "2de24829028f015f6cb031ffd0d3437984c16a898edc5220d609f327cfc7c70a",
+  "Архив/Резервные копии/backup_live_conversation_20261130_131006_609925.lnk": "d1c05f9f184a6092bb9586bdda65a78d47b77ca401bf62674aadb276f64f8285",
+  "Архив/Резервные копии/backup_live_voice_20261202_121851_066622.lnk": "b12a2e7c918a31f385413ea6ac4a0984ac7df10d4dcfafe854da13e634a3fcec",
+  "Архив/Резервные копии/backup_mark2_20261201_151048_644064.lnk": "0f1c2bffde4a1284459756d7b75e220c484a43b414086123ccc6bdec20fcc244",
+  "Архив/Резервные копии/backup_mark3_20261201_154357_932646.lnk": "43ee5c6f16311462b05b3fde9928df9443a931ba4671a7d4cc41507fcd328514",
+  "Архив/Резервные копии/backup_mark4_20261201_155320_046370.lnk": "db5ffe9c1055f1bcf44734ffa6d812fe1b5f1056bfd8365dd1e43386223a0ba3",
+  "Архив/Резервные копии/backup_mark5_20261201_160429_465888.lnk": "f632a6e0386a4e0314c89697e956c8ce08c2f34fdcf661a7f4abfef9ab2b2a67",
+  "Архив/Резервные копии/backup_music_20261129_185421_917137.lnk": "ebcf60b3b8f4ceadadd66f85b00c900195c5a4fde308e9367a3c94a5e4a3a69c",
+  "Архив/Резервные копии/backup_music_background_v6_20261129_192215_930962.lnk": "e76513d24216c590659ac206c2955d7be594ef7e633c26ce841a36ec2abf1d94",
+  "Архив/Резервные копии/backup_music_background_v7_20261129_192748_315436.lnk": "0d24f14854a8b41b0a382ac99458cb1f415659bc03366e19e9431199ac666e8d",
+  "Архив/Резервные копии/backup_music_cdp_v82_20261129_195020_809505.lnk": "52b2f122ae0b073b02e6015cacd0ddf0a6a6261da56f10243205170a3bd3290a",
+  "Архив/Резервные копии/backup_music_cdp_v91_20261129_201554_741578.lnk": "20cfac444f7cb465501b7bad6eeba38f7457f859347a8587a31fd2b76601b3a0",
+  "Архив/Резервные копии/backup_music_cdp_v92_20261129_201945_286157.lnk": "d40c2a680c651f0fca48d3e6addcb8135a16f29880bb3f73fbb3409f9ea09bf9",
+  "Архив/Резервные копии/backup_music_cdp_v95_20261129_205329_762195.lnk": "815219ceb084538a47bf60d71500ba86aa3700fa7564a1632ad201aa9a5ec9b9",
+  "Архив/Резервные копии/backup_music_cdp_v96_20261129_210204_140445.lnk": "4bfd8cf638b8995d702176bb70bb700f63bc6cd07f439873fbbe5497fbdc5e2a",
+  "Архив/Резервные копии/backup_music_cdp_v9_20261129_200202_705108.lnk": "078d143860d46277391a67d6fe7ccec21be1b2913381b83137f513729af3a04c",
+  "Архив/Резервные копии/backup_music_v3_20261129_190351_098266.lnk": "aeb28e1ba1c79eaca2d92768bfd1fb1606e136707339f6944a51420f29fae604",
+  "Архив/Резервные копии/backup_music_v4_20261129_191154_442725.lnk": "96ff8fb94c1e19ebfb54b83ae49f91d8cc21064f2a8f2373b8f548c8db85f8d1",
+  "Архив/Резервные копии/backup_music_v5_20261129_191818_293732.lnk": "9abd0fdfe62af0acc0c72c1e906586575970b9fdb5749d8c4f70b943e4cc2234",
+  "Архив/Резервные копии/backup_neural_20261202_005229_496482.lnk": "e8c1190a4dd74b9913ecf13ca8ab35170b88e673115f876c3dc9aba08cbf9311",
+  "Архив/Резервные копии/backup_one_studio_20261202_012203_480036.lnk": "142f76358a68386b73245fb7ac5f24440d3352f3246428b618d171b4c9a45864",
+  "Архив/Резервные копии/backup_opera_gx_20261129_184208_350509.lnk": "26ff985bfaa1eb927af578fecb36d67c98328872b38dec7f4aeac854dc7965b1",
+  "Архив/Резервные копии/backup_phonetic_963_20261130_084632_542457.lnk": "f016e4ffa3e6c7fe7964b7ba976a765b97563251a193aab26a4c09dc74062a50",
+  "Архив/Резервные копии/backup_protocol_speech_20261129_213125_328152.lnk": "65be8fa2dd8c95f27192872abc23898903d18b2c9755552bd1bfa053db00ccd8",
+  "Архив/Резервные копии/backup_quail_20261130_124408_605961.lnk": "fa232bbdb1cde4d3513f55094c9337b5492ba82a6ddac9eacc770ad1ae0842bd",
+  "Архив/Резервные копии/backup_red_protocol_20261129_212802_909783.lnk": "a87c3680af87533def4ccf5e2d76d0145a50163b090854718c29ad8b4569f1c7",
+  "Архив/Резервные копии/backup_repair_cancel_20261129_204851_539553.lnk": "4c8b17cbf0d0c73f8f453cdd98bb89102476e235bb132fb897d2e08d56383c97",
+  "Архив/Резервные копии/backup_snacks_20261130_192515_964663.lnk": "e2587b1852b0fb64db884651988d19128520edc4fcbd03b7ed984ecd43e18b7b",
+  "Архив/Резервные копии/backup_snacks_opera_20261130_193251_455548.lnk": "2cdb7afa689109e259641956c3495bcd40fd6b518a80ee7d6c29b77cf05ea51b",
+  "Архив/Резервные копии/backup_sound_engine_20261202_004315_864870.lnk": "fd4995538dc91b4985fa77b2fdeba93e39a163fff1d6b16cff1e8777aeb4ee0c",
+  "Архив/Резервные копии/backup_speech_fix_20261129_183121_731373.lnk": "72d4fdc62be00e5284ec07d039b6af859c631091287594b3a4edaa8c5a5d3dc7",
+  "Архив/Резервные копии/backup_stack_speech_20261130_090441_794621.lnk": "dbd8a055479c9776e8abfc6017044513162d71b7636a77dd98926bc9a5a87d25",
+  "Архив/Резервные копии/backup_stack_speech_20261130_090900_687013.lnk": "5ca1cf8f89b80c46a2e0328db085ff1fbf7932151c626c984446bf681c236069",
+  "Архив/Резервные копии/backup_telegram_20261129_171637_363764.lnk": "eca0e4b7d2a32956e70c01b893f963f7479cbab45058755c1d29bf877d39e5ff",
+  "Архив/Резервные копии/backup_telegram_members_20261129_221244_807977.lnk": "95c016b43a099d26a61c9330f78f175e9d047abe172beba1253c2d15fc1edaad",
+  "Архив/Резервные копии/backup_telegram_send204_20261129_222439_453080.lnk": "c01da96a7547f4fd945bce0aa6acc3e9f277c8a1494b2a99017ee57a93cf295a",
+  "Архив/Резервные копии/backup_telegram_send205_20261129_223722_175264.lnk": "adedc01e0e4e2bb0af14a921609df4adc8286c39c8fc7aecc3c7c621282872ca",
+  "Архив/Резервные копии/backup_telegram_send206_20261130_080707_063144.lnk": "c12962c254df9ccaa975f48dded3f8728253df8f5b12933d53065981a0a5b9d1",
+  "Архив/Резервные копии/backup_telegram_send207_20261130_081455_371895.lnk": "b5b8b7e3d4c17d51dee2bdd0277cb3097dcb7bd40dc3b3e3948e34f58df277bf",
+  "Архив/Резервные копии/backup_telegram_send208_20261130_082017_741239.lnk": "cde76ea4968d8d52d35121de87d92275168195b2dce85856a681a8ccdc4c852e",
+  "Архив/Резервные копии/backup_telegram_send209_20261130_082647_621505.lnk": "bd4fb7f9243b3dd7c37003ae8dbd8c612d9c1bf2f72f08ae7280130172f93bfb",
+  "Архив/Резервные копии/backup_telegram_send210_20261130_083144_291147.lnk": "3f5ddaeaed8a7ed0dc89d4dc0b098ab1070e3d927b99a6e16bc312b4f70860ce",
+  "Архив/Резервные копии/backup_telegram_web_v201_20261129_220300_145975.lnk": "14ddf95884a632421d3c72ed127fcb806121b3c268d959cf340da81265353cfb",
+  "Архив/Резервные копии/backup_telegram_web_v2_20261129_215828_797175.lnk": "ee93185d4c20f1d0269d0c62b204892b0bfaa2814601fe8a863ca6f931565760",
+  "Архив/Резервные копии/backup_title_962_20261130_084247_072056.lnk": "9d5d5374450de87c8e4d15cae163ed3a1599ec187cb8692ca4eb30b38c5cc9fd",
+  "Архив/Резервные копии/backup_ultron2_20261202_134235_106114.lnk": "909421af039c18a3d6cbd871c944e1a620369912759fd5e6d823954bb374a4ad",
+  "Архив/Резервные копии/backup_ultron_20261201_145437_738661.lnk": "fb42ea8ad9d82174e1dbe6da61872de4bf0c0583ee96b0cd253f66d82aa167b5",
+  "Архив/Резервные копии/backup_ultron_next_20261202_123119_710996.lnk": "27693467ba5b23d0441532ab015aa88f1900fd773925999a82f1df6c3eadd91b",
+  "Архив/Резервные копии/backup_voice_fix_20261129_182726_017267.lnk": "97e726afc12f41c2bc6aa2e85930058fc72dcdac4c176dfe94b6ad3b72aa84cf",
+  "Архив/Резервные копии/backup_voice_intelligence_20261130_125803_265860.lnk": "58404787d981fb8b95f721bcda620d92c1a6b030acd6c25c87bc039e1ef6151a",
+  "Обслуживание/Команды/Check_AI.bat.lnk": "a1205e4e7adbe62c3cdca25146c4b500f8da05c1031a93216c88edf6aed56425",
+  "Программа/Модули/command_router.py.lnk": "615c01066d392b2361931b831a68687c6ce9bf132b662c1726d4580dc64decb5",
+  "Архив/Резервные копии/design_backup_20261129_204345_394981.lnk": "27e066b6d5f8a8b23c31164578cc7008ff721b05723395c010d2b37ce23540e2",
+  "Программа/Модули/dialogue.py.lnk": "e99d82f95205ee4423ff0879a0c3859c62a045af2c6d0ea22ccea70b462a627c",
+  "Обслуживание/Команды/Disable_Telegram.bat.lnk": "2014495a9b377c412469a55cda37b4bcdbca28507f3590ddee9f31cc721548c9",
+  "Программа/Интеграции/dota.lnk": "cdae56e4cc4c342dfe9a240fbebd2347f1cf568e3c63dde64bad390f8ee378bc",
+  "Программа/Модули/dota_check.py.lnk": "5c703ad966c782d27a6ab1b28fdfa7b8b87c4480aef2ad5069f73cb56e455a2f",
+  "Программа/Модули/dota_commands.py.lnk": "61d8839115235d9a0d98cb10fa07a3d74753ea04322ad55251849a94469de461",
+  "Программа/Модули/dota_control.py.lnk": "38f3ceee9995ad400cca9738e0ea62f3ac34e0e5af0edaee5201fb8cac672e95",
+  "Программа/Модули/dota_desktop.py.lnk": "f72b6ff30e298e8a1cbc1e2bc7063dfa31cb9d612d010432142ec38fd6727ed5",
+  "Программа/Настройки и данные/dota_stack_settings.json.lnk": "be09ee5038f6e196630d41a1eb5234b18e282535cec2bd43603be7f32f54fbb1",
+  "Программа/Модули/dota_vision.py.lnk": "9b8f36053e393bdcfb135f3e002438de596a9344a02e07a11844b4a2e3506536",
+  "Программа/Интеграции/DOTAview.lnk": "8b49a595a6c3b021722797ec0fbb3b1112e720e1720b70fdd63606db86fa453a",
+  "Диагностика/Отчёты/jarvis.log.lnk": "62e6b92158b0ce19ad07d55a0485a3364c5e13fd72416b01da19d9b2b357eb02",
+  "Программа/Модули/jarvis.py.lnk": "61123ececb600b383830b18f98aca603aa8879b1dafb990c3f3dc2bb26d533a5",
+  "Программа/Модули/jarvis_action_status.py.lnk": "e27ef368eb467764efcaaaf5b05ef4c9f853bc7e630fada367308a91d12efc16",
+  "Программа/Модули/jarvis_ai.py.lnk": "4bdca2c0c33d4efb05fc101933164514e969c25bf7a65eea81bc2667599b093f",
+  "Проекты и музыка/jarvis_beats.lnk": "ad817f81f669f79b8ab4e42a11bde0b313ea7b66b17cbc312c0206568c64af3e",
+  "Программа/Модули/jarvis_close_apps.py.lnk": "244e4ad2f2020030c1619ef111c647bd5479645c9517b0b7a7e7af85f68dd9dd",
+  "Программа/Модули/jarvis_dota_stacks.py.lnk": "7919b5fb4dfe000d8d76e434f91ca9ece6ce19b09671c2f87a2ef3a5915a928e",
+  "Программа/Модули/jarvis_generation_cancel.py.lnk": "a5cc070f892e571b72ca0c9c48dca7c548935b5e1097385c82a24b850af3ba28",
+  "Программа/Модули/jarvis_midi_worker.py.lnk": "9b0a4deccad3151431bc3136eb29bc24f22891516b757e248baf403099c168c2",
+  "Программа/Модули/jarvis_music_artist_fix.py.lnk": "26e280cc07a63acc0d6ed43928f09c1f392b6b8857fed3ba9129e925b61fb280",
+  "Программа/Модули/jarvis_music_cdp.py.lnk": "a4a38280b62b7ca60c84f9c49069c8963a5845114f51832b182d1072d50cdeef",
+  "Программа/Модули/jarvis_music_v9.py.lnk": "8b9a2094afd4e90e95ae49606dc2a773904441c2560cf776f6a99b9acc4e8c20",
+  "Проекты и музыка/jarvis_neural_beats.lnk": "8bd2c79450ce87ad2a81cca23cacaa5c55395e28dbdf4f632f4fd34a145bcdc4",
+  "Программа/Модели и окружения/jarvis_neural_tools.lnk": "7ac488da7d1e97612e09d1d0b36d250410169fb2b176c8aef435623c3ea2c0a5",
+  "Программа/Модули/jarvis_quail.py.lnk": "a5537fe3cd2c92e90c14edbf1f9d9e45758c41e7ab3d11054d19edacd32e8057",
+  "Программа/Настройки и данные/jarvis_quail_config.json.lnk": "ae328f605af6aac9e67cd1dc0de31dfa47c188293bb1c4f603da5b93edfabc03",
+  "Программа/Модули/jarvis_snacks.py.lnk": "e01cb5bab98808d0385cabf2ea6624e7ab06e38ff73b52ffe0f4c9e1f49469fb",
+  "Проекты и музыка/jarvis_sound_engine_bank.lnk": "9d83ebc0d3d16d3b194aa13ec0fed99bbe8d3afad88dcb69a9f27a1b47a5537c",
+  "Программа/Модули/jarvis_track_language.py.lnk": "84591ccf76222f29e6af81a2295c482fc3fb09fcdd57de88317b972899ea89ac",
+  "Программа/Модули/jarvis_voice_intelligence.py.lnk": "546571076286b9b24b86547bc635f7804c6005c99185c860246c13613aa40b0c",
+  "Программа/Модули/jarvis_voice_worker.py.lnk": "3f2b43aa22e2e6b3aeb43ff0c1bc0633ab14853cb6335460cd36878bed3a7b71",
+  "Программа/Модули/jarvis_yandex_music.py.lnk": "0ae18b574cb4fdc681a6e19c7eefbe04ff0c28fd8affecebfc1cccf5fac7f110",
+  "Программа/Модули/launch_support.py.lnk": "af8ba32b2a6f37769f6cdaddc48c21b9263d288971f3ef53752932fce48ccd6f",
+  "Программа/Модели и окружения/live_voice_models.lnk": "274efe174303b396c5f49d6d6c15e3a37431636c8f72dcb57052ce585b65d085",
+  "Программа/Модули/live_voice_worker.py.lnk": "f7e784b3f34d6edeadaf5d262ce6e8506ced7cdfb572d1753393c88a91b6a129",
+  "Архив/Резервные копии/mark2_backups.lnk": "57e8eea5411bba275f36becf84aedc4448dbb49c50cd0bb06dc2309361ec0820",
+  "Программа/Модули/mark2_core.py.lnk": "2873ed8dc39b193c7468128cd2d4d8ac0f4827895876cedda4d4f237e1a2a558",
+  "Проекты и музыка/mark2_drawings.lnk": "15da18bb587db124d8cb99eacb117f4792743b8e2fd75704362c92768520843d",
+  "Программа/Модули/mark2_services.py.lnk": "aaf8bc3cfd5efb689daac4e5e1fa1f28711c4371ff68ebdd056facc3a0060922",
+  "Программа/Настройки и данные/mark2_settings.json.lnk": "2ca047a0c8f25945250c1caf600c9d4712d79e308ea7161fcda7c8a81befea8d",
+  "Программа/Модули/mark2_start.py.lnk": "e906b0a74176aaf16b7f72862d4f154767efc9c595503c647d449124bf2e69fe",
+  "Программа/Модули/mark2_ui.py.lnk": "1412236513b8a7d855df78335713c9e45e6d83e8d44a71e45560169951483369",
+  "Программа/Модули/mark3_data.py.lnk": "5abb0686d4486ee4815767938c3a2681e9be70e7e8997630dba972b4463df0d8",
+  "Программа/Настройки и данные/mark3_data.sqlite3.lnk": "826dcd3fccbb2be84fd549bba6d77c6b0e24b4df23c10df66b2ad6b89796a675",
+  "Программа/Модули/mark3_ui.py.lnk": "b7d6839589434afe6f8989c895fb0679a1088401fe2d882cfcd42127b29db9a3",
+  "Программа/Настройки и данные/mark4_data.sqlite3.lnk": "19893857b6d11a3d34d383882ba1a566d6963854fed697d351c382309bcbfae6",
+  "Программа/Модули/mark4_services.py.lnk": "22d3eaea0d44e64f6e362bda65d4c7c1905833fdb60bad91408e09854994ecbb",
+  "Программа/Модули/mark4_ui.py.lnk": "e47e0e447cc5a6d9cd3eef6c8555147e21271738b8d94310ba91af113c0f3a65",
+  "Программа/Модули/mark5_beats.py.lnk": "98bafaf2a9010c7b0cfbd949d3b8e4fcc4bae2793f9ccf15cc59a9fc2cfca6e0",
+  "Программа/Модули/mark5_neural.py.lnk": "26b5543016e7648d84ebe654050af0c89b58e7ef43b01ec45f0a54e8001a47b0",
+  "Программа/Модули/mark5_services.py.lnk": "8ea9db808d72fb8bfbfec24512c0fcd63639aac0a055d5a7055d54fc9153d055",
+  "Программа/Модули/mark5_sound_engine.py.lnk": "26a3b4ad1c2ae8eef658da2dade34b1ec4d98a0e6be188f0f8ce16c81c7517fe",
+  "Программа/Модули/mark5_ui.py.lnk": "9d36b69f8a02191a9c3b0222b9064ea171169f0abd4e79e8517945f2fe1afce1",
+  "Программа/Модели и окружения/models.lnk": "89e6a2609ef091e0ba217b4fc3c99da5b5217b5b68a8ab1028ca370c363ae510",
+  "Программа/Настройки и данные/music_accessible_exe.json.lnk": "7d9d717e7aa8093b1707cd6c43b13ac9c6855630b052045564db20e88ab4e3fc",
+  "Диагностика/Отчёты/music_artist_repair_report.json.lnk": "9c35d96ad7c38deb40d29ee373aacc5ce4cac2341fe9a1444d109030e0c88751",
+  "Диагностика/Отчёты/music_background_diagnostic.json.lnk": "5fb6929243d28fa5c98a0f9dcae7bde1fbd65f049f16fc46526d1d9f0190b8f2",
+  "Диагностика/Отчёты/music_cdp_v81_diagnostic.json.lnk": "6f0d496a0c7f816e0f73ec6c1530a7fd6a31c0ca21578a3220d2bc80751564c3",
+  "Диагностика/Отчёты/music_cdp_v82_verified.json.lnk": "546370c9f00f0ef312d7dc1ae221ac5a042eead79288ee859afba0b231634126",
+  "Диагностика/Отчёты/music_cdp_v91_likes_diagnostic.json.lnk": "efed6e21963abd77c6882f3b6087ea4c51145746ccc858e6f21bde31e96e91c8",
+  "Диагностика/Отчёты/music_cdp_v92_likes_diagnostic.json.lnk": "86340c8a694693a294e828a012542093a5c2785b65fed45ead432891a0240fe8",
+  "Диагностика/Отчёты/music_cdp_v96_search_diagnostic.json.lnk": "1576f994d3630458a2efcf4fa0e9826befb7db5714d551553e245d7fbc1282fb",
+  "Диагностика/Отчёты/music_cdp_v9_verified.json.lnk": "833a445048aba94adc9d6ec0260d3933dddcaed3eca50f587987d1d11388fbee",
+  "Программа/Настройки и данные/music_playlist_index.json.lnk": "dee72fc17a57ce025fd1058794419a6bd55410ab9a8277701236978d6a8f51b6",
+  "Диагностика/Отчёты/music_playlist_sync97_report.json.lnk": "efe56522ba78bcd87d9b6b6041881390e1b0e2177665ebb8b733b96970847e4d",
+  "Программа/Модули/music_unified.py.lnk": "f242657232c138f6f134a00ca83c17cd00f285171be233dc9e9952e4ad6f37ec",
+  "Программа/Модули/music_unified_ui.py.lnk": "d64b976e2d2a33eb2c66103eeb8c13cece25bb1316f90b83dfae4bc396b32d3b",
+  "Диагностика/Отчёты/music_v96_health.json.lnk": "260b040c02958d662fba5f21e565cc4916091f627b612a4d90e1da7d6b5f1642",
+  "Диагностика/Отчёты/music_v96_last_result.json.lnk": "437dd156fb2b4c7fa38e5ccf33bfa7eea481b19350ec439eb3b316199d2ea412",
+  "Обслуживание/Команды/Remove_AI_Key.bat.lnk": "0f83c45b5e77757139192baeeedb1bffe339f1dc161262b850ffbc225d0b192a",
+  "Программа/Настройки и данные/requirements-dota.txt.lnk": "c6b835d2b4b8a47c8d9548073358058cae2b8398edcb58e7ae3224deceb2d814",
+  "Программа/Настройки и данные/requirements.txt.lnk": "c19b79d92c361f2fadb28ac84d3bcb107295c2a9eb440e482fc7c4ac24efa7ff",
+  "Программа/Настройки и данные/settings.json.lnk": "536aeff4a77000e41848a1d73bded83c0fa4494accd6787bb8418d4fa8a88598",
+  "Обслуживание/Команды/Setup.bat.lnk": "95e0d1af98d100c672886cc11e5d18fb2cf2783d8b78e55a4d67596de91892fb",
+  "Обслуживание/Команды/Setup_AI.bat.lnk": "5b2851b6066a3c25df922a7ef5ba6828cb0627efa9412c17b09a47bc7b0d3e59",
+  "Обслуживание/Команды/Setup_AI_Local.bat.lnk": "3b9bc8816ab84a9433813986939e6312b1264a4d7630ed2ace794bea358606b0",
+  "Обслуживание/Команды/Setup_Dota.bat.lnk": "13d1d4f122eb2ef41503d6bab74e70161ddb21d1f1f3d6176b1a26c04dd93c6d",
+  "Программа/Модули/setup_model.py.lnk": "9fb9e7d68cb6eb754dc28c815f38afaec6a780b2a66e51ca940b97c3aab4d1d2",
+  "Программа/Модули/setup_neural_models.py.lnk": "719c010245bb7f682e3553dc24da553a4d2b796262170e9bf852971461cff82c",
+  "Обслуживание/Команды/Setup_Telegram.bat.lnk": "1b9fec353349398828d9c6c590e6c6a7a0e3934dfc6582731254329deac0e022",
+  "Программа/Настройки и данные/snacks_extension_id.txt.lnk": "60d4d8808bcb5176faf3ef202c9700d8ca31569e7f40d78630147c2799041da2",
+  "Программа/Интеграции/snacks_native.cmd.lnk": "c6870693ad7003cc78a70a3cdd1b44bf0dd091d2b5bd67e26f2a0e7978ee754d",
+  "Программа/Модули/snacks_native.py.lnk": "62fa8c7fe1a6d9bfed388dc795ed1bdbedfdc88607e153caf2ac104342676f0e",
+  "Программа/Настройки и данные/snacks_native_manifest.json.lnk": "b0d6615670e0d80c18becb85109ba1d4d91a163051ea6985b1078b3c45f03807",
+  "Программа/Интеграции/snacks_opera_extension.lnk": "073227c32c897546b75671ec0dbea5eaf956085cbf100bcbdece9c80f7b6bdba",
+  "Диагностика/Отчёты/snacks_report.json.lnk": "c40d7e35063b40776d90d3e683bbb4b00078784295f7445233daf4029ade0e88",
+  "Программа/Настройки и данные/snacks_settings.json.lnk": "6781777705c4ca308e45614a2965da26add9710b97c3447b464fe8ede35e1382",
+  "Программа/Модули/speech_input.py.lnk": "4ae38a14acb0bab3f03e5346263ff959753bcc610744be239895d92ba00a70e6",
+  "Обслуживание/Команды/Start.bat.lnk": "370454c48dc2e44f98fe13542dd93e9c9cb874c38e59d00d10881d46a6b6f714",
+  "Обслуживание/Команды/Start_AI.bat.lnk": "385dfca490f724db81b180973f49c4518473703775ba52124f8e292f976bca71",
+  "Обслуживание/Команды/Start_AI_Local.bat.lnk": "e9713c5313a660f706dd9fceb1472376b21273ca12b27bc31da57b1c874f5483",
+  "Обслуживание/Команды/Start_Dota_R4.bat.lnk": "6cc00a062c56d4b16fec3f707c47626a945fa0640a0555cc5fef9ecda1faa195",
+  "Обслуживание/Команды/Start_Dota_R5.bat.lnk": "7f4df8842e73897fb19062f76484d64306a5f5a257754c4fad38f91a7c2e85ac",
+  "Программа/Модули/sync_jarvis_playlist.py.lnk": "456b4fb3c771f54346853cf312cea0e08296b9581d48cae8df510fb008a21bab",
+  "Программа/Модули/telegram_callup.py.lnk": "996184ad171cf59cd915aec362d6a18e8bbb8adde2c4fdf816e648bc725f7646",
+  "Программа/Настройки и данные/telegram_callup_members.json.lnk": "2aaed5574d9d2cbfe13f2b2350b6b4381bf401b8079d651ccb2922f03c9e475b",
+  "Диагностика/Отчёты/telegram_check210_report.json.lnk": "2ab29d2f2d89bf1f45f328fb9fb54ab42f6f099ce0b686f59b4813feb9c1ceab",
+  "Программа/Модули/telegram_dota_invite.py.lnk": "b9ee0e68eca7591b3779a5534438815c12a4ae04bb99e2b6321a9a2fed9c093e",
+  "Программа/Настройки и данные/telegram_mentions_members.json.lnk": "c753a04d0fe831607424a6a6dc5bf9461e9d46dc025fc4547c3e200d72bd3e5a",
+  "Диагностика/Отчёты/telegram_send210_report.json.lnk": "ea87da1ad854204256e4b1b0d0f1967126d69b135acb0138c451e892d3f60b5c",
+  "Программа/Интеграции/telegram_web_extension.lnk": "9dc1905b2f28cf85b2cb7c27181f3ddea157e3ad61e5ea40f8c42ea1fdad11e9",
+  "Программа/Интеграции/telegram_web_host.cmd.lnk": "177b74b8f5d4a1a5bbc1c5a765386be8a1a7c1365a2c2cfc092ae0d7a719b29c",
+  "Программа/Модули/telegram_web_host.py.lnk": "608d9c0df1e339252f0b2f2647b32644fa04a45fb0fd01dc30f5ff21b1adb085",
+  "Программа/Интеграции/telegram_web_host_v2.cmd.lnk": "e52426b198bf406f1d88bf36502165a4ce165c195978096cf74b852297500960",
+  "Программа/Модули/telegram_web_host_v2.py.lnk": "294663723f164bf44b8a521dd214841e4f47c1cb5421521fa59331b07cd091d3",
+  "Программа/Настройки и данные/telegram_web_native.json.lnk": "5d4352daf91c93a238e1d0686897ec81ee6717f873ad9f285debc61c8e0b9fea",
+  "Программа/Модули/tests.lnk": "95315d85b5c3666fb1473960198ecca279e651b92ee6c9491552a7fb2b8b8dca",
+  "Программа/Модули/ui_theme.py.lnk": "40040e79b16aacd43a1cfe39111c265b52e2de3fd16846cd7fb5d6a78804f9e8",
+  "Программа/Модули/ultron_audio.py.lnk": "8fd0d376fd151f8bdccb08e7c00bb4fcb3267396d9c846beb3ddf7974f4c86b4",
+  "Программа/Модули/ultron_core.py.lnk": "5a775a82653cd06e05d03b274cb522a15b16dc4879be60a917992c8842d7d741",
+  "Программа/Модули/ultron_hub.py.lnk": "a796dd0837c121db27453c9426f57fb808645d4133c12a0d91f31f251d1813d2",
+  "Программа/Настройки и данные/ultron_hub.sqlite3.lnk": "e2ff64272394d8f45be156e13bc71d2b10eda43b8a6bd05631e334f21579d8bc",
+  "Программа/Модули/ultron_memory.py.lnk": "b54a11f1f42809270da8975d582eac2d3d247d1c7ace6b389ae8604183089754",
+  "Программа/Модели и окружения/ultron_models.lnk": "d157e93bf20908e47eea346de1fbd68325e3490a970252f59cbfa493e7df0757",
+  "Программа/Настройки и данные/ultron_settings.json.lnk": "493b33bf5218e7208049f6f099052061a5bb16a17c7f4406827b5dbd693b7299",
+  "Программа/Модули/ultron_setup.py.lnk": "4fcf08bab74ec23995f50ccbf090677d3870e68e3e0779c00ac9ccab4d659238",
+  "Программа/Модули/ultron_start.py.lnk": "19c20a27a2ec804909b64380344ee37ddecb92827b4358503183c36d705c2fbc",
+  "Программа/Модули/ultron_tools.lnk": "3ae8de1f3eb764574e0d8efa6a7d3a96892a6a57f9e5b802e2ae3b878c74d551",
+  "Программа/Модули/ultron_ui.py.lnk": "2b417effd98108816ac5a2cb94f39b12947f5d235145e3f8571cbd0983ee3766",
+  "Программа/Модули/ultron_voice_setup.py.lnk": "d7019815ba710d3d4e6cb6c74c3e32cf803411b1e1e96a6a2d1552cc495deec3",
+  "Программа/Интеграции/vkusvill_browser_profile.lnk": "acb772bca88bb78a6f7b67e88557fa689ff2d51ea8952d90437c0b7027c3b42f",
+  "Программа/Настройки и данные/voice_intelligence.json.lnk": "60038f4e004d89767060969457a7a0e7b4ab714039465c545b6ee52ce7fd44cb",
+  "Программа/Модули/voice_live.py.lnk": "f99d9540c88a1e5e1bd3ec807ff340195e780411cc7575a597dacca659b50f09",
+  "Программа/Настройки и данные/voice_owner_profile.json.lnk": "54c9fe8e24290875d6d88186498becee05eb4daff4b95c656f7e803e6d12a6d1"
+ }
+}

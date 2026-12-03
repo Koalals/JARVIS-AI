@@ -1,0 +1,15 @@
+{
+  "version": "9.6",
+  "installed_matches": true,
+  "playlist": {
+    "exists": false
+  },
+  "cdp": {
+    "desktop_page": true,
+    "location_kind": "desktop",
+    "document_kind": "desktop",
+    "ready_state": "complete",
+    "playlist_open": true,
+    "visible_rows": 5
+  }
+}

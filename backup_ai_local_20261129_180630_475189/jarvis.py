@@ -1,0 +1,778 @@
+"""A local Russian voice-command assistant for Windows."""
+from __future__ import annotations
+
+import ctypes
+import logging
+from logging.handlers import RotatingFileHandler
+import json
+import math
+import os
+from pathlib import Path
+import queue
+import subprocess
+import threading
+import time
+import tkinter as tk
+from tkinter import filedialog, messagebox, simpledialog
+import ttkbootstrap as ttk
+import webbrowser
+from launch_support import AppCatalog, web_address, key, steam_launch_uri
+from command_router import resolve_command, wake_command, is_interrupt, STOP_GRAMMAR
+from speech_input import capture_command, open_input, offer_audio
+from jarvis_ai import JarvisAI
+
+ROOT = Path(__file__).resolve().parent
+SETTINGS_PATH = ROOT / "settings.json"
+MODEL_PATH = ROOT / "models" / "vosk-model-small-ru-0.22"
+BG, PANEL, CYAN, WHITE, MUTED = "#f5f5f7", "#ffffff", "#0071e3", "#1d1d1f", "#86868b"
+FONT = "Arial"
+
+def perform_action(action):
+    if not action:
+        return
+    kind, target = action
+    if kind == "program":
+        windows = Path(os.environ.get("WINDIR", r"C:\Windows"))
+        executable = windows / target if target == "explorer.exe" else windows / "System32" / target
+        subprocess.Popen([str(executable)], shell=False)
+    elif kind == "url":
+        if not web_address(target):
+            raise ValueError("Неподдерживаемый адрес страницы.")
+        if not webbrowser.open(target):
+            raise RuntimeError("Не удалось открыть браузер.")
+    elif kind == "file":
+        if not Path(target).is_file():
+            raise FileNotFoundError(target)
+        os.startfile(target)
+    elif kind == "appid":
+        os.startfile("shell:AppsFolder\\" + target)
+    elif kind == "steam":
+        os.startfile(steam_launch_uri(target))
+    else:
+        raise ValueError("Неизвестный тип команды запуска.")
+
+
+def make_voice():
+    import win32com.client
+    voice = win32com.client.Dispatch("SAPI.SpVoice")
+    for token in voice.GetVoices():
+        if "419" in token.GetAttribute("Language").lower().split(";"):
+            voice.Voice = token
+            break
+    voice.Rate = 0
+    return voice
+
+
+class PillButton(tk.Canvas):
+    def __init__(self, parent, text, command):
+        self._text, self._command, self._state = text, command, "normal"
+        self._hover = False
+        self._focused = False
+        super().__init__(parent, width=154, height=44, bg=BG, highlightthickness=0, takefocus=1, cursor="hand2")
+        self.bind("<ButtonRelease-1>", self.activate)
+        self.bind("<Return>", self.activate)
+        self.bind("<space>", self.activate)
+        self.bind("<Enter>", lambda _: self.hover(True))
+        self.bind("<Leave>", lambda _: self.hover(False))
+        self.bind("<FocusIn>", lambda _: self.set_focus(True))
+        self.bind("<FocusOut>", lambda _: self.set_focus(False))
+        self.redraw()
+
+    def activate(self, _=None):
+        if self._state != "disabled":
+            self._command()
+
+    def hover(self, value):
+        self._hover = value
+        self.redraw()
+
+    def set_focus(self, value):
+        self._focused = value
+        self.redraw()
+
+    def configure(self, cnf=None, **kw):
+        if cnf:
+            kw.update(cnf)
+        self._text = kw.pop("text", self._text)
+        self._state = kw.pop("state", self._state)
+        if kw:
+            super().configure(**kw)
+        self.redraw()
+
+    config = configure
+
+    def cget(self, name):
+        if name == "state":
+            return self._state
+        if name == "text":
+            return self._text
+        return super().cget(name)
+
+    def redraw(self):
+        self.delete("all")
+        color = "#a9caed" if self._state == "disabled" else ("#0077ed" if self._hover else CYAN)
+        self.create_line(22, 22, 132, 22, width=43, fill=color, capstyle="round")
+        self.create_text(77, 22, text=self._text, fill="white", font=(FONT, 11))
+        if self._focused:
+            self.create_line(26, 39, 128, 39, fill="#ffffff", width=2)
+
+
+class Jarvis:
+    def __init__(self, root):
+        self.root = root
+        try:
+            self.preferences = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+            if not isinstance(self.preferences, dict):
+                self.preferences = {}
+        except (OSError, ValueError):
+            self.preferences = {}
+        self.events = queue.Queue()
+        self.cancel = threading.Event()
+        self.closed = threading.Event()
+        self.model = None
+        self.busy = False
+        self.listening = False
+        self.auto_enabled = True
+        self.armed_until = 0.0
+        self.arm_after_reply = False
+        self.pending_text = None
+        self.model_loading = True
+        self.speech_cancel = threading.Event()
+        self.speaking = threading.Event()
+        self.dialogue = JarvisAI()
+        self.preferences.pop("clone_voice", None)
+        self.dialogue_enabled = self.preferences.get("dialogue", False) is True
+        self.catalog = AppCatalog()
+        self.dota = None  # Load optional Windows/Dota dependencies only on a game command.
+        self.dota_notices = []
+        self.last_reply = ""
+        self.catalog_window = None
+        self.tick = 0
+        self.device_ids = [None]
+        root.title("JARVIS · голосовой помощник")
+        root.geometry("440x600")
+        root.minsize(440, 600)
+        root.resizable(False, False)
+        root.configure(bg=BG)
+        root.protocol("WM_DELETE_WINDOW", self.close)
+        self.build_ui()
+        self.discover_devices()
+        self.add_message("JARVIS", "На связи. Скажи «Джарвис, открой калькулятор». Или назови меня по имени, дождись ответа и скажи команду.")
+        root.after(70, self.poll)
+        root.after(50, self.animate)
+        threading.Thread(target=self.load_model, daemon=True).start()
+        threading.Thread(target=self.load_catalog, daemon=True).start()
+
+    def label(self, parent, text, size=11, color=WHITE, **kw):
+        return tk.Label(parent, text=text, bg=parent.cget("bg"), fg=color, font=(FONT, size), **kw)
+
+    def button(self, parent, text, command, primary=False):
+        return ttk.Button(parent, text=text, command=command, padding=(18, 12),
+                          bootstyle="primary" if primary else "secondary outline", cursor="hand2")
+
+    def build_ui(self):
+        self.style = ttk.Style(theme="litera")
+        self.root.option_add("*Font", (FONT, 10))
+        self.style.configure("TButton", font=(FONT, 10))
+        self.style.configure("TCheckbutton", font=(FONT, 11), background=PANEL)
+        self.style.configure("TCombobox", font=(FONT, 10))
+        self.root.configure(bg=BG)
+        head = tk.Frame(self.root, bg=BG)
+        head.pack(fill="x", padx=26, pady=(20, 0))
+        self.label(head, "Jarvis", 13).pack(side="left")
+        self.link(head, "Настройки", self.show_settings).pack(side="right")
+        hero = self.label(self.root, "Всегда рядом.", 27)
+        hero.configure(font=(FONT, 27, "bold"))
+        hero.pack(pady=(20, 4))
+        self.label(self.root, "Достаточно позвать по имени.", 11, MUTED).pack()
+        self.orb = tk.Canvas(self.root, width=244, height=92, bg=BG, highlightthickness=0)
+        self.orb.pack(pady=(10, 0))
+        self.state_text = tk.StringVar(value="Подключаюсь…")
+        self.label(self.root, "", 10, MUTED, textvariable=self.state_text).pack(pady=(0, 16))
+        self.partial = tk.StringVar()
+        self.recognition_text = tk.StringVar(value="Распознано: —")
+        self.reply_text = tk.StringVar(value="Ответ: —")
+        tk.Label(self.root, textvariable=self.recognition_text, bg=BG, fg=MUTED,
+                 font=(FONT, 10), wraplength=392, justify="left").pack(fill="x", padx=24, pady=(0, 4))
+        tk.Label(self.root, textvariable=self.reply_text, bg=BG, fg=WHITE,
+                 font=(FONT, 10), wraplength=392, justify="left").pack(fill="x", padx=24, pady=(0, 10))
+        self.mic = PillButton(self.root, "Слушать", self.listen)
+        self.mic.pack()
+        self.mic.configure(state="disabled")
+        entry_row = tk.Frame(self.root, bg=BG)
+        entry_row.pack(fill="x", padx=24, pady=(12, 0))
+        self.command_entry = ttk.Entry(entry_row)
+        self.command_entry.pack(side="left", fill="x", expand=True, padx=(0, 8))
+        self.command_entry.bind("<Return>", self.submit_entry)
+        self.send_button = ttk.Button(entry_row, text="Выполнить", command=self.submit_entry, bootstyle="primary")
+        self.send_button.pack(side="right")
+        self.link(self.root, "Приложения и сайты  ›", self.show_catalog).pack(pady=(14, 0))
+        self.link(self.root, "Полный ответ Джарвиса", lambda: messagebox.showinfo("Джарвис", self.last_reply or "Пока нет ответа", parent=self.root)).pack(pady=(8, 0))
+        self.settings_window = tk.Toplevel(self.root)
+        self.settings_window.withdraw()
+        self.settings_window.title("Настройки Jarvis")
+        self.settings_window.geometry("440x365")
+        self.settings_window.resizable(False, False)
+        self.settings_window.configure(bg=BG)
+        self.settings_window.transient(self.root)
+        self.settings_window.protocol("WM_DELETE_WINDOW", self.settings_window.withdraw)
+        controls = tk.Frame(self.settings_window, bg=BG, padx=24, pady=24)
+        controls.pack(fill="both", expand=True)
+        self.label(controls, "Настройки", 20).pack(anchor="w", pady=(0, 24))
+        self.label(controls, "МИКРОФОН · выбор на паузе", 9, MUTED).pack(anchor="w", pady=(0, 7))
+        self.device = ttk.Combobox(controls, state="readonly", font=(FONT, 10))
+        self.device.pack(fill="x", pady=(0, 17))
+        self.sound = tk.BooleanVar(value=self.preferences.get("speak", False) is True)
+        self.dialogue_mode = tk.BooleanVar(value=self.dialogue_enabled)
+        ttk.Checkbutton(controls, text="Системный голос Windows", variable=self.sound,
+                        bootstyle="primary round toggle").pack(anchor="w")
+        ttk.Checkbutton(controls, text="Локальный диалог Qwen (Ollama)", variable=self.dialogue_mode,
+                        bootstyle="primary round toggle").pack(anchor="w", pady=(9, 0))
+        self.catalog_text = tk.StringVar(value="Ищу установленные приложения…")
+        self.label(controls, "", 9, MUTED, textvariable=self.catalog_text).pack(anchor="w", pady=(22, 0))
+        self.device.bind("<<ComboboxSelected>>", self.save_preferences)
+        self.sound.trace_add("write", self.save_preferences)
+        self.dialogue_mode.trace_add("write", self.save_preferences)
+
+    def save_preferences(self, *_):
+        self.dialogue_enabled = self.dialogue_mode.get()
+        self.preferences.update(microphone=self.device.get(), speak=self.sound.get(),
+                                dialogue=self.dialogue_enabled)
+        try:
+            temporary = SETTINGS_PATH.with_suffix(".tmp")
+            temporary.write_text(json.dumps(self.preferences, ensure_ascii=False, indent=2), encoding="utf-8")
+            temporary.replace(SETTINGS_PATH)
+        except OSError:
+            self.state_text.set("Не удалось сохранить настройки")
+
+    def link(self, parent, text, command):
+        return tk.Button(parent, text=text, command=command, font=(FONT, 10), bg=BG, fg=CYAN,
+                         activebackground=BG, activeforeground="#0077ed", relief="flat", borderwidth=0,
+                         highlightthickness=0, cursor="hand2", padx=0, pady=0)
+
+    def show_settings(self):
+        self.settings_window.deiconify()
+        self.settings_window.lift()
+
+    def load_catalog(self):
+        try:
+            count = self.catalog.refresh()
+            self.events.put(("catalog", count))
+        except Exception:
+            logging.exception("Application catalog refresh failed")
+            self.events.put(("catalog", -1))
+
+    def show_catalog(self):
+        if self.catalog_window and self.catalog_window.winfo_exists():
+            self.catalog_window.lift()
+            return
+        win = self.catalog_window = tk.Toplevel(self.root)
+        win.title("Приложения и сайты")
+        win.geometry("660x470")
+        win.configure(bg=BG)
+        win.transient(self.root)
+        self.label(win, "Приложения и сайты", 22).pack(anchor="w", padx=24, pady=(22, 5))
+        self.label(win, "Скажи «Джарвис, открой» и имя из списка.", 11, MUTED).pack(anchor="w", padx=24, pady=(0, 14))
+        self.link(win, "Обновить список", lambda: threading.Thread(target=self.load_catalog, daemon=True).start()).pack(anchor="e", padx=24, pady=(0, 8))
+        search = tk.StringVar()
+        ttk.Entry(win, textvariable=search).pack(fill="x", padx=24, pady=(0, 12))
+        tree = ttk.Treeview(win, columns=("name", "kind"), show="headings", height=10)
+        tree.heading("name", text="Голосовое имя")
+        tree.heading("kind", text="Тип")
+        tree.column("name", width=470)
+        tree.column("kind", width=100)
+        tree.pack(fill="both", expand=True, padx=24)
+        visible = []
+
+        def refresh(*_):
+            if not win.winfo_exists():
+                return
+            query = search.get().strip()
+            normalized = key(query)
+            visible[:] = [x for x in self.catalog.entries() if not query or query.casefold() in x['name'].casefold()
+                          or (normalized and normalized in key(x['name']))]
+            tree.delete(*tree.get_children())
+            for i, item in enumerate(visible):
+                tree.insert('', 'end', iid=str(i), values=(item['name'], {'url': 'Сайт', 'steam': 'Игра Steam'}.get(item['kind'], 'Приложение')))
+
+        def add(kind):
+            if kind == 'file':
+                target = filedialog.askopenfilename(parent=win, title="Выбери приложение", filetypes=[("Приложения и ярлыки", "*.exe *.lnk")])
+            else:
+                target = simpledialog.askstring("Добавить сайт", "Адрес страницы:", parent=win)
+            if not target:
+                return
+            name = simpledialog.askstring("Голосовое имя", "Как называть его в команде?", parent=win)
+            if not name:
+                return
+            try:
+                self.catalog.add(name, kind, target)
+                refresh()
+            except (OSError, ValueError) as exc:
+                messagebox.showerror("Не удалось сохранить", str(exc), parent=win)
+
+        def open_selected():
+            selection = tree.selection()
+            if selection:
+                item = visible[int(selection[0])]
+                self.submit('открой ' + ('сайт ' if item['kind'] == 'url' else 'приложение ') + item['name'])
+
+        def name_selected():
+            selection = tree.selection()
+            if not selection:
+                return
+            item = visible[int(selection[0])]
+            name = simpledialog.askstring("Голосовое имя", "Как называть его в команде?", parent=win)
+            if name:
+                try:
+                    self.catalog.add(name, item['kind'], item['target'])
+                    refresh()
+                except (OSError, ValueError) as exc:
+                    messagebox.showerror("Не удалось сохранить", str(exc), parent=win)
+
+        controls = tk.Frame(win, bg=BG)
+        controls.pack(fill="x", padx=24, pady=18)
+        self.button(controls, "+ Приложение", lambda: add('file')).pack(side="left", padx=(0, 8))
+        self.button(controls, "+ Сайт", lambda: add('url')).pack(side="left", padx=(0, 8))
+        self.button(controls, "Дать имя", name_selected).pack(side="left", padx=(0, 8))
+        self.button(controls, "Открыть", open_selected, True).pack(side="right")
+        search.trace_add('write', refresh)
+        self.catalog_refresh = refresh
+        refresh()
+
+    def discover_devices(self):
+        names = ["Микрофон Windows по умолчанию"]
+        self.device_ids = [None]
+        try:
+            import sounddevice as sd
+            hosts = sd.query_hostapis()
+            for index, item in enumerate(sd.query_devices()):
+                if item["max_input_channels"] > 0:
+                    names.append(f"{item['name']} [{hosts[item['hostapi']]['name']}] #{index}")
+                    self.device_ids.append(index)
+        except Exception:
+            logging.exception("Microphone enumeration failed")
+        self.device.configure(values=names)
+        saved = self.preferences.get("microphone")
+        selected = next((i for i, name in enumerate(names) if name == saved or (saved and name.startswith(saved + " ["))), 0)
+        self.device.current(selected)
+
+    def load_model(self):
+        try:
+            from vosk import Model, SetLogLevel
+            SetLogLevel(-1)
+            if not (MODEL_PATH / "am" / "final.mdl").is_file():
+                raise FileNotFoundError("Vosk model missing. Run Setup.bat.")
+            self.model = Model(str(MODEL_PATH))
+            self.events.put(("ready", None))
+        except Exception:
+            logging.exception("Vosk model load failed")
+            self.events.put(("model_error", "Модель речи недоступна. Запусти Setup.bat; текстовые команды работают."))
+
+    def add_message(self, name, text):
+        if name == "JARVIS":
+            self.last_reply = text
+            self.reply_text.set("Ответ: " + (text[:280] + "…" if len(text) > 280 else text))
+        else:
+            self.recognition_text.set("Команда: " + text[:160])
+
+    def refresh_mic(self):
+        self.mic.configure(text="Пауза" if self.listening or self.speaking.is_set() else "Слушать",
+                           state="normal" if self.listening or self.speaking.is_set() or (self.model is not None and not self.busy) else "disabled")
+        self.device.configure(state="disabled" if self.busy else "readonly")
+        self.send_button.configure(state="disabled" if self.busy and not self.listening else "normal")
+
+    def resume_listening(self):
+        if self.dota_notices and not self.busy and not self.closed.is_set():
+            self.deliver_dota_notice()
+            return
+        if self.auto_enabled and not self.busy and not self.closed.is_set():
+            self.listen(automatic=True)
+
+    def deliver_dota_notice(self):
+        if self.busy or not self.dota_notices or self.closed.is_set():
+            return
+        reply = self.dota_notices.pop(0)
+        self.busy = True
+        self.refresh_mic()
+        device_id = self.device_ids[max(self.device.current(), 0)]
+        threading.Thread(target=self.execute, args=(reply, None, self.sound.get(), device_id), daemon=True).start()
+
+    def listen(self, automatic=False):
+        if self.speaking.is_set() and not automatic:
+            self.auto_enabled = False
+            self.armed_until = 0.0
+            self.arm_after_reply = False
+            self.speech_cancel.set()
+            return
+        if self.listening:
+            if not automatic:
+                self.auto_enabled = False
+                self.armed_until = 0.0
+                self.cancel.set()
+            return
+        if self.busy or self.model is None:
+            return
+        self.busy = self.listening = True
+        self.auto_enabled = True
+        self.cancel.clear()
+        self.partial.set("")
+        self.state_text.set("Слушаю команду…" if time.monotonic() < self.armed_until else "Ожидаю имя")
+        self.refresh_mic()
+        device_id = self.device_ids[max(self.device.current(), 0)]
+        deadline = self.armed_until if self.armed_until > time.monotonic() else None
+        threading.Thread(target=self.capture, args=(device_id, deadline), daemon=True).start()
+
+    def capture(self, device_id, deadline):
+        try:
+            import sounddevice as sd
+            from vosk import KaldiRecognizer
+            audio = queue.Queue(maxsize=60)
+
+            def callback(data, frames, timing, status):
+                offer_audio(audio, data)
+
+            with open_input(sd, device_id, callback) as rate:
+                recognizer = KaldiRecognizer(self.model, rate)
+                result = capture_command(recognizer, audio, self.cancel, self.closed, deadline,
+                                         lambda kind, data: self.events.put((kind, data)))
+            self.events.put(("heard", None if self.cancel.is_set() else result))
+        except Exception:
+            logging.exception("Microphone capture failed")
+            self.events.put(("error", "Не удалось включить микрофон. Выбери другое устройство или проверь разрешения Windows."))
+
+    def submit_entry(self, _=None):
+        if self.busy and not self.listening:
+            return
+        text = self.command_entry.get().strip()
+        if text:
+            self.command_entry.delete(0, "end")
+            self.submit(text)
+
+    def submit(self, text=None):
+        text = (text or "").strip()
+        if self.listening and text:
+            self.pending_text = text
+            self.cancel.set()
+            return
+        if self.busy:
+            return
+        if not text:
+            return
+        self.add_message("ТЫ", text)
+        if wake_command(text) == "Джарвис":
+            self.arm_after_reply = True
+        try:
+            local = self.dialogue.route_local(text)
+            reply, action = local if local is not None else resolve_command(text, catalog=self.catalog)
+            # Keep deterministic commands and errors local. Only unresolved app names
+            # may reach local Qwen when dialogue is explicitly enabled.
+            if action is None and self.dialogue_enabled and reply.startswith("Не нашёл приложение"):
+                reply, action = "", ("dialogue", text)
+        except Exception:
+            logging.exception("Command routing failed")
+            reply, action = "Не удалось разобрать команду. Подробности в jarvis.log.", None
+        if action and action[0] == "dialogue" and not self.dialogue_enabled:
+            reply, action = "Диалог выключен в настройках. Включи его, чтобы поговорить.", None
+        if action and action[0] in {"dialogue", "dialogue_start"}:
+            self.arm_after_reply = True
+        elif action and action[0] == "dialogue_stop":
+            self.arm_after_reply = False
+        self.busy = True
+        self.state_text.set("Выполняю…")
+        self.refresh_mic()
+        device_id = self.device_ids[max(self.device.current(), 0)]
+        threading.Thread(target=self.execute, args=(reply, action, self.sound.get(), device_id), daemon=True).start()
+
+    def monitor_interrupt(self, device_id, finished, ready):
+        try:
+            import sounddevice as sd
+            from vosk import KaldiRecognizer
+            chunks = queue.Queue(maxsize=60)
+
+            def callback(data, frames, timing, status):
+                offer_audio(chunks, data)
+
+            with open_input(sd, device_id, callback) as rate:
+                recognizer = KaldiRecognizer(self.model, rate, json.dumps(STOP_GRAMMAR, ensure_ascii=False))
+                ready.set()
+                while not finished.is_set() and not self.closed.is_set():
+                    try:
+                        data = chunks.get(timeout=.1)
+                    except queue.Empty:
+                        continue
+                    final = recognizer.AcceptWaveform(data)
+                    result = json.loads(recognizer.Result() if final else recognizer.PartialResult())
+                    if final and is_interrupt(result.get("text", "")):
+                        self.speech_cancel.set()
+                        break
+        except Exception:
+            logging.exception("Voice interrupt monitoring failed")
+            self.events.put(("interrupt_unavailable", None))
+        finally:
+            ready.set()
+
+    def speak_reply(self, reply, speak, device_id=None, monitor_interrupt=True):
+        if not speak or not reply or self.closed.is_set():
+            return
+        finished, ready = threading.Event(), threading.Event()
+        monitor = None
+        self.speech_cancel.clear()
+        self.speaking.set()
+        try:
+            import pythoncom
+            pythoncom.CoInitialize()
+            try:
+                self.events.put(("speaking", None))
+                if monitor_interrupt and self.auto_enabled and self.model is not None:
+                    monitor = threading.Thread(target=self.monitor_interrupt, args=(device_id, finished, ready), daemon=True)
+                    monitor.start()
+                    ready.wait(timeout=2)
+                if not self.speech_cancel.is_set() and not self.closed.is_set():
+                    voice = make_voice()
+                    voice.Speak(reply, 17)
+                    while not voice.WaitUntilDone(50):
+                        if self.closed.is_set() or self.speech_cancel.is_set():
+                            voice.Speak("", 3)
+                            break
+                    del voice
+                if self.speech_cancel.is_set() or self.closed.is_set():
+                    self.events.put(("interrupted", None))
+            finally:
+                pythoncom.CoUninitialize()
+        except Exception:
+            logging.exception("Speech output failed")
+            self.events.put(("voice_error", None))
+        finally:
+            finished.set()
+            if monitor is not None:
+                monitor.join(timeout=3)
+            self.speaking.clear()
+
+    # JARVIS_AI_V1
+    def ai_prepare(self, action):
+        from jarvis_ai import prepare_action
+        return prepare_action(action, self.catalog, resolve_command,
+                              telegram_available=(ROOT / "telegram_callup.py").is_file())
+
+    def ai_confirm(self, prompt, title):
+        if self.closed.is_set():
+            return False
+        event = threading.Event()
+        result = {"accepted": False}
+        self.events.put(("ai_confirm", (prompt, title, event, result)))
+        deadline = time.monotonic() + 180
+        while not event.wait(0.1):
+            if self.closed.is_set() or time.monotonic() >= deadline:
+                result["expired"] = True
+                return False
+        return result["accepted"] and not self.closed.is_set()
+
+    def ai_perform(self, item):
+        from jarvis_ai import AIError
+        if self.closed.is_set():
+            raise AIError("Джарвис закрывается.")
+        label, action = item
+        if action[0] == "dota":
+            if self.dota is None:
+                try:
+                    from dota_control import DotaController
+                    self.dota = DotaController(lambda text: self.events.put(("dota_notice", text)))
+                except ImportError:
+                    return "Запусти Setup_Dota.bat для игровых команд."
+            return self.dota.handle(action[1])
+        if action[0] == "telegram_callup":
+            from telegram_callup import run_callup
+            def open_telegram_app():
+                _, app_action = resolve_command("открой приложение телеграм", catalog=self.catalog)
+                if not app_action or app_action[0] not in {"file", "appid", "program"}:
+                    raise RuntimeError("Telegram Desktop not found")
+                perform_action(app_action)
+            return run_callup(preview=False, open_app=open_telegram_app)
+        perform_action(action)
+        return label + ": команда передана Windows."
+
+    def execute(self, reply, action, speak, device_id=None):
+        try:
+            if action and action[0] == "dota":
+                if self.dota is None:
+                    try:
+                        from dota_control import DotaController
+                        self.dota = DotaController(lambda text: self.events.put(("dota_notice", text)))
+                    except ImportError as exc:
+                        raise RuntimeError("Запусти Setup_Dota.bat для игровых команд.") from exc
+                reply = self.dota.handle(action[1])
+            # JARVIS_TELEGRAM_CALLUP_V1
+            elif action and action[0] == "telegram_callup":
+                from telegram_callup import run_callup
+                def open_telegram_app():
+                    _, app_action = resolve_command("открой приложение телеграм", catalog=self.catalog)
+                    if not app_action or app_action[0] not in {"file", "appid", "program"}:
+                        raise RuntimeError("Telegram Desktop not found")
+                    perform_action(app_action)
+                reply = run_callup(preview=bool(action[1]), open_app=open_telegram_app)
+            elif action and action[0] == "ai_local":
+                reply = self.dialogue.local(action[1], self.ai_prepare, self.ai_confirm, self.ai_perform)
+            elif action and action[0] == "dialogue":
+                reply = self.dialogue.ask(action[1], self.ai_prepare, self.ai_confirm, self.ai_perform)
+            elif action and action[0] == "dialogue_clear":
+                self.dialogue.clear()
+            elif action and action[0] in {"dialogue_stop", "dialogue_start"}:
+                self.events.put(("dialogue_mode", action[0] == "dialogue_start"))
+            else:
+                perform_action(action)
+        except Exception as exc:
+            logging.exception("Command execution failed")
+            if action and action[0] == "dota":
+                reply = f"Команда Dota не выполнена: {exc}"
+            else:
+                reply = "Не удалось выполнить команду. Проверь приложение. Подробности в jarvis.log."
+        try:
+            self.events.put(("reply", reply))
+            self.speak_reply(reply, speak, device_id)
+        finally:
+            self.events.put(("done", None))
+
+    def poll(self):
+        if self.closed.is_set():
+            return
+        try:
+            while True:
+                kind, data = self.events.get_nowait()
+                if kind == "catalog":
+                    self.catalog_text.set(f"Приложений и игр найдено: {data}" if data >= 0 else "Приложение можно добавить вручную")
+                    if self.catalog_window and self.catalog_window.winfo_exists():
+                        self.catalog_refresh()
+                elif kind == "dota_notice":
+                    self.dota_notices.append(data)
+                    # Stop the wake-word listener even if background noise
+                    # filled Vosk's partial transcript. Otherwise the result
+                    # stays queued and Jarvis silently waits for another turn.
+                    if self.listening:
+                        self.cancel.set()
+                    elif not self.busy:
+                        self.deliver_dota_notice()
+                elif kind == "ready":
+                    self.model_loading = False
+                    if not self.busy:
+                        self.state_text.set("Готов к команде")
+                    self.refresh_mic()
+                    self.resume_listening()
+                elif kind == "partial":
+                    self.partial.set(data)
+                    self.recognition_text.set("Слышу: " + data[:160])
+                elif kind == "recognition":
+                    self.recognition_text.set("Распознано: " + data[:160])
+                elif kind == "ai_confirm":
+                    prompt, title, event, result = data
+                    try:
+                        if not result.get("expired") and not self.closed.is_set():
+                            result["accepted"] = messagebox.askyesno(title, prompt, parent=self.root, default="no")
+                    finally:
+                        event.set()
+                elif kind == "dialogue_mode":
+                    self.dialogue_mode.set(data)
+                elif kind == "model_error":
+                    self.model_loading = False
+                    self.auto_enabled = False
+                    self.add_message("JARVIS", data)
+                    self.state_text.set("Речь недоступна · текстовый режим")
+                    self.refresh_mic()
+                elif kind == "heard":
+                    self.busy = self.listening = False
+                    self.partial.set("")
+                    self.state_text.set("На паузе" if not self.auto_enabled else "Ожидаю имя")
+                    self.refresh_mic()
+                    if self.pending_text is not None:
+                        text, self.pending_text = self.pending_text, None
+                        self.submit(text)
+                    else:
+                        command = data[1] if data else None
+                        if self.dota_notices:
+                            self.deliver_dota_notice()
+                        elif command is not None:
+                            self.arm_after_reply = command == "Джарвис"
+                            self.armed_until = 0.0
+                            self.submit(command)
+                        else:
+                            if self.armed_until and time.monotonic() >= self.armed_until:
+                                self.armed_until = 0.0
+                            self.root.after(100, self.resume_listening)
+                elif kind == "reply":
+                    self.add_message("JARVIS", data)
+                elif kind == "speaking":
+                    self.state_text.set("Говорю…")
+                    self.refresh_mic()
+                elif kind == "interrupted":
+                    self.arm_after_reply = False
+                    self.armed_until = 0.0
+                elif kind == "interrupt_unavailable":
+                    self.state_text.set("Голос можно остановить кнопкой")
+                elif kind == "voice_error":
+                    self.state_text.set("Голос недоступен · см. jarvis.log")
+                elif kind in {"done", "error"}:
+                    self.busy = self.listening = False
+                    self.partial.set("")
+                    self.state_text.set(("Готов к команде" if self.auto_enabled else "На паузе") if self.model else "Доступен текстовый ввод")
+                    self.refresh_mic()
+                    if kind == "error":
+                        self.auto_enabled = False
+                        self.add_message("JARVIS", data)
+                        self.state_text.set("Проверь микрофон")
+                        if self.pending_text is not None:
+                            text, self.pending_text = self.pending_text, None
+                            self.submit(text)
+                    else:
+                        if self.arm_after_reply and self.auto_enabled:
+                            self.armed_until = time.monotonic() + 10
+                            self.arm_after_reply = False
+                        self.arm_after_reply = False
+                        self.root.after(100, self.resume_listening)
+        except queue.Empty:
+            pass
+        self.root.after(70, self.poll)
+
+    def animate(self):
+        if self.closed.is_set():
+            return
+        self.tick += 1
+        self.orb.delete("all")
+        active = self.listening or self.busy
+        for i in range(9):
+            envelope = 1 - abs(i - 4) / 6
+            wave = .5 + .5 * math.sin(self.tick / 9 + i * .72)
+            height = 6 + envelope * (12 + 32 * wave) if active else 6
+            x = 58 + i * 16
+            self.orb.create_line(x, 54-height/2, x, 54+height/2, fill=CYAN if active else "#d2d2d7", width=6, capstyle="round")
+        self.root.after(60, self.animate)
+
+    def close(self):
+        self.closed.set()
+        if self.dota is not None:
+            self.dota.close()
+        self.speech_cancel.set()
+        self.cancel.set()
+        self.root.destroy()
+
+
+def main():
+    try:
+        ctypes.windll.shcore.SetProcessDpiAwareness(1)
+    except Exception:
+        pass
+    logging.basicConfig(level=logging.INFO, handlers=[RotatingFileHandler(ROOT / "jarvis.log", maxBytes=500_000, backupCount=2, encoding="utf-8")], format="%(asctime)s %(levelname)s %(message)s")
+    logging.info("Jarvis clean edition started")
+    root = tk.Tk()
+    def report_callback_error(exc_type, exc, tb):
+        logging.error("Interface callback failed", exc_info=(exc_type, exc, tb))
+    root.report_callback_exception = report_callback_error
+    try:
+        Jarvis(root)
+        root.mainloop()
+    except Exception:
+        logging.exception("Jarvis startup or main loop failed")
+        raise
+
+
+if __name__ == "__main__":
+    main()

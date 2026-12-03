@@ -1,0 +1,22 @@
+{
+  "ultron_clipboard.py": {
+    "before": "2330690918063619bb09c0178dcaaeff8e8b42e4672c63bf23a650dace862ebe",
+    "after": "be1770c9d431380ddb4e25d5a5bc4998d3a62f6e48e26f575c0ae9616af3a1fb"
+  },
+  "ultron_arena_ui.py": {
+    "before": "a5d90fd17610f8638e435d33f153c90d7030668c0072091221ad64bd1d2c99f7",
+    "after": "4430c3aee5fab7f8451a3b609f5506d15b3a198081ed807a6692deac7a1869d6"
+  },
+  "arena_hero_names.py": {
+    "before": null,
+    "after": "3fab239e6642ea9a9e9801259f9419676463c011bae6411ec8f0a56d7fd2f162"
+  },
+  "ultron_focus_ui.py": {
+    "before": "7c0da6d1fcd5028f7ace4c6be8f05510bfd8eb2452aaa5714fdf708506a601dd",
+    "after": "f4547620a8c790cc23c14a15b7ca853a4f06f6758dadd67e1ebc22e5010f7c8a"
+  },
+  "arena_dota.py": {
+    "before": "d23a125b1cb9f5d23ef705af980e53ceabc27db0e88605429afaeed81c024e93",
+    "after": "5d4cea6fffd69a4e15151bce60ef484ac8a3a50b5e31f8ca44ccc4726156743c"
+  }
+}

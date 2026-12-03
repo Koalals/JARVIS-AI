@@ -1,0 +1,9 @@
+{
+  "seed": 984166441,
+  "task_id": "8f78f273-04da-4dac-9254-301165d61ac6",
+  "requested_bpm": 180,
+  "bpm": 180,
+  "prompt": "trap, aggressive, D# minor, 180 BPM, instrumental, distinctive arrangement, clean production",
+  "requested_seconds": 30,
+  "engine": "ACE-Step 1.5"
+}

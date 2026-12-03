@@ -1,0 +1,11 @@
+{
+  "fast": "qwen3:1.7b",
+  "reason": "qwen3:4b",
+  "code": "qwen2.5-coder:3b",
+  "vision": "qwen2.5vl:3b",
+  "mode": "reason",
+  "architect": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\AutoCAD_Architect_AI",
+  "remote": false,
+  "chat_id": "",
+  "guardian": true
+}

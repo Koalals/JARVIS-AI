@@ -1,0 +1,18 @@
+{
+  "mark2_start.py": {
+    "before": "b0f709057255f90939de95a15423f921394b72c27dff8cc0f37c4830dbd91f6b",
+    "after": "73ae98f2639d198f24aa4cd02c5005b1866e357cebb9f2981a15a00234b7017d"
+  },
+  "speech_input.py": {
+    "before": "5595e50bb28470c2ae45c7aeba078ec955d96c25e6cadab5dbc7eda62baf867a",
+    "after": "727343a29e0039ca5432b8961624c09e74a0101010e34c114f44160a5bf272cf"
+  },
+  "voice_live.py": {
+    "before": null,
+    "after": "90fbc599e3b4a987302f82b07554b823621ad7399dcf385c62021dece9ebf6dc"
+  },
+  "live_voice_worker.py": {
+    "before": null,
+    "after": "80008457002e19f320128b080da0e87eb3ecbbef5350aaafe0dd0f07f1b605ea"
+  }
+}

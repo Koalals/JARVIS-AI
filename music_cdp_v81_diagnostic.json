@@ -1,0 +1,1201 @@
+{
+  "search_route": true,
+  "search_navigation": false,
+  "search_field": true,
+  "tracks_tab": true,
+  "tracks_selected": true,
+  "results_region": true,
+  "rows": 10,
+  "first_play": false,
+  "busy": false,
+  "confirmed": false,
+  "at_top": true,
+  "query_matches": true,
+  "url_query_matches": true,
+  "has_url_query": true,
+  "nav": null,
+  "input": {
+    "tag": "INPUT",
+    "role": null,
+    "testid": "SEARCH_PAGE_SEARCH_INPUT",
+    "class": "AnimatedSearchInput_searchInputContent___J4zD",
+    "is_track_link": false,
+    "is_play": false,
+    "is_pause": false,
+    "children": 0
+  },
+  "tab": {
+    "tag": "BUTTON",
+    "role": null,
+    "testid": null,
+    "class": "SearchPage_tab__2yIDQ SearchPage_tab_selected__Z7lYv",
+    "is_track_link": false,
+    "is_play": false,
+    "is_pause": false,
+    "children": 2
+  },
+  "region": {
+    "tag": "DIV",
+    "role": null,
+    "testid": "SEARCH_PAGE",
+    "class": "SearchPage_root__TtwTi SearchPage_root_showFilters__pb2o1",
+    "is_track_link": false,
+    "is_play": false,
+    "is_pause": false,
+    "children": 2
+  },
+  "row": {
+    "tag": "DIV",
+    "role": null,
+    "testid": "SEARCH_TRACK_CARD",
+    "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+    "is_track_link": false,
+    "is_play": false,
+    "is_pause": false,
+    "children": 3
+  },
+  "row_buttons": [
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "PLAY_BUTTON",
+      "class": "PlayButtonWithCover_playButton__rV9pQ",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "LIKE_BUTTON",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "TRAILER_BUTTON",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "TRACK_CONTEXT_MENU_BUTTON",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    }
+  ],
+  "play": null,
+  "input_count": 3,
+  "track_landmarks": 20,
+  "earlier_landmark": false,
+  "structural_elements": [
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": "SEARCH_PAGE_HEADER_CONTAINER",
+      "class": "SearchPage_header__T2OUM",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "testid": "SEARCH_PAGE_SEARCH_INPUT",
+      "class": "AnimatedSearchInput_searchInputContent___J4zD",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 0
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "SEARCH_PAGE_SEARCH_INPUT_RESET_BUTTON",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": "CAROUSEL_WITH_ARROWS",
+      "class": "CarouselWithArrows_root__RreSk CarouselWithArrows_root_arrowLeft_hidden__WmoMn SearchPage_carousel__7jwGp",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "OL",
+      "role": "tablist",
+      "testid": null,
+      "class": "CarouselWithArrows_wrapper__Kezgl SearchPage_tabs__tlwgh CarouselWithArrows_carousel__gm5sM CarouselWithArrows_important__ZFlvq",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 10
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": null,
+      "class": "SearchPage_tab__2yIDQ",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": null,
+      "class": "SearchPage_tab__2yIDQ SearchPage_tab_selected__Z7lYv",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "CarouselWithArrows_buttons__fW_Dp",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": "SEARCH_PAGE_RESULTS_TRACK",
+      "class": "SearchEntities_root__OHn_e",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "VirtualList_root__kEvf_",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 10
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "VirtualListItem_root__j_Qqv",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": "SEARCH_TRACK_CARD",
+      "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 3
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": "PLAY_BUTTON_WITH_COVER",
+      "class": "PlayButtonWithCover_root__s6Orw EntityCard_playButtonCell__AYoR5 PlayButtonWithCover_root_current__2QYEm",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "PlayButtonWithCover_cover__5__Ms",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "IMG",
+      "role": null,
+      "testid": "ENTITY_COVER_IMAGE",
+      "class": "PlayButtonWithCover_coverImage__DhS1R",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 0
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "PlayButtonWithCover_control__iZy3t",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "PLAY_BUTTON",
+      "class": "PlayButtonWithCover_playButton__rV9pQ",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_root__R8n1h",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_metaContainer__7i2dp",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_titleContainer__gDuXr",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "A",
+      "role": null,
+      "testid": "TRACK_TITLE",
+      "class": "Meta_albumLink__gASh6",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "SPAN",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 0
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH Meta_artists__VnR52",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "A",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH Meta_link__IFDBA",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "SPAN",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH Meta_artistCaption__JESZi",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 0
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "LIKE_BUTTON",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "SPAN",
+      "role": null,
+      "testid": "TRACK_DURATION",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "testid": "TRACK_CONTEXT_MENU_BUTTON",
+      "class": "",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": "PLAY_BUTTON_WITH_COVER",
+      "class": "PlayButtonWithCover_root__s6Orw EntityCard_playButtonCell__AYoR5",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_titleContainer__gDuXr",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    },
+    {
+      "tag": "SPAN",
+      "role": null,
+      "testid": null,
+      "class": "Meta_explicitMarkContainer__BxMQg",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "svg",
+      "role": null,
+      "testid": null,
+      "class": "Meta_explicitMark__ocnCV",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 1
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH Meta_artists__VnR52",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 3
+    },
+    {
+      "tag": "DIV",
+      "role": null,
+      "testid": null,
+      "class": "Meta_text__Y5uYH Meta_artists__VnR52",
+      "is_track_link": false,
+      "is_play": false,
+      "is_pause": false,
+      "children": 2
+    }
+  ],
+  "landmark_ancestors": [
+    [
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": "SEARCH_TRACK_CARD",
+        "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 3
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualListItem_root__j_Qqv",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualList_root__kEvf_",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 10
+      }
+    ],
+    [
+      {
+        "tag": "SPAN",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 0
+      },
+      {
+        "tag": "A",
+        "role": null,
+        "testid": "TRACK_TITLE",
+        "class": "Meta_albumLink__gASh6",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      }
+    ],
+    [
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": "SEARCH_TRACK_CARD",
+        "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 3
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualListItem_root__j_Qqv",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualList_root__kEvf_",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 10
+      }
+    ],
+    [
+      {
+        "tag": "SPAN",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 0
+      },
+      {
+        "tag": "A",
+        "role": null,
+        "testid": "TRACK_TITLE",
+        "class": "Meta_albumLink__gASh6",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      }
+    ],
+    [
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": "SEARCH_TRACK_CARD",
+        "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 3
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualListItem_root__j_Qqv",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualList_root__kEvf_",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 10
+      }
+    ],
+    [
+      {
+        "tag": "SPAN",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 0
+      },
+      {
+        "tag": "A",
+        "role": null,
+        "testid": "TRACK_TITLE",
+        "class": "Meta_albumLink__gASh6",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      }
+    ],
+    [
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": "SEARCH_TRACK_CARD",
+        "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 3
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualListItem_root__j_Qqv",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualList_root__kEvf_",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 10
+      }
+    ],
+    [
+      {
+        "tag": "SPAN",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 0
+      },
+      {
+        "tag": "A",
+        "role": null,
+        "testid": "TRACK_TITLE",
+        "class": "Meta_albumLink__gASh6",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      }
+    ],
+    [
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": "SEARCH_TRACK_CARD",
+        "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 3
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualListItem_root__j_Qqv",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualList_root__kEvf_",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 10
+      }
+    ],
+    [
+      {
+        "tag": "SPAN",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 0
+      },
+      {
+        "tag": "A",
+        "role": null,
+        "testid": "TRACK_TITLE",
+        "class": "Meta_albumLink__gASh6",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      }
+    ],
+    [
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": "SEARCH_TRACK_CARD",
+        "class": "HorizontalCardContainer_root__YoAAP EntityCard_root__HNsWx",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 3
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualListItem_root__j_Qqv",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "VirtualList_root__kEvf_",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 10
+      }
+    ],
+    [
+      {
+        "tag": "SPAN",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH Meta_title__GGBnH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 0
+      },
+      {
+        "tag": "A",
+        "role": null,
+        "testid": "TRACK_TITLE",
+        "class": "Meta_albumLink__gASh6",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_text__Y5uYH",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_titleContainer__gDuXr",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_metaContainer__7i2dp",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 2
+      },
+      {
+        "tag": "DIV",
+        "role": null,
+        "testid": null,
+        "class": "Meta_root__R8n1h",
+        "is_track_link": false,
+        "is_play": false,
+        "is_pause": false,
+        "children": 1
+      }
+    ]
+  ]
+}

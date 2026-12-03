@@ -1,0 +1,138 @@
+{
+  "ace_audio.py": {
+    "before": "47668ce76a32b3d7913d0f6cd2c8bd54d402c7ad3e0d3ab961629cda30f2780d",
+    "after": "f3a7b387a93d3f538d6fa37d9a54b27d797a79ac31385ebdf5275ffbbcc0344c"
+  },
+  "mark2_services.py": {
+    "before": "a01918d90013c16cd7b0e8637ffb9ff18e55f9d8eb192b8a77f490cb06850e6c",
+    "after": "c0a715874cae00acd564137b243f7ef547798c0716f2c9172e9fcef0c81e6e5a"
+  },
+  "mark3_data.py": {
+    "before": "05b9eb753e9980cf46dc7bff9b91136b5a600464c96e81dabce2a0db726f316a",
+    "after": "72a9496f4046ed4b63b6a8dbc6423db41f057152eebc1acf70cec4808cd2062e"
+  },
+  "mark4_services.py": {
+    "before": "8180e815d6e4b1ab96ae1af136cb105b27250337b578521fb84dec2fdb49b907",
+    "after": "2cf194c65be9d0cd3f54d4c0ea6658b94877c0249babaf4c5cb5f4e4bd2a5d99"
+  },
+  "mark5_neural.py": {
+    "before": "b1445c77f89ac95365341d0c76456b41e7e69219e9ee535ffa4965a777056ef3",
+    "after": "e31dbf60ba7fb78fb021ef6ef14146dc74ff8e554449c83de922f4909c636cd0"
+  },
+  "mark5_services.py": {
+    "before": "411624be709824c47898e55c2bb14a46980af32f541212360c3fb5d2575abb29",
+    "after": "82caa19a7aa2cce96e042d89d8b7a104c84e3fc07ba9f028377799029141f07d"
+  },
+  "mark5_ui.py": {
+    "before": "b7bb9ce115ad12309ca33b8e03a31b0b2c1b56efb855d31d055697e96a4e3fe4",
+    "after": "40b0478b42b0d6c39c627defc59ec42546f2802f52864c9672001402078c17b1"
+  },
+  "music_unified.py": {
+    "before": "702431e31526edf25b320e0d354654da82ccf5dc342ece39317c75925c289531",
+    "after": "8d4754606b61edec9b3b359b9c8e480682e62529571f718ec1f6b8a504dcb447"
+  },
+  "ultron_hub.py": {
+    "before": "134523f28073f855f284d3ead790e96967a7225f39b5e1f7654c349d757fa783",
+    "after": "5c68b6c1801508cd98fac868cece7ab193a1adcd5bc198ec6b3319940bb808e6"
+  },
+  "ultron_tools/__init__.py": {
+    "before": null,
+    "after": "29209fdddfcbed19418049b03b2474ce5e948520929a7f14f6b11c678a501fd7"
+  },
+  "ultron_tools/__main__.py": {
+    "before": null,
+    "after": "d905177a00b8f3002fba595f9519e308fc1f49905fad801fd4f91a6089140461"
+  },
+  "ultron_tools/algebra.py": {
+    "before": null,
+    "after": "388221a0a8d5dfd6cd32e1640e28512ecbfae0c73bcc568ff67a82588592ce76"
+  },
+  "ultron_tools/calendar_tools.py": {
+    "before": null,
+    "after": "8c69b87eeeb65d2e4db4f87779cc74d1256a2f17e851fe0e69019b47fc47818f"
+  },
+  "ultron_tools/click_demo.wav": {
+    "before": null,
+    "after": "6805a8b03ba9a222b000a89277b02d45b59f7e2e29622ca9a462961f43c65063"
+  },
+  "ultron_tools/colors.py": {
+    "before": null,
+    "after": "e0e29f9748668445b3e322184e5182e0493e1ea9d4412ad1a9f6a9186c2bb4e4"
+  },
+  "ultron_tools/failures.py": {
+    "before": null,
+    "after": "d4b7880a0c70d33105f24e0c0a8e3acf7aef378c0a2ae902b2f03f4ea8ca7efe"
+  },
+  "ultron_tools/formats.py": {
+    "before": null,
+    "after": "88f9f4ca5b180f0c18e0ef44a7b90c7d3fabdcb942ef02bb8581e2ef71157b7c"
+  },
+  "ultron_tools/geometry.py": {
+    "before": null,
+    "after": "439424c3855c1b613cd75fb531d4ab865a0a8be56b914d0fb45be16a0fa067a8"
+  },
+  "ultron_tools/integration.py": {
+    "before": null,
+    "after": "328955a1510dc75353304c3d01f9a6c5ea3ae3ee657e4443c3e7afbed83685af"
+  },
+  "ultron_tools/latency.py": {
+    "before": null,
+    "after": "b25d8948cb43c7d7e289a0b6239718d07138a759eb689b27e1b2d4ffbe0f3636"
+  },
+  "ultron_tools/legacy.json": {
+    "before": null,
+    "after": "ddd94468a8b6dddc2d43e1e823fd4750fd5bb6bb178795e5b9036bd646e0e2ef"
+  },
+  "ultron_tools/music.py": {
+    "before": null,
+    "after": "05e98a66ef2d8a885082164bdd315fe957f220ec8e70b6d429622eef14d009dd"
+  },
+  "ultron_tools/numbers.py": {
+    "before": null,
+    "after": "d23d01a20a7e1823bd769443193e0aac990c369966bf166725efad45e0619190"
+  },
+  "ultron_tools/panel.py": {
+    "before": null,
+    "after": "a1bc1d595eef286767b411216fe9779918420ac6e0dbf51db31e8516a9e24341"
+  },
+  "ultron_tools/profiling.py": {
+    "before": null,
+    "after": "79a6b624d8dbd171bdcb59652997a554c4542ff20e96c0dcd5d018027f36715e"
+  },
+  "ultron_tools/projects.py": {
+    "before": null,
+    "after": "63f17f584f794bb906f2c17dc4f40c355c33b5f9735d0ba48944fb26fc781a1b"
+  },
+  "ultron_tools/registry.py": {
+    "before": null,
+    "after": "635e6446f5d62f1d55f65e4216a362fdb4b97a3f4410c47d5fc93b7c6cbc5d63"
+  },
+  "ultron_tools/sequences.py": {
+    "before": null,
+    "after": "5e315aa538b07ee8fbd6b75ccb0e1fd93be748c4ed1c1557893f84eb94cee8b1"
+  },
+  "ultron_tools/studio.py": {
+    "before": null,
+    "after": "db1de8a81bcbb27f842c7b3ffe3005fe9431133628dc41ffd8d01129fbb64c83"
+  },
+  "ultron_tools/tables.py": {
+    "before": null,
+    "after": "0751b913ef825c6b37ea50049003a55fb4325310aae730e3b9882d7ec8e15c79"
+  },
+  "ultron_tools/words.py": {
+    "before": null,
+    "after": "e583ac37239cd6ad136103f3cfddfb4be58b1ae828930ca8463d88bddd6c8f1f"
+  },
+  "ultron_ui.py": {
+    "before": "2b065918018a4a3fc2ac7f74aee4fa0b33ef12ca3784923ffb3f4bfa2e86a94b",
+    "after": "758fb60cb6c072b06fc6d046129ca1a26dcf951a0a150cf2132d37ec0a3f4280"
+  },
+  "voice_live.py": {
+    "before": "90fbc599e3b4a987302f82b07554b823621ad7399dcf385c62021dece9ebf6dc",
+    "after": "d34c89d10c00864b0d110146ef0618f692644b75ed53ece758c87425417c776a"
+  },
+  "mark2_core.py": {
+    "before": "9950d784cbc414359887aa15b41509510252d8d3e04cf3718ccacfb885e8732b",
+    "after": "688ebbcd7d61d1506fa0c3ddf3cc6d79694cf2ff2b533a3545ac485a0f515a03"
+  }
+}

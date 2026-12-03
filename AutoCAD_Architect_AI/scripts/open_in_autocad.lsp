@@ -1,0 +1,7 @@
+(defun c:ARCHOPEN ( / f )
+  (setq f (getfiled "Choose reviewed DXF" "" "dxf" 0))
+  (if f (command "_.OPEN" f))
+  (princ)
+)
+(princ "\nARCHOPEN loaded. Use ARCHOPEN to select DXF.")
+(princ)

@@ -1,0 +1,18 @@
+{
+  "mark2_core.py": {
+    "before": "b842a4305192faf08060135451ba9386a83ac1f6e33cc2005e170aeb46b50d6a",
+    "after": "4135c005823d1547e14634d3c0b400b8df00f71ca52281cb481580d6fd07c91e"
+  },
+  "arena_dota.py": {
+    "before": null,
+    "after": "d23a125b1cb9f5d23ef705af980e53ceabc27db0e88605429afaeed81c024e93"
+  },
+  "arena_tools.py": {
+    "before": null,
+    "after": "1a9e732abd3b662469bc362aaf0243073e45a11f8753044900287add5498e189"
+  },
+  "ultron_arena_ui.py": {
+    "before": null,
+    "after": "a5d90fd17610f8638e435d33f153c90d7030668c0072091221ad64bd1d2c99f7"
+  }
+}

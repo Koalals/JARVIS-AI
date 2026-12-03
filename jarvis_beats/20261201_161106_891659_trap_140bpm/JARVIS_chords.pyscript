@@ -1,0 +1,18 @@
+# JARVIS original beat: chords
+# Add notes only to an empty Piano Roll. No filesystem/network access.
+import flpianoroll as flp
+NOTES = [(0, 65, 1780, 58), (0, 68, 1780, 57), (0, 72, 1780, 54), (0, 77, 1780, 53), (1920, 73, 1780, 55), (1920, 77, 1780, 62), (1920, 80, 1780, 53), (1920, 85, 1780, 63), (3840, 68, 1780, 60), (3840, 72, 1780, 61), (3840, 75, 1780, 61), (3840, 80, 1780, 59), (5760, 72, 1780, 57), (5760, 75, 1780, 60), (5760, 79, 1780, 62), (5760, 84, 1780, 57), (7680, 65, 1780, 62), (7680, 68, 1780, 62), (7680, 72, 1780, 63), (7680, 77, 1780, 53), (9600, 73, 1780, 63), (9600, 77, 1780, 58), (9600, 80, 1780, 54), (9600, 85, 1780, 54), (11520, 68, 1780, 63), (11520, 72, 1780, 55), (11520, 75, 1780, 62), (11520, 80, 1780, 59), (13440, 72, 1780, 56), (13440, 75, 1780, 59), (13440, 79, 1780, 55), (13440, 84, 1780, 58)]
+
+def createDialog():
+    return flp.ScriptDialog("JARVIS chords", "Add original notes to an EMPTY Piano Roll. Set the project BPM first.")
+
+def apply(form):
+    if flp.score.noteCount != 0:
+        return
+    for at, pitch, duration, velocity in NOTES:
+        note = flp.Note()
+        note.number = pitch
+        note.time = round(at * flp.score.PPQ / 480)
+        note.length = max(1, round(duration * flp.score.PPQ / 480))
+        note.velocity = velocity / 127
+        flp.score.addNote(note)

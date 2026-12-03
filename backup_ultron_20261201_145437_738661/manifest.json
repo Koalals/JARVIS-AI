@@ -1,0 +1,26 @@
+{
+  "Start_AI_Local.bat": {
+    "before": "4d7519c2c681ca4a7a0c1e5a45492d1d21c6b08995b14d4a2d594d82ecbeff23",
+    "after": "0e1c254696bbdd08b0701ac3d3944ebb459ea4a990a47aea446cb34f4b62f4fd"
+  },
+  "ultron_start.py": {
+    "before": null,
+    "after": "c4019dddff047d636f2c0fe0be0cce3b0cf50604f0fa590c2a5a60d2293dd77f"
+  },
+  "ultron_core.py": {
+    "before": null,
+    "after": "e5df37eda5cb850d813fe67978d29babad8826f81db76730c962bd2e2486ed81"
+  },
+  "ultron_audio.py": {
+    "before": null,
+    "after": "390949f7e7bc5ac6ff78ad83daa5d5e0661b5d3c1facda67d409830b2b458b35"
+  },
+  "ultron_memory.py": {
+    "before": null,
+    "after": "792794da621a56aa0ff6a299963f85a94e20c370a02a17fbb938a1f3c5152f1e"
+  },
+  "ultron_setup.py": {
+    "before": null,
+    "after": "58cb5648e59eac97b2ba8d966318b5ee801d7ac960243e867ddc3c852baacd7a"
+  }
+}

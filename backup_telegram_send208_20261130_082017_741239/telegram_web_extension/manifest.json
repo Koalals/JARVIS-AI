@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Jarvis Telegram Web Companion",
+  "version": "2.0.7",
+  "description": "One fixed group invitation with explicitly configured username mentions.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlxHzlMKj3ZUjlTZOoOsLcKxxqccLxr3nboDVVTCaeHIygWUBYkTAmikux1V28JllEhNAEvj3vOE29u9DVhC4ZMBgWbOGUNkraV5g9k/GzvZBP88ouSu0i5ljwESkK4rfHZDGcMyW8146312VvUC6OreJv7j1rR8QH9aMDKmxWZkX3yMwy/yoy/mpYhN2G9hk7IlGBfj2h+x/WKwFwlMytTalCbLzBBMbRjblBaCc8DBWMS1JU1C38inrk8hc7nNnhkcXnnQhvJdYQaNPAAYGJpEjKrNwpJEqBwl3O8qaSk+/GelFX5aQ08Fw7zRdPRSZJxyAlVbhSxgV8wl5temITQIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://web.telegram.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Reconnect Jarvis Telegram helper"
+  }
+}

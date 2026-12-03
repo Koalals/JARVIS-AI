@@ -1,0 +1,7 @@
+{
+  "version": "9.6.3-phonetic",
+  "time": "2026-12-02T14:01:05",
+  "success": false,
+  "phase": "connect",
+  "error": "URLError"
+}

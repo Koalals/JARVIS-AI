@@ -1,0 +1,832 @@
+{
+  "collection_route": false,
+  "collection_link": true,
+  "likes_link": false,
+  "full_playlist": true,
+  "title_landmarks": 11,
+  "rows": 11,
+  "filters_ok": true,
+  "all_filter": true,
+  "filled_searches": 0,
+  "at_top": true,
+  "busy": true,
+  "ready": false,
+  "first_play": true,
+  "first_playing": false,
+  "media_state": "playing",
+  "shuffle_control": true,
+  "shuffle_enabled": true,
+  "shuffle_on": false,
+  "next_control": false,
+  "heading": {
+    "tag": "H1",
+    "testid": "",
+    "class": "PageHeaderTitle_heading__UADXi",
+    "pressed": null,
+    "checked": null,
+    "state": null,
+    "enabled": true
+  },
+  "root": {
+    "tag": "DIV",
+    "testid": "PLAYLIST_PAGE",
+    "class": "PlaylistPage_root__ajyaP PlaylistPage_important__1Xpl5",
+    "pressed": null,
+    "checked": null,
+    "state": null,
+    "enabled": true
+  },
+  "first": {
+    "tag": "DIV",
+    "testid": "TRACK_PLAYLIST",
+    "class": "CommonTrack_root__i6shE",
+    "pressed": null,
+    "checked": null,
+    "state": null,
+    "enabled": true
+  },
+  "first_button": {
+    "tag": "BUTTON",
+    "testid": "PLAY_BUTTON",
+    "class": "PlayButtonWithCover_playButton__rV9pQ",
+    "pressed": null,
+    "checked": null,
+    "state": null,
+    "enabled": true
+  },
+  "shuffle": {
+    "tag": "BUTTON",
+    "testid": "SHUFFLE_BUTTON",
+    "class": "BaseSonataControlsDesktop_sonataButton__GbwFt",
+    "pressed": "false",
+    "checked": null,
+    "state": false,
+    "enabled": true
+  },
+  "next": null,
+  "root_candidates": [
+    {
+      "tag": "MAIN",
+      "testid": "",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "PLAYLIST_PAGE",
+      "class": "PlaylistPage_root__ajyaP PlaylistPage_important__1Xpl5",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    }
+  ],
+  "filter_controls": [
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR PlaylistFilter_root_selected__DxSW9",
+      "pressed": null,
+      "checked": null,
+      "state": true,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    }
+  ],
+  "scroll_containers": [
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true,
+      "at_top": true
+    }
+  ],
+  "structure": [
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "TitleBar_button__9MptL",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "TitleBar_button__9MptL TitleBar_closeButton__Epxh7",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "NavbarDesktop_collapseButton__XQh9d",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "A",
+      "testid": "NAVBAR_NAVIGATION_ITEM_SEARCH",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "A",
+      "testid": "NAVBAR_NAVIGATION_ITEM_COLLECTION",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "PIN_COVER",
+      "class": "Pin_cover__7ofYY",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "PIN_CONTEXT_MENU_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistPage_wrapper__XLjbD",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "NAVIGATION_BACKWARD_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "NAVIGATION_FORWARD_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": false
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistPage_averageColorBackground__3wEkw",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "PLAYLIST_PAGE",
+      "class": "PlaylistPage_root__ajyaP PlaylistPage_important__1Xpl5",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylist_root__yJBii",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderBase_root__xMIBu PageHeaderBase_root_withCover__JIKxy PlaylistPageHeader_header__Fgqns",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylistCover_root__Vdn75 PageHeaderPlaylistCover_root_hoverable__ZeqpX",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylistCover_backCoverColor__7z3dk",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PageHeaderPlaylistCover_coverButton__dw0rj",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "IMG",
+      "testid": "ENTITY_COVER_IMAGE",
+      "class": "PageHeaderPlaylistCover_coverImage__OC58K",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderBase_entityName__9Sj_Q",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "H1",
+      "testid": "",
+      "class": "PageHeaderTitle_heading__UADXi",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylistMeta_root__9SHZ0",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "SPAN",
+      "testid": "PLAYLIST_HEADER_UPDATED_TEXT",
+      "class": "PageHeaderPlaylistMeta_updatedText__FSo_0",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "BASE_PAGE_HEADER_CONTROLS",
+      "class": "PageHeaderBase_controls__HzGgE",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylist_controls__uSwwK",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylist_mainControls__k_S_i",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAY_BUTTON",
+      "class": "CommonPageHeader_playControl__gYOuR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PIN_BUTTON",
+      "class": "PageHeaderPlaylist_pinControl__hJOde",
+      "pressed": "true",
+      "checked": null,
+      "state": true,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PageHeaderPlaylist_menuControl__RGH0G",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAYLIST_HEADER_CONTEXT_MENU_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAYLIST_HEADER_DOWNLOAD_BUTTON",
+      "class": "DownloadButton_root__AU5eq PageHeaderPlaylist_downloadControl__ijcAx",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "SearchPlaylistInput_root__o14iM",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "INPUT",
+      "testid": "SEARCH_PLAYLIST_INPUT",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "SEARCH_PLAYLIST_INPUT_RESET_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistPageFilters_staticFilters__sk7JJ",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "OL",
+      "testid": "",
+      "class": "PlaylistFilters_carousel__pO6nw PlaylistPageFilters_staticFiltersCarousel__vJQXE",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR PlaylistFilter_root_selected__DxSW9",
+      "pressed": null,
+      "checked": null,
+      "state": true,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "",
+      "class": "PlaylistFilter_root__AnfqR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "CarouselWithArrows_buttons__fW_Dp",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistPage_content__T7zOm",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "TRACK_PLAYLIST",
+      "class": "CommonTrack_root__i6shE",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "PLAY_BUTTON_WITH_COVER",
+      "class": "PlayButtonWithCover_root__s6Orw TrackPlaylist_playButtonCell__Q6YT_",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "IMG",
+      "testid": "ENTITY_COVER_IMAGE",
+      "class": "PlayButtonWithCover_coverImage__DhS1R",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAY_BUTTON",
+      "class": "PlayButtonWithCover_playButton__rV9pQ",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "A",
+      "testid": "TRACK_TITLE",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "TrackPlaylist_controlsBarCell__6clda",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "LIKE_BUTTON",
+      "class": "",
+      "pressed": "true",
+      "checked": null,
+      "state": true,
+      "enabled": true
+    },
+    {
+      "tag": "SPAN",
+      "testid": "TRACK_DURATION",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "TRACK_CONTEXT_MENU_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "SPAN",
+      "testid": "TRACK_VERSION",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistTrackShimmer_root__nZ9KR PlaylistPageItem_shimmerItem__s_fFo",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistTrackShimmer_infoContainer__xLd7a",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistTrackShimmer_cover__xyDhR",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistTrackShimmer_textContainer__QI5cC",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistTrackShimmer_title__MojYd",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistTrackShimmer_action__tT5xx",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "PlaylistPageFooter_root__h6jh8",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "SECTION",
+      "testid": "PLAYERBAR_DESKTOP",
+      "class": "PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN PlayerBarDesktopWithBackgroundProgressBar_important__HzXrK CommonLayout_playerBar__zXRxq PlayerBar_root__cXUnU PlayerBarDesktopWithBackgroundProgressBar_root_interactive__GcrNw",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "",
+      "class": "ChangeTimecodeBackground_root_isPlayingTrack__2naHL",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "INPUT",
+      "testid": "",
+      "class": "PlayerBarDesktopWithBackgroundProgressBar_slider__SezFn",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "DIV",
+      "testid": "PLAYERBAR_DESKTOP_COVER_CONTAINER",
+      "class": "PlayerBarDesktopWithBackgroundProgressBar_coverContainer__dkNCG",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "IMG",
+      "testid": "ENTITY_COVER_IMAGE",
+      "class": "PlayerBarDesktopWithBackgroundProgressBar_cover__MKmEt",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "FULLSCREEN_PLAYER_BUTTON",
+      "class": "FullscreenPlayerDesktopButton_button__7NEl6",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAYERBAR_DESKTOP_CONTEXT_MENU_BUTTON",
+      "class": "PlayerBarDesktopWithBackgroundProgressBar_trackContextMenuIcon__xBJxI",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "SHUFFLE_BUTTON",
+      "class": "BaseSonataControlsDesktop_sonataButton__GbwFt",
+      "pressed": "false",
+      "checked": null,
+      "state": false,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PREVIOUS_TRACK_BUTTON",
+      "class": "BaseSonataControlsDesktop_sonataButton__GbwFt",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PAUSE_BUTTON",
+      "class": "BaseSonataControlsDesktop_sonataButton__GbwFt",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "NEXT_TRACK_BUTTON",
+      "class": "BaseSonataControlsDesktop_sonataButton__GbwFt",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "REPEAT_BUTTON_NO_REPEAT",
+      "class": "BaseSonataControlsDesktop_sonataButton__GbwFt",
+      "pressed": "false",
+      "checked": null,
+      "state": false,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "DISLIKE_BUTTON",
+      "class": "",
+      "pressed": "false",
+      "checked": null,
+      "state": false,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAYERBAR_DESKTOP_SYNC_LYRICS_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "PLAYERBAR_DESKTOP_PLAY_QUEUE_BUTTON",
+      "class": "",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "SOUND_QUALITY_BUTTON",
+      "class": "PlayerBarDesktopWithBackgroundProgressBar_settingsButton__HnCgK",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "CHANGE_VOLUME_BUTTON",
+      "class": "ChangeVolume_button__4HLEr",
+      "pressed": null,
+      "checked": null,
+      "state": null,
+      "enabled": true
+    }
+  ]
+}

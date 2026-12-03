@@ -1,0 +1,8 @@
+{
+  "version": "9.6",
+  "operation": "likes",
+  "success": false,
+  "connected": false,
+  "reason": "URLError",
+  "time": "2026-12-03T23:09:37"
+}

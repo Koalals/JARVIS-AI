@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Jarvis Telegram Web Companion",
+  "version": "1.0.0",
+  "description": "Opens the configured Telegram group in a background tab. No access to messages or passwords.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlxHzlMKj3ZUjlTZOoOsLcKxxqccLxr3nboDVVTCaeHIygWUBYkTAmikux1V28JllEhNAEvj3vOE29u9DVhC4ZMBgWbOGUNkraV5g9k/GzvZBP88ouSu0i5ljwESkK4rfHZDGcMyW8146312VvUC6OreJv7j1rR8QH9aMDKmxWZkX3yMwy/yoy/mpYhN2G9hk7IlGBfj2h+x/WKwFwlMytTalCbLzBBMbRjblBaCc8DBWMS1JU1C38inrk8hc7nNnhkcXnnQhvJdYQaNPAAYGJpEjKrNwpJEqBwl3O8qaSk+/GelFX5aQ08Fw7zRdPRSZJxyAlVbhSxgV8wl5temITQIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://web.telegram.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Reconnect Jarvis Telegram helper"
+  }
+}

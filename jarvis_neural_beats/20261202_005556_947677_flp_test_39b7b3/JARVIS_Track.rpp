@@ -1,0 +1,71 @@
+<REAPER_PROJECT 0.1 "7.0" 0
+  TEMPO 120 4 4
+  <TRACK {7DC69DA5-8350-4AC9-96BF-6CC369A64946}
+    NAME "drums"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 1.000000000
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "drums"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_neural_beats/20261202_005556_947677_flp_test_39b7b3/drums.wav"
+      >
+    >
+  >
+  <TRACK {82D5A02F-198F-4475-82DF-563EC70D322C}
+    NAME "bass"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 1.000000000
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "bass"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_neural_beats/20261202_005556_947677_flp_test_39b7b3/bass.wav"
+      >
+    >
+  >
+  <TRACK {E6A9C59E-2D78-4538-B9CD-9E9348327261}
+    NAME "other"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 1.000000000
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "other"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_neural_beats/20261202_005556_947677_flp_test_39b7b3/other.wav"
+      >
+    >
+  >
+  <TRACK {20C3CE3F-DE0E-4FC1-BEB6-EE4458937CC3}
+    NAME "vocals"
+    VOLPAN 0.8 0 -1 -1 1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      LENGTH 1.000000000
+      LOOP 0
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      NAME "vocals"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "C:/Users/nikol/Downloads/JarviZX/JarviZX/Jarvis_clean/jarvis_neural_beats/20261202_005556_947677_flp_test_39b7b3/vocals.wav"
+      >
+    >
+  >
+>

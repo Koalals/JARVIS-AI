@@ -1,0 +1,27 @@
+Jarvis AI 2.0 Local
+
+1. Install Ollama from https://ollama.com/download/windows.
+2. In cmd: ollama pull qwen3:4b
+3. Close Jarvis. Extract the update to a separate folder.
+4. Run Install_AI_Local.bat, select the existing Jarvis project folder.
+5. In that project run Setup_AI_Local.bat (Ollama must be running).
+6. After LOCAL AI SETUP OK, run Start_AI_Local.bat.
+
+No API key or cloud fallback. The client calls only 127.0.0.1:11434.
+Model: qwen3:4b, 4096 token context, think=false, keep_alive=0.
+Ollama is asked to unload the model after each completed request.
+Existing commands, app catalog, speech and Dota/Telegram files are retained.
+AI-suggested actions are validated and require a confirmation dialog.
+The model does not execute arbitrary code or edit its source.
+
+Memory: the existing SQLite database is reused. Up to 200 successful
+conversation pairs are stored locally; the last four (350 characters
+per message) and up to six short preferences are included in the prompt.
+The old facts and skills remain. Obvious secrets are excluded by a
+heuristic; do not enter sensitive information. The database is not encrypted.
+"Forget conversation" removes saved dialogue, not skills or preferences.
+The full memory-clear command requires confirmation and deletes all three.
+No automatic fine-tuning or training export is included in this release.
+The old DeepSeek key is not used. Remove_AI_Key.bat can delete the old
+locally saved key if you no longer need it (revoke it separately online).
+The installer backs up replaced files into backup_ai_local_*.

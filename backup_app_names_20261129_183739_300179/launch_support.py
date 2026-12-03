@@ -1,0 +1,470 @@
+"""Installed application discovery and web-address routing for Jarvis."""
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import threading
+import logging
+from urllib.parse import quote_plus, urlsplit
+
+
+ROOT = Path(__file__).resolve().parent
+CUSTOM = ROOT / 'my_shortcuts.json'
+ALIASES = {
+    'телеграм': 'telegram', 'телеграм десктоп': 'telegram desktop', 'телеграмм десктоп': 'telegram desktop', 'телеграмм': 'telegram', 'дискорд': 'discord',
+    'стим': 'steam', 'хром': 'chrome', 'гугл хром': 'chrome',
+    'файрфокс': 'firefox', 'фаерфокс': 'firefox', 'эдж': 'edge',
+    'ворд': 'word', 'эксель': 'excel', 'эксэль': 'excel', 'пауэрпоинт': 'powerpoint',
+    'автокад': 'autocad', 'авто кад': 'autocad', 'кодекс': 'codex',
+    'вс код': 'visual studio code', 'вижуал студио код': 'visual studio code',
+    'спотифай': 'spotify', 'зум': 'zoom', 'обс': 'obs studio',
+    'ватсап': 'whatsapp', 'вотсап': 'whatsapp', 'эпик геймс': 'epic games launcher',
+    'dota': 'dota 2', 'дотка': 'dota 2', 'дотку': 'dota 2', 'дота ту': 'dota 2',
+    'кс': 'counter strike 2', 'кс 2': 'counter strike 2', 'cs': 'counter strike 2',
+    'cs 2': 'counter strike 2', 'контр страйк': 'counter strike 2',
+    'контр страйк 2': 'counter strike 2', 'каунтер страйк': 'counter strike 2',
+    'каунтер страйк 2': 'counter strike 2', 'майнкрафт': 'minecraft',
+    'майнкрафт лаунчер': 'minecraft launcher', 'роблокс': 'roblox',
+    'гта 5': 'grand theft auto v', 'gta 5': 'grand theft auto v', 'гта пять': 'grand theft auto v',
+    'гта': 'grand theft auto', 'блендер': 'blender', 'фотошоп': 'photoshop',
+    'ноушен': 'notion', 'обсидиан': 'obsidian', 'тимс': 'teams',
+    'бателнет': 'battle net', 'батлнет': 'battle net', 'близзард': 'battle net',
+    'вар тандер': 'war thunder', 'пабг': 'pubg', 'раст': 'rust',
+    'фазмофобия': 'phasmophobia', 'террария': 'terraria', 'валхейм': 'valheim',
+}
+TRANSLIT = dict(zip('абвгдеёжзийклмнопрстуфхцчшщъыьэюя',
+                    ['a','b','v','g','d','e','e','zh','z','i','y','k','l','m','n','o','p','r','s','t','u','f','h','ts','ch','sh','sch','','y','','e','yu','ya']))
+SITES = {
+    'браузер': 'https://www.google.com', 'гугл': 'https://www.google.com', 'google': 'https://www.google.com',
+    'ютуб': 'https://www.youtube.com', 'ютюб': 'https://www.youtube.com', 'youtube': 'https://www.youtube.com',
+    'яндекс': 'https://ya.ru', 'вконтакте': 'https://vk.com', 'вк': 'https://vk.com',
+    'википедия': 'https://ru.wikipedia.org', 'гитхаб': 'https://github.com', 'github': 'https://github.com',
+    'чат джипити': 'https://chatgpt.com', 'chatgpt': 'https://chatgpt.com',
+}
+EXCLUDED = re.compile(r'удал(?:ить|ение)|деинстал|uninstall|unins\d*', re.I)
+HELPER = re.compile(r'(?:^|[\s_.-])(?:uninstall(?:er)?|unins\d*|setup|installer|update(?:r)?|repair|crash(?:pad|reporter|handler)?|helper|service|svc|redist|redistributable|vcredist|maintenancetool)(?:$|[\s_.-])', re.I)
+
+
+def is_app_exe(path):
+    return (path.is_absolute() and path.suffix.casefold() == '.exe' and path.is_file()
+            and not EXCLUDED.search(path.stem) and not HELPER.search(path.stem)
+            and path.stem.casefold() not in {'msiexec', 'rundll32', 'regsvr32', 'cmd', 'powershell', 'pwsh', 'wscript', 'cscript', 'mshta'})
+
+
+def registry_path(value):
+    if not isinstance(value, str):
+        return None
+    value = os.path.expandvars(value.strip()).strip()
+    if value.startswith('"'):
+        match = re.match(r'^"([^"\r\n]+)"(?:\s*,\s*-?\d+)?$', value)
+        if not match:
+            return None
+        value = match.group(1)
+    else:
+        value = re.sub(r',\s*-?\d+$', '', value).strip()
+    return Path(value) if value else None
+
+
+def registry_value(winreg, key_handle, name, default=None):
+    try:
+        return winreg.QueryValueEx(key_handle, name)[0]
+    except OSError:
+        return default
+
+
+def read_vdf(path):
+    # Valve KeyValues: quoted strings, braces, and line comments.
+    raw = path.read_text(encoding='utf-8-sig', errors='replace')
+    tokens = re.compile(r'"((?:\\.|[^"\\])*)"|([{}])|//[^\r\n]*')
+    stack = [{}]
+    pending = None
+    for match in tokens.finditer(raw):
+        quoted, brace = match.groups()
+        if quoted is not None:
+            value = re.sub(r'\\([\\"])', r'\1', quoted)
+            if pending is None:
+                pending = value.casefold()
+            else:
+                stack[-1][pending] = value
+                pending = None
+        elif brace == '{':
+            if pending is None or len(stack) >= 64:
+                raise ValueError('Malformed VDF')
+            child = {}
+            stack[-1][pending] = child
+            stack.append(child)
+            pending = None
+        elif brace == '}':
+            if pending is not None or len(stack) == 1:
+                raise ValueError('Malformed VDF')
+            stack.pop()
+    if len(stack) != 1 or pending is not None:
+        raise ValueError('Malformed VDF')
+    return stack[0]
+
+
+def steam_games(roots):
+    """Read local manifests from Steam and its configured libraries."""
+    libraries = {}
+    for root in roots:
+        root = Path(root)
+        if not root.is_absolute() or not (root / 'steamapps').is_dir():
+            continue
+        libraries.setdefault(str(root).casefold(), root)
+        for config in (root / 'steamapps/libraryfolders.vdf', root / 'config/libraryfolders.vdf'):
+            try:
+                rows = read_vdf(config).get('libraryfolders', {})
+                for number, item in rows.items():
+                    if not number.isdigit():
+                        continue
+                    value = item.get('path') if isinstance(item, dict) else item
+                    if isinstance(value, str):
+                        library = Path(value)
+                        if library.is_absolute() and (library / 'steamapps').is_dir():
+                            libraries.setdefault(str(library).casefold(), library)
+            except (OSError, ValueError, AttributeError):
+                continue
+    found = {}
+    for library in libraries.values():
+        for manifest in (library / 'steamapps').glob('appmanifest_*.acf'):
+            try:
+                state = read_vdf(manifest).get('appstate', {})
+                appid, name, folder = (state.get(x, '') for x in ('appid', 'name', 'installdir'))
+                if (not re.fullmatch(r'[1-9][0-9]{0,9}', appid) or manifest.stem != 'appmanifest_' + appid
+                        or not name.strip() or EXCLUDED.search(name) or not folder
+                        or folder in {'.', '..'} or '/' in folder or '\\' in folder or ':' in folder):
+                    continue
+                if not int(state.get('stateflags', '0')) & 4:
+                    continue
+                if not (library / 'steamapps/common' / folder).is_dir():
+                    continue
+                if name.casefold().startswith(('steamworks common redistributables', 'steam linux runtime', 'proton ')):
+                    continue
+                found.setdefault(appid, {'name': name.strip(), 'kind': 'steam', 'target': appid})
+            except (OSError, ValueError, AttributeError, TypeError):
+                continue
+    return list(found.values())
+
+
+def steam_roots(winreg):
+    roots = []
+    for hive in (winreg.HKEY_CURRENT_USER, winreg.HKEY_LOCAL_MACHINE):
+        for view in (winreg.KEY_WOW64_64KEY, winreg.KEY_WOW64_32KEY):
+            try:
+                with winreg.OpenKey(hive, r'Software\Valve\Steam', 0, winreg.KEY_READ | view) as base:
+                    for field in ('SteamPath', 'InstallPath', 'SteamExe'):
+                        path = registry_path(registry_value(winreg, base, field))
+                        if path:
+                            roots.append(path.parent if field == 'SteamExe' else path)
+            except OSError:
+                continue
+    for field in ('ProgramFiles(x86)', 'ProgramFiles', 'ProgramW6432'):
+        if os.environ.get(field):
+            roots.append(Path(os.environ[field]) / 'Steam')
+    return roots
+
+
+def compact(name):
+    return re.sub(r'[^a-z0-9]', '', key(name))
+
+
+def registered_executable(name, icon, location):
+    # DisplayIcon may identify the actual executable, but can also point to a DLL,
+    # updater, or an uninstall tool. Fall back only to a strong name match in the
+    # recorded install directory (no recursive scan of the disk).
+    path = registry_path(icon)
+    if path and is_app_exe(path):
+        return path
+    root = registry_path(location)
+    if not root or not root.is_absolute() or not root.is_dir() or root == Path(root.anchor):
+        return None
+    wanted = {compact(name), compact(root.name)} - {''}
+    candidates = []
+    for directory in (root, root / 'bin', root / 'bin64', root / 'x64', root / 'app'):
+        try:
+            for exe in directory.glob('*.exe'):
+                if is_app_exe(exe) and compact(exe.stem) in wanted:
+                    candidates.append(exe)
+        except OSError:
+            continue
+    return candidates[0] if len(candidates) == 1 else None
+
+
+def installed_registry_apps(winreg):
+    found = []
+    for hive in (winreg.HKEY_CURRENT_USER, winreg.HKEY_LOCAL_MACHINE):
+        for view in (winreg.KEY_WOW64_64KEY, winreg.KEY_WOW64_32KEY):
+            try:
+                with winreg.OpenKey(hive, r'Software\Microsoft\Windows\CurrentVersion\Uninstall', 0, winreg.KEY_READ | view) as base:
+                    for i in range(winreg.QueryInfoKey(base)[0]):
+                        try:
+                            subname = winreg.EnumKey(base, i)
+                            if re.fullmatch(r'Steam App \d+', subname, re.I):
+                                continue  # Launch Steam games from their manifests, not DisplayIcon.
+                            with winreg.OpenKey(base, subname) as sub:
+                                name = registry_value(winreg, sub, 'DisplayName', '')
+                                if (not isinstance(name, str) or not name.strip() or EXCLUDED.search(name)
+                                        or registry_value(winreg, sub, 'SystemComponent', 0) == 1
+                                        or registry_value(winreg, sub, 'ParentKeyName')
+                                        or str(registry_value(winreg, sub, 'ReleaseType', '')).casefold() in {'update', 'hotfix', 'security update'}):
+                                    continue
+                                exe = registered_executable(name, registry_value(winreg, sub, 'DisplayIcon'), registry_value(winreg, sub, 'InstallLocation'))
+                                if exe:
+                                    found.append({'name': name.strip(), 'kind': 'file', 'target': str(exe)})
+                        except (OSError, ValueError, TypeError):
+                            continue
+            except OSError:
+                continue
+    return found
+
+
+def steam_launch_uri(appid):
+    if not isinstance(appid, str) or not re.fullmatch(r'[1-9][0-9]{0,9}', appid):
+        raise ValueError('Некорректный идентификатор игры Steam.')
+    return 'steam://rungameid/' + appid
+
+SPOKEN_TOKENS = {
+    'ноль': '0', 'один': '1', 'одна': '1', 'два': '2', 'две': '2',
+    'три': '3', 'четыре': '4', 'пять': '5', 'шесть': '6', 'семь': '7',
+    'восемь': '8', 'девять': '9', 'десять': '10', 'одиннадцать': '11',
+    'двенадцать': '12', 'тринадцать': '13', 'четырнадцать': '14',
+    'пятнадцать': '15', 'шестнадцать': '16', 'семнадцать': '17',
+    'восемнадцать': '18', 'девятнадцать': '19', 'двадцать': '20',
+    'дота': 'dota', 'доту': 'dota', 'доты': 'dota',
+    'дотой': 'dota', 'доте': 'dota',
+}
+
+
+def key(name):
+    name = re.sub(r'^(?:запустить|играть)\s*', '', name.lower().strip())
+    name = re.sub(r'(?<=[a-zа-я])(?=\d)|(?<=\d)(?=[a-zа-я])', ' ', name)
+    name = ' '.join(SPOKEN_TOKENS.get(token, token) for token in re.findall(r'[\w]+', name))
+    name = ALIASES.get(name.replace('ё', 'е'), name)
+    return re.sub(r'[^a-z0-9]+', ' ', ''.join(TRANSLIT.get(c, c) for c in name)).strip()
+
+
+def web_address(value):
+    """Accept explicit HTTP(S) addresses; preserve URL paths and query case."""
+    text = value.strip()
+    text = re.sub(r'\s+точка\s+', '.', text, flags=re.I)
+    text = re.sub(r'\s+(?:слэш|слеш)\s+', '/', text, flags=re.I)
+    text = re.sub(r'\s*([./])\s*', r'\1', text)
+    for russian, latin in [('ру', 'ru'), ('ком', 'com'), ('орг', 'org'), ('нет', 'net')]:
+        text = re.sub(r'\.' + russian + r'(?=[:/\s?#]|$)', '.' + latin, text, flags=re.I)
+    for spoken, written in [('гитхаб', 'github'), ('ютуб', 'youtube'), ('гугл', 'google'), ('яндекс', 'yandex')]:
+        text = re.sub(r'^' + spoken + r'(?=\.)', written, text, flags=re.I)
+    if any(c.isspace() for c in text) or any(c in text for c in '<>"\\'):
+        return None
+    if '://' not in text:
+        if ':' in text.split('/')[0] and not re.search(r':\d+$', text.split('/')[0]):
+            return None
+        text = 'https://' + text
+    try:
+        parts = urlsplit(text)
+        host = parts.hostname or ''
+        if parts.scheme.lower() not in {'http', 'https'} or parts.username or parts.password:
+            return None
+        if not host or ('.' not in host and host != 'localhost'):
+            return None
+        if not all(re.fullmatch(r'[\w-]+', label, re.UNICODE) for label in host.split('.')):
+            return None
+        _ = parts.port
+        return text
+    except ValueError:
+        return None
+
+
+class AppCatalog:
+    def __init__(self, custom_path=CUSTOM):
+        self.custom_path = Path(custom_path)
+        self.apps = []
+        self.custom = []
+        self.ready = False
+        self.warning = ''
+        self._refresh_lock = threading.Lock()
+        try:
+            data = json.loads(self.custom_path.read_text(encoding='utf-8'))
+            self.custom = [x for x in data if isinstance(x, dict) and all(isinstance(x.get(k), str) for k in ('name', 'kind', 'target'))
+                           and x['kind'] in {'file', 'url', 'appid', 'steam'} and (x['kind'] != 'steam' or re.fullmatch(r'[1-9][0-9]{0,9}', x['target']))]
+        except (OSError, ValueError, TypeError):
+            pass
+
+    def refresh(self):
+        with self._refresh_lock:
+            return self._refresh()
+
+    def _refresh(self):
+        import winreg
+        found = []
+        warnings = []
+        command = '[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new(); Get-StartApps | Select-Object Name,AppID | ConvertTo-Json -Compress'
+        powershell = Path(os.environ.get('WINDIR', r'C:\Windows')) / 'System32/WindowsPowerShell/v1.0/powershell.exe'
+        try:
+            result = subprocess.run([str(powershell), '-NoProfile', '-NonInteractive', '-Command', command],
+                                    capture_output=True, encoding='utf-8', errors='replace', timeout=30,
+                                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0), check=True)
+            data = json.loads(result.stdout.lstrip('\ufeff') or '[]')
+            for row in ([data] if isinstance(data, dict) else data if isinstance(data, list) else []):
+                if not isinstance(row, dict):
+                    continue
+                name, target = row.get('Name'), row.get('AppID')
+                if not isinstance(name, str) or not isinstance(target, str):
+                    continue
+                name, target = name.strip(), target.strip()
+                if not name or not target or EXCLUDED.search(name) or EXCLUDED.search(Path(target).name) or HELPER.search(name):
+                    continue
+                if Path(target).is_absolute():
+                    if (Path(target).suffix.lower() not in {'.exe', '.lnk'} or not Path(target).is_file()
+                            or (Path(target).suffix.lower() == '.exe' and not is_app_exe(Path(target)))):
+                        continue
+                    kind = 'file'
+                else:
+                    kind = 'appid'
+                found.append({'name': name, 'kind': kind, 'target': target})
+        except (OSError, ValueError, subprocess.SubprocessError):
+            warnings.append('Список меню «Пуск» недоступен; используются ярлыки и реестр.')
+        for hive in (winreg.HKEY_CURRENT_USER, winreg.HKEY_LOCAL_MACHINE):
+            for view in (winreg.KEY_WOW64_64KEY, winreg.KEY_WOW64_32KEY):
+                try:
+                    with winreg.OpenKey(hive, r'Software\Microsoft\Windows\CurrentVersion\App Paths', 0, winreg.KEY_READ | view) as base:
+                        for i in range(winreg.QueryInfoKey(base)[0]):
+                            name = winreg.EnumKey(base, i)
+                            try:
+                                with winreg.OpenKey(base, name) as sub:
+                                    target = registry_path(registry_value(winreg, sub, ''))
+                                if target and is_app_exe(target) and not EXCLUDED.search(name):
+                                    found.append({'name': Path(name).stem, 'kind': 'file', 'target': str(target)})
+                            except (OSError, TypeError):
+                                continue
+                except OSError:
+                    continue
+        try:
+            found.extend(installed_registry_apps(winreg))
+        except Exception:
+            logging.exception('Installed program registry discovery failed')
+            warnings.append('Не удалось полностью прочитать реестр установленных программ.')
+        roots = []
+        for field in ('APPDATA', 'PROGRAMDATA'):
+            if os.environ.get(field):
+                roots.append(Path(os.environ[field]) / 'Microsoft/Windows/Start Menu/Programs')
+        for field in ('USERPROFILE', 'PUBLIC', 'OneDrive', 'OneDriveConsumer', 'OneDriveCommercial'):
+            if os.environ.get(field):
+                roots.append(Path(os.environ[field]) / 'Desktop')
+        # Also respect a desktop relocated through Windows' folder settings.
+        try:
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r'Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders') as base:
+                desktop = registry_path(registry_value(winreg, base, 'Desktop'))
+                if desktop and desktop.is_absolute():
+                    roots.append(desktop)
+        except OSError:
+            pass
+        for folder in dict.fromkeys(roots):
+            if not folder.is_dir():
+                continue
+            try:
+                for shortcut in folder.rglob('*.lnk'):
+                    if not EXCLUDED.search(shortcut.stem) and not HELPER.search(shortcut.stem):
+                        found.append({'name': shortcut.stem, 'kind': 'file', 'target': str(shortcut)})
+            except OSError:
+                continue
+        try:
+            games = steam_games(steam_roots(winreg))
+        except Exception:
+            logging.exception('Steam game discovery failed')
+            warnings.append('Не удалось полностью прочитать библиотеки Steam.')
+            games = []
+        # Prefer native Steam launch for games with the same name as a shortcut.
+        unique = {}
+        for item in games + found:
+            normalized = key(item['name'])
+            if normalized:
+                unique.setdefault(normalized, item)
+        self.apps = sorted(unique.values(), key=lambda x: x['name'].casefold())
+        self.warning = ' '.join(warnings)
+        if self.warning:
+            logging.warning(self.warning)
+        self.ready = True
+        return len(self.apps)
+
+    def entries(self):
+        return self.custom + self.apps
+
+    def find(self, query):
+        wanted = key(query)
+        if not wanted:
+            return []
+        items = self.entries()
+        exact = [x for x in items if key(x['name']) == wanted]
+        if exact:
+            return exact[:1]  # Explicit custom names override automatic discovery.
+        tokens = set(wanted.split())
+        matches = [x for x in items if key(x['name']).startswith(wanted + ' ')]
+        if not matches:
+            matches = [x for x in items if tokens <= set(key(x['name']).split())]
+        unique = {}
+        for item in matches:
+            unique.setdefault(item['target'].lower(), item)
+        return list(unique.values())
+
+    def add(self, name, kind, target):
+        name = name.strip()
+        if not name:
+            raise ValueError('Укажи имя для голосовой команды.')
+        if kind == 'url':
+            target = web_address(target)
+            if not target:
+                raise ValueError('Укажи полный веб-адрес страницы, начиная с https://.')
+        elif kind == 'file':
+            path = Path(target)
+            if not path.is_file() or path.suffix.lower() not in {'.exe', '.lnk'}:
+                raise ValueError('Выбери файл приложения или его ярлык.')
+            target = str(path.resolve())
+        elif kind in {'appid', 'steam'}:
+            if kind == 'steam':
+                steam_launch_uri(target)
+            if not any(x['kind'] == kind and x['target'] == target for x in self.apps):
+                raise ValueError('Выбери приложение из найденного списка.')
+        else:
+            raise ValueError('Неизвестный тип ярлыка.')
+        updated = [x for x in self.custom if key(x['name']) != key(name)]
+        updated.append({'name': name, 'kind': kind, 'target': target})
+        temp = self.custom_path.with_suffix('.tmp')
+        temp.write_text(json.dumps(updated, ensure_ascii=False, indent=2), encoding='utf-8')
+        temp.replace(self.custom_path)
+        self.custom = updated
+
+
+def resolve_open(target, catalog=None):
+    target = re.sub(r'\s+пожалуйста$', '', target.strip(), flags=re.I)
+    website = re.match(r'^(?:страницу в браузере|в браузере|страницу|сайт)\s+(.+)$', target, re.I)
+    app_only = re.match(r'^(?:приложение|программу|игру)\s+(.+)$', target, re.I)
+    name = (website or app_only).group(1).strip() if website or app_only else target
+    address = web_address(name)
+    if address and not app_only:
+        return 'Открываю страницу в браузере.', ('url', address)
+    matches = catalog.find(name) if catalog else []
+    if website:
+        custom_sites = [x for x in matches if x['kind'] == 'url']
+        url = custom_sites[0]['target'] if len(custom_sites) == 1 else SITES.get(name.lower())
+        if url:
+            return f'Открываю {name} в браузере.', ('url', url)
+        return f'Ищу страницу «{name}» в браузере.', ('url', 'https://www.google.com/search?q=' + quote_plus(name))
+    if not app_only and any(x['kind'] == 'url' for x in matches if key(x['name']) == key(name)):
+        item = next(x for x in matches if x['kind'] == 'url' and key(x['name']) == key(name))
+        return f"Открываю {item['name']}.", ('url', item['target'])
+    if not app_only and name.lower() in SITES:
+        return f'Открываю {name}.', ('url', SITES[name.lower()])
+    if app_only:
+        matches = [x for x in matches if x['kind'] != 'url']
+    if len(matches) == 1:
+        item = matches[0]
+        return f"Открываю {item['name']}.", (item['kind'], item['target'])
+    if len(matches) > 1:
+        names = ', '.join(x['name'] for x in matches[:3])
+        return f'Есть несколько вариантов: {names}. Назови программу точнее или выбери её в списке приложений.', None
+    if catalog is not None and not catalog.ready:
+        return 'Ещё загружаю список приложений. Повтори команду через несколько секунд.', None
+    return 'Не нашёл приложение. Обнови список в разделе «Приложения и сайты» или добавь его ярлык вручную. Для сайта скажи «открой сайт» и название или адрес.', None

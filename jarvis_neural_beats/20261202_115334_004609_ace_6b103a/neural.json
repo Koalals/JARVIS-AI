@@ -1,0 +1,24 @@
+{
+  "seed": 2128363190,
+  "task_id": "d7ad4b51-00ed-4fa2-9101-cd46cef1f5ba",
+  "requested_bpm": 140,
+  "bpm": 140,
+  "prompt": "trap, dark, D# minor, 140 BPM, instrumental, distinctive arrangement, clean production",
+  "requested_seconds": 30,
+  "engine": "ACE-Step 1.5",
+  "model_metadata": {
+    "bpm": 140,
+    "duration": 30.0,
+    "genres": "N/A",
+    "keyscale": "N/A",
+    "timesignature": "4",
+    "prompt": "trap, dark, D# minor, 140 BPM, instrumental, distinctive arrangement, clean production, instrumental beat, no vocals, no singing, no spoken words",
+    "lyrics": "[inst]"
+  },
+  "dit_model": "acestep-v15-turbo",
+  "generation_info": "**🎵 Total generation time (1 song): 116.31s**\n- 116.31s per song\n- DiT phase (1 song): 116.31s",
+  "generation_seconds": 173.92,
+  "audio_processing_seconds": 1.08,
+  "seconds": 30.0,
+  "flp_seconds": 4.06
+}

@@ -1,0 +1,9 @@
+{
+  "name": "com.jarvis.telegram_web_v2",
+  "description": "Jarvis fixed Telegram Web invitation helper",
+  "path": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\telegram_web_host_v2.cmd",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://fefennjgdjhkhefpkdgnciibfdlogkpn/"
+  ]
+}

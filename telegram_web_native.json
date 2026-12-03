@@ -1,0 +1,9 @@
+{
+  "name": "com.jarvis.telegram_web",
+  "description": "Jarvis background Telegram tab helper",
+  "path": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\telegram_web_host.cmd",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://fefennjgdjhkhefpkdgnciibfdlogkpn/"
+  ]
+}

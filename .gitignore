@@ -1,0 +1,106 @@
+
+# BEGIN JARVIS_GITHUB_UPLOAD
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Dependencies and build artifacts
+node_modules/
+/dist/
+/build/
+/installer_output/
+*.egg-info/
+# Local AI weights and runtime directories
+/models/
+/ollama/
+/llama.cpp/build/
+.ollama/
+/huggingface/
+/checkpoints/
+*.gguf
+*.safetensors
+*.onnx
+*.pth
+*.pt
+*.ckpt
+*.tflite
+*.ggml
+# Runtime cache and personal data
+cache/
+.cache/
+logs/
+*.log
+/temp/
+/tmp/
+/sessions/
+/chat_history/
+/browser_profile/
+/browser_profiles/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+secrets.json
+credentials.json
+api_keys.json
+tokens.json
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+# Archives, binaries and OS files
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.exe
+*.msi
+*.dll
+Thumbs.db
+.DS_Store
+# END JARVIS_GITHUB_UPLOAD
+
+# JARVIS: excluded embedded repositories (local files preserved)
+/jarvis_neural_tools/ACE-Step-1.5/
+/jarvis_neural_tools/DawVert/
+
+# BEGIN JARVIS_MODEL_WEIGHTS_V5
+# Local Bark and Whisper weights (keep source, config and tokenizer files)
+/jarvis_compact_data/bark-small/pytorch_model.bin
+/live_voice_models/whisper/model.bin
+pytorch_model.bin
+pytorch_model-*.bin
+# END JARVIS_MODEL_WEIGHTS_V5
+
+# BEGIN JARVIS_PRIVATE_RUNTIME_V6
+# Browser profiles can contain cookies, tokens, sessions and personal information.
+/vkusvill_browser_profile/
+*_browser_profile/
+*_browser_profiles/
+browser_profile/
+browser_profiles/
+# Local DAWvert Python environment; retain the project code outside it.
+/jarvis_neural_tools/dawvert_env/
+# Python installed dependencies (also protects custom virtualenv names).
+site-packages/
+# END JARVIS_PRIVATE_RUNTIME_V6
+
+# JARVIS: detected local Python environments
+/jarvis_neural_tools/bootstrap/
+/jarvis_neural_tools/demucs_env/

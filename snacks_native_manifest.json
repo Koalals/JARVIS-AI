@@ -1,0 +1,9 @@
+{
+  "name": "com.jarvis.vkusvill_snacks",
+  "description": "Jarvis VkusVill Opera GX helper",
+  "path": "C:\\Users\\nikol\\Downloads\\JarviZX\\JarviZX\\Jarvis_clean\\snacks_native.cmd",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://iflnpbkphdbppdcknjbblllhilcpmpoj/"
+  ]
+}

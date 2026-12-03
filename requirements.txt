@@ -1,0 +1,4 @@
+vosk==0.3.45
+sounddevice>=0.4.6,<0.6
+pywin32>=306,<400
+ttkbootstrap>=1.10,<3
